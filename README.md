@@ -1,5 +1,7 @@
 # Biblia Reina-Valera 1909 — Ortografía actualizada · Dominio público
 
+**Versión 12/2026 · ortografía actualizada en diciembre de 2026**
+
 Sitio gratis para leer en línea la **Biblia Reina-Valera 1909** con la ortografía puesta al día:
 los 66 libros, 1189 capítulos y 31 102 versículos. Sin anuncios y sin registro.
 

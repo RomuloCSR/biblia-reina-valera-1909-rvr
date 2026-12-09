@@ -83,7 +83,7 @@
     var canon = document.querySelector('link[rel="canonical"]');
     var url = canon ? canon.href : location.href;
     var texto = ref + "\n\n" + linhas.join("\n\n") + "\n\n" + url +
-      "\n\n—\n" + SITIO + "\nOrtografía actualizada · Dominio público\n" +
+      "\n\n—\n" + SITIO + "\nOrtografía actualizada 12/2026 · Dominio público\n" +
       "Proyecto abierto: https://github.com/RomuloCSR/biblia-reina-valera-1909-rvr\n" +
       "Donativos voluntarios al ministerio por PayPal: rocosari@gmail.com";
     return { ref: ref, url: url, texto: texto, versos: marc.length };

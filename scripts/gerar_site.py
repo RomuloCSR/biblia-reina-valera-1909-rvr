@@ -29,9 +29,10 @@ BASE = f"https://www.biblialivre.app.br/{PASTA}/"
 RAIZ_WEB = f"/{PASTA}/"  # solo en la página 404 (el servidor la abre en cualquier carpeta)
 NOME = "Biblia Reina-Valera 1909"
 CURTO = "Reina-Valera 1909"  # siempre con "1909" (la de 1960 tiene dueño)
-LINHA = "Ortografía actualizada · Dominio público"
+LINHA = "Ortografía actualizada 12/2026 · Dominio público"  # "12/2026" siempre arriba, en todas las páginas
+V = " · v.12/26"  # versión del texto en el <title> (donde cabe en 50 caracteres)
 N_AT = 39
-VERSAO_CSS = "20261209a"  # cambia en cada envío: el navegador busca el CSS/JS nuevo
+VERSAO_CSS = "20261209b"  # cambia en cada envío: el navegador busca el CSS/JS nuevo
 
 GITHUB = "https://github.com/RomuloCSR"
 REPO = f"https://github.com/RomuloCSR/{PASTA}"
@@ -207,7 +208,7 @@ def pagina_capitulo(livros, livro, c):
     nome = livro["nome"]
     ref = f"{nome} {c}"
     url = f"{BASE}{livro['slug']}/{pag_cap(livro, c)}"
-    titulo = curto(f"{ref} | {NOME}", f"{ref} | {CURTO}", limite=50)
+    titulo = curto(f"{ref} | {NOME}{V}", f"{ref} | {CURTO}{V}", f"{ref} | {NOME}", f"{ref} | {CURTO}", limite=50)
     desc = curto(f"{ref} en la {NOME}, con ortografía actualizada.",
                  f"{ref} en la {NOME}, ortografía actualizada.",
                  f"{ref}, {NOME}, ortografía actualizada.",
@@ -258,7 +259,7 @@ def pagina_livro(livro):
     url = f"{BASE}{livro['slug']}/{pag_livro(livro)}"
     ln = f"Libro de {nome}"
     pl = f"{n} capítulo{'s' if n > 1 else ''}"
-    titulo = curto(f"{ln} | {NOME}", f"{ln} | {CURTO}", limite=50)
+    titulo = curto(f"{ln} | {NOME}{V}", f"{ln} | {CURTO}{V}", f"{ln} | {NOME}", f"{ln} | {CURTO}", limite=50)
     desc = curto(f"{ln}: {pl} en la {NOME}, para leer en línea.",
                  f"{ln}: {pl} en la {NOME}.",
                  f"{ln}: {pl}, {CURTO}.", limite=70)
@@ -283,7 +284,7 @@ def pagina_inicio(livros):
             for l in livros if l["t"] == t
         )
     return (
-        cabeca(curto(f"{NOME} | Ortografía actualizada", limite=50), desc, BASE, pre)
+        cabeca(curto(f"{NOME}{V}", limite=50), desc, BASE, pre)
         + topo(pre, "66 libros • Antiguo y Nuevo Testamento")
         + seletores(pre)
         + '<main id="conteudo" class="painel">\n'
@@ -299,11 +300,13 @@ def pagina_sobre():
     pre = ""
     url = BASE + "acerca-de.html"
     return (
-        cabeca(f"Acerca de | {NOME}", "Qué es esta Biblia Reina-Valera 1909 y cómo avisar un error.", url, pre)
+        cabeca(f"Acerca de | {NOME}{V}", "Qué es esta Biblia Reina-Valera 1909 y cómo avisar un error.", url, pre)
         + topo(pre, "Acerca de esta Biblia")
         + voltar()
         + '<main id="conteudo" class="painel sobre">\n<h1>Acerca de esta Biblia</h1>\n'
+        + "<p><b>Versión 12/2026: la ortografía fue actualizada en diciembre de 2026.</b></p>\n"
         + f"<p><b>{E(NOME)}</b> – {E(LINHA)}</p>\n"
+        + "<p>Versión del texto: 12/2026</p>\n"
         + "<h2>Qué es</h2>\n"
         + "<p>Es la Santa Biblia Reina-Valera 1909, de dominio público. Solo se puso al día la ortografía "
         "(por ejemplo, «fué» pasó a «fue»). Las palabras y el sentido son los mismos de 1909.</p>\n"
@@ -328,7 +331,7 @@ def pagina_politica():
     pre = ""
     url = BASE + "politica-de-privacidad.html"
     return (
-        cabeca(f"Política de privacidad | {CURTO}",
+        cabeca(curto(f"Política de privacidad | {CURTO}{V}", f"Privacidad | {CURTO}{V}", limite=50),
                "Privacidad en la Biblia Reina-Valera 1909: sin registro ni anuncios.", url, pre)
         + topo(pre, "Política de privacidad")
         + voltar()
@@ -366,7 +369,7 @@ def pagina_404():
     """El servidor la abre en cualquier carpeta (.htaccess ErrorDocument): enlaces con el camino completo."""
     pre = RAIZ_WEB
     return (
-        cabeca(f"Página no encontrada | {CURTO}", "La página que usted buscó no existe en este sitio.",
+        cabeca(f"Página no encontrada | {CURTO}{V}", "La página que usted buscó no existe en este sitio.",
                BASE + "404.html", pre, indexar=False)
         + topo(pre, "Página no encontrada")
         + '<main id="conteudo" class="painel sobre">\n<h1>Página no encontrada</h1>\n'
