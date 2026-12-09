@@ -9,6 +9,8 @@
 5. Palabras prohibidas en los textos del sitio (no en los versículos): niño/niña/niños/niñez/infancia,
    1960, NVI, PIX, vosotros, otras versiones protegidas, anuncios, YouTube, sponsored; "Reina-Valera" siempre con "1909";
    el único correo es el de PayPal.
+   Apps: solo los 3 botones de descarga (Inicio y Acerca de, en ninguna otra página) y las 3 páginas
+   de las apps en Copiar/Enviar; cualquier otro enlace de app queda prohibido.
 6. HTML básico: doctype, lang="es", charset, 1 h1, etiquetas abiertas y cerradas en orden.
 Salida: _docs/verificacao.txt
 """
@@ -42,6 +44,30 @@ PROIBIDOS = [
     ("rel=sponsored", re.compile(r"sponsored", re.I)),
     ("anuncio (AdSense)", re.compile(r"adsbygoogle|ca-pub-", re.I)),
 ]
+# Apps (09/12/2026): solo se aceptan los 3 botones de descarga (Inicio y Acerca de) y las 3 páginas
+# de las apps en el texto de Copiar/Enviar (js/site.js). Cualquier otro enlace o texto de app queda prohibido.
+APPS = re.compile(r"\.apk\b|\bAPK\b|/releases/|\.tar\.gz|-windows-app|-linux-app|android-app|celular-android"
+                  r"|descargu?e la app|descargar la app", re.I)
+BAIXAR = [
+    "https://github.com/RomuloCSR/biblia-reina-valera-1909-rvr-celular-android-apk/releases/latest/download/BibliaReinaValera1909.apk",
+    "https://github.com/RomuloCSR/biblia-reina-valera-1909-rvr-windows-app/releases/latest/download/BibliaReinaValera1909-Windows.zip",
+    "https://github.com/RomuloCSR/biblia-reina-valera-1909-rvr-linux-app/releases/latest/download/BibliaReinaValera1909-Linux.tar.gz",
+]
+REPOS_APPS = [
+    "https://github.com/RomuloCSR/biblia-reina-valera-1909-rvr-celular-android-apk",
+    "https://github.com/RomuloCSR/biblia-reina-valera-1909-rvr-windows-app",
+    "https://github.com/RomuloCSR/biblia-reina-valera-1909-rvr-linux-app",
+]
+APPS_PERMITIDO = ["Android: descargue el archivo .apk y tóquelo para instalar.", "archivo .apk", "archivo .tar.gz",
+                  "Descargue la app:"]
+PAGINAS_BOTOES = ("index.html", "acerca-de.html")
+TITULO_BAIXAR = "Descargue la Biblia Reina-Valera 1909 gratis"
+
+
+def sem_apps_permitidos(t):
+    for s in BAIXAR + REPOS_APPS + APPS_PERMITIDO:  # los más largos primero (descarga antes del repositorio)
+        t = t.replace(s, "")
+    return t
 
 
 class Leitor(HTMLParser):
@@ -274,6 +300,26 @@ def main():
     for q in achados[:20]:
         dizer("  " + q)
 
+    # ---------- apps: solo los 3 botones (Inicio y Acerca de) y las 3 páginas en Copiar/Enviar ----------
+    textos = {}
+    for p in paginas:
+        if p.endswith((".html", ".css", ".js", ".xml", ".txt")) or os.path.basename(p) == ".htaccess":
+            textos[p] = re.sub(r'<div class="texto">.*?</div>', "", open(p, "rb").read().decode("utf-8"), flags=re.S)
+    rel_s = lambda p: os.path.relpath(p, SITE).replace(os.sep, "/")
+    # en el CSS solo se ignoran los comentarios /* ... */ (citan el layout del APK; el lector no los ve)
+    sem_coment = lambda p, t: re.sub(r"/\*.*?\*/", "", t, flags=re.S) if p.endswith(".css") else t
+    apps_fora = sorted(rel_s(p) for p, t in textos.items() if APPS.search(sem_apps_permitidos(sem_coment(p, t))))
+    dizer(f"Apps fuera de los 3 botones y de las 3 páginas de las apps: {len(apps_fora)} {apps_fora[:10]}")
+    sem_botoes = [n for n in PAGINAS_BOTOES
+                  if [textos[os.path.join(SITE, n)].count(f'href="{u}"') for u in BAIXAR] != [1, 1, 1]
+                  or TITULO_BAIXAR not in textos[os.path.join(SITE, n)]]
+    com_botoes = sorted(rel_s(p) for p, t in textos.items() if p.endswith(".html")
+                        and (any(u in t for u in BAIXAR) or "baixar-apps" in t) and rel_s(p) not in PAGINAS_BOTOES)
+    dizer(f"Sección de descarga (3 botones) en Inicio y Acerca de: falta en {sem_botoes} | en otras páginas: {com_botoes[:10]}")
+    sjs = textos[os.path.join(SITE, "js", "site.js")]
+    sem_repos = [u for u in REPOS_APPS if u not in sjs] + ([] if "Descargue la app:" in sjs else ["Descargue la app:"])
+    dizer(f"Copiar/Enviar (js/site.js): páginas de las 3 apps; faltan: {sem_repos}")
+
     # ---------- sitemap, 404 y carpetas ----------
     sm = open(os.path.join(SITE, "sitemap.xml"), encoding="utf-8").read()
     locs = re.findall(r"<loc>([^<]+)</loc>", sm)
@@ -295,7 +341,7 @@ def main():
 
     ok = (len(linhas) == 31102 and len(caps_fonte) == 1189 and sm_ok and ht_ok
           and not (faltando or a_mais or diferentes or quebrados or problemas or rep_t or rep_d
-                   or html_ruim or achados or sem_index or soltos or falta_livro or falta_cap))
+                   or html_ruim or achados or apps_fora or sem_botoes or com_botoes or sem_repos or sem_index or soltos or falta_livro or falta_cap))
     dizer("RESULTADO: " + ("PASSOU" if ok else "FALHOU"))
     os.makedirs(os.path.join(RAIZ, "_docs"), exist_ok=True)
     with open(os.path.join(RAIZ, "_docs", "verificacao.txt"), "w", encoding="utf-8", newline="\n") as fh:
