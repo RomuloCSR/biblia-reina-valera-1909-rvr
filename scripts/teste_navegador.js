@@ -127,9 +127,9 @@ async function main() {
     await abrir(ORIGEM);
     await js("localStorage.clear()");
     await abrir(ORIGEM);
-    conferir(await js("document.title") === "Biblia Reina-Valera 1909 | Ortografía actualizada", "título del Inicio: " + await js("document.title"));
+    conferir(await js("document.title") === "Biblia Reina-Valera 1909 · v.12/26", "título del Inicio: " + await js("document.title"));
     conferir(await js("document.documentElement.lang") === "es", "lang es");
-    conferir(await js(texto(".marca")) === "Biblia Reina-Valera 1909" && await js(texto(".edicao")) === "Ortografía actualizada · Dominio público",
+    conferir(await js(texto(".marca")) === "Biblia Reina-Valera 1909" && await js(texto(".edicao")) === "Ortografía actualizada 12/2026 · Dominio público",
       "arriba: " + await js(texto(".marca")) + " / " + await js(texto(".edicao")));
     conferir(/^[a-záéíóúñ]+, \d{1,2} de [a-z]+ de \d{4} - \d{1,2}:\d\d/.test(await js(texto("#data-hora"))), "barra de fecha y hora en español: " + await js(texto("#data-hora")));
     conferir(await js("document.querySelector('.banner-arc').href") === "https://www.biblialivre.app.br/preguntas-biblicas/"
@@ -203,6 +203,8 @@ async function main() {
     conferir(await js(`!!document.querySelector('main a[href="${REPO}/issues"]')`) && corpo.includes("¿Encontró un error? Avise solo por GitHub, en la pestaña Issues."), "Acerca de: errores solo por GitHub Issues");
     conferir(await js(`!!document.querySelector('main a[href="https://github.com/RomuloCSR/reina-valera-1909-ortografia-actualizada"]')`), "Acerca de: enlace al proyecto del texto");
     conferir(corpo.includes("Donativos voluntarios al ministerio por PayPal: rocosari@gmail.com") && !/PIX/.test(corpo), "Acerca de: PayPal, sin PIX");
+    conferir(await js(texto("main h1 + p")) === "Versión 12/2026: la ortografía fue actualizada en diciembre de 2026." && corpo.includes("Versión del texto: 12/2026"),
+      "Acerca de: Versión 12/2026 y Versión del texto");
     await abrir(ORIGEM + "politica-de-privacidad.html");
     conferir(/No muestra anuncios/.test(await js("document.body.textContent")), "Política de privacidad: sin anuncios");
     // 404
@@ -218,6 +220,8 @@ async function main() {
     await abrir(ORIGEM);
     conferir(await js("innerWidth") === CEL.w, "ancho de la pantalla: " + await js("innerWidth") + " px");
     conferir(await js(semRolagem), "Inicio sin desplazamiento lateral");
+    const lin = await js("(function(e){return e.offsetHeight/parseFloat(getComputedStyle(e).fontSize)})(document.querySelector('.edicao'))");
+    conferir(lin < 3.2, "celular: línea «12/2026» arriba en 1-2 líneas (alto/letra = " + lin.toFixed(2) + ")");
     await captura("inicio-celular");
     await abrir(ORIGEM + "juan/juan3.html");
     conferir(await js(semRolagem), "Juan 3 sin desplazamiento lateral");
