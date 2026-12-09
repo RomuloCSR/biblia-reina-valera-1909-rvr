@@ -1,0 +1,4712 @@
+[
+ {
+  "cap": 1,
+  "vers": 1,
+  "texto": "ADAM, Set, Enos,"
+ },
+ {
+  "cap": 1,
+  "vers": 2,
+  "texto": "Cainán, Mahalaleel, Jared,"
+ },
+ {
+  "cap": 1,
+  "vers": 3,
+  "texto": "Enoc, Mathusalem, Lamec,"
+ },
+ {
+  "cap": 1,
+  "vers": 4,
+  "texto": "Noé, Sem, Cam, y Jafet."
+ },
+ {
+  "cap": 1,
+  "vers": 5,
+  "texto": "Los hijos de Jafet: Gomer, Magog, Dadai, Javán, Tubal, Mesec, y Thiras."
+ },
+ {
+  "cap": 1,
+  "vers": 6,
+  "texto": "Los hijos de Gomer: Askenaz, Riphath, y Thogorma."
+ },
+ {
+  "cap": 1,
+  "vers": 7,
+  "texto": "Los hijos de Javán: Elisa, Tarsis, Chîthim, y Dodanim."
+ },
+ {
+  "cap": 1,
+  "vers": 8,
+  "texto": "Los hijos de Cam: Cus, Misraim, Phuth, y Canaán."
+ },
+ {
+  "cap": 1,
+  "vers": 9,
+  "texto": "Los hijos de Cus: Seba, Havila, Sabtha, Raema, y Sabtechâ. Y los hijos de Raema: Seba y Dedán."
+ },
+ {
+  "cap": 1,
+  "vers": 10,
+  "texto": "Cus engendró a Nimrod: éste comenzó a ser poderoso en la tierra."
+ },
+ {
+  "cap": 1,
+  "vers": 11,
+  "texto": "Misram engendró a Ludim, Ananim, Laabim, Nephtuim,"
+ },
+ {
+  "cap": 1,
+  "vers": 12,
+  "texto": "Phetrusim y Casluim: de éstos salieron los Filisteos, y los Caphtoreos."
+ },
+ {
+  "cap": 1,
+  "vers": 13,
+  "texto": "Canaán engendró a Sidón, su primogénito;"
+ },
+ {
+  "cap": 1,
+  "vers": 14,
+  "texto": "Y al Heteo, y al Jebuseo, y al Amorrheo, y al Gergeseo;"
+ },
+ {
+  "cap": 1,
+  "vers": 15,
+  "texto": "Y al Heveo, y al Araceo, y al Sineo;"
+ },
+ {
+  "cap": 1,
+  "vers": 16,
+  "texto": "Al Aradeo, y al Samareo, y al Hamatheo."
+ },
+ {
+  "cap": 1,
+  "vers": 17,
+  "texto": "Los hijos de Sem: Elam, Assur, Arfaxad, Lud, Aram, Hus, Hul, Gether, y Mesec."
+ },
+ {
+  "cap": 1,
+  "vers": 18,
+  "texto": "Arfaxad engendró a Sela, y Sela engendró a Heber."
+ },
+ {
+  "cap": 1,
+  "vers": 19,
+  "texto": "Y a Heber nacieron dos hijos: el nombre del uno fue Peleg, por cuanto en sus días fue dividida la tierra; y el nombre de su hermano fue Joctán."
+ },
+ {
+  "cap": 1,
+  "vers": 20,
+  "texto": "Y Joctán engendró a Elmodad, Seleph, Asarmaveth, y Jera,"
+ },
+ {
+  "cap": 1,
+  "vers": 21,
+  "texto": "A Adoram también, a Uzal, Dicla,"
+ },
+ {
+  "cap": 1,
+  "vers": 22,
+  "texto": "Hebal, Abimael, Seba,"
+ },
+ {
+  "cap": 1,
+  "vers": 23,
+  "texto": "Ofir, Havila, y Jobab: todos hijos de Joctán."
+ },
+ {
+  "cap": 1,
+  "vers": 24,
+  "texto": "Sem, Arfaxad, Sela,"
+ },
+ {
+  "cap": 1,
+  "vers": 25,
+  "texto": "Heber, Peleg, Reu,"
+ },
+ {
+  "cap": 1,
+  "vers": 26,
+  "texto": "Serug, Nacor, Thare,"
+ },
+ {
+  "cap": 1,
+  "vers": 27,
+  "texto": "Y Abram, el cual es Abraham."
+ },
+ {
+  "cap": 1,
+  "vers": 28,
+  "texto": "Los hijos de Abraham: Isaac e Ismael."
+ },
+ {
+  "cap": 1,
+  "vers": 29,
+  "texto": "Y estas son sus descendencias: el primogénito de Ismael, Nabajoth; después Cedar, Adbeel, Misam,"
+ },
+ {
+  "cap": 1,
+  "vers": 30,
+  "texto": "Misma, Duma, Maasa, Hadad, Tema, Jetur, Naphis, y Cedma. Estos son los hijos de Ismael."
+ },
+ {
+  "cap": 1,
+  "vers": 31,
+  "texto": "Y Cethura, concubina de Abraham, parió a Zimram, Jocsán, Medán, Madián, Isbac, y a Súa."
+ },
+ {
+  "cap": 1,
+  "vers": 32,
+  "texto": "Los hijos de Jobsán: Seba y Dedán."
+ },
+ {
+  "cap": 1,
+  "vers": 33,
+  "texto": "Los hijos de Madián: Efa, Epher, Henoch, Abida, y Eldaa; todos estos fueron hijos de Cethura."
+ },
+ {
+  "cap": 1,
+  "vers": 34,
+  "texto": "Y Abraham engendró a Isaac: y los hijos de Isaac [fueron] Esaú e Israel."
+ },
+ {
+  "cap": 1,
+  "vers": 35,
+  "texto": "Los hijos de Esaú: Eliphas, Rehuel, Jeus, Jalam, y Cora."
+ },
+ {
+  "cap": 1,
+  "vers": 36,
+  "texto": "Los hijos de Eliphas: Temán, Omar, Sephi, Hatham, Chênas, Timna, y Amalec."
+ },
+ {
+  "cap": 1,
+  "vers": 37,
+  "texto": "Los hijos de Rehuel: Nahath, Zera, Samma, y Mizza."
+ },
+ {
+  "cap": 1,
+  "vers": 38,
+  "texto": "Los hijos de Seir: Lotán, Sobal, Sibeón, Ana, Disón, Eser, y Disán."
+ },
+ {
+  "cap": 1,
+  "vers": 39,
+  "texto": "Los hijos de Lotán: Hori, y Homam: y Timna fue hermana de Lotán."
+ },
+ {
+  "cap": 1,
+  "vers": 40,
+  "texto": "Los hijos de Sobal: Alian, Manahach, Ebal, Sephi y Oman. Los hijos de Sibehom: Aia y Ana."
+ },
+ {
+  "cap": 1,
+  "vers": 41,
+  "texto": "Disón fue hijo de Ana: y los hijos de Disón; Hamrán, Hesbán, Ithran y Chêrán."
+ },
+ {
+  "cap": 1,
+  "vers": 42,
+  "texto": "Los hijos de Eser: Bilham, Zaaván, y Jaacán. Los hijos de Disán: Hus y Arán."
+ },
+ {
+  "cap": 1,
+  "vers": 43,
+  "texto": "Y estos son los reyes que reinaron en la tierra de Edom, antes que reinase rey sobre los hijos de Israel: Belah, hijo de Beor; y el nombre de su ciudad fue Dinaba."
+ },
+ {
+  "cap": 1,
+  "vers": 44,
+  "texto": "Y muerto Belah, reinó en su lugar Jobab hijo de Zera, de Bosra."
+ },
+ {
+  "cap": 1,
+  "vers": 45,
+  "texto": "Y muerto Jobab, reinó en su lugar Husam, de la tierra de los Themanos."
+ },
+ {
+  "cap": 1,
+  "vers": 46,
+  "texto": "Muerto Husam, reinó en su lugar Adad hijo de Bedad, el cual hirió a Madián en la campaña de Moab: y el nombre de su ciudad fue Avith."
+ },
+ {
+  "cap": 1,
+  "vers": 47,
+  "texto": "Muerto Adad, reinó en su lugar Samla, de Masreca."
+ },
+ {
+  "cap": 1,
+  "vers": 48,
+  "texto": "Muerto también Samla, reinó en su lugar Saúl de Rehobot, que está junto al río."
+ },
+ {
+  "cap": 1,
+  "vers": 49,
+  "texto": "Y muerto Saúl, reinó en su lugar Baal-hanán hijo de Acbor."
+ },
+ {
+  "cap": 1,
+  "vers": 50,
+  "texto": "Y muerto Baal-hanán, reinó en su lugar Adad, el nombre de cuya ciudad fue Pai; y el nombre de su mujer Meetabel, hija de Matred, y ésta de Mezaab."
+ },
+ {
+  "cap": 1,
+  "vers": 51,
+  "texto": "Muerto Adad, sucedieron los duques en Edom: el duque Timna, el duque Alia, el duque Jetheth,"
+ },
+ {
+  "cap": 1,
+  "vers": 52,
+  "texto": "El duque Oholibama, el duque Ela, el duque Phinón,"
+ },
+ {
+  "cap": 1,
+  "vers": 53,
+  "texto": "El duque Chênaz, el duque Temán, el duque Mibzar,"
+ },
+ {
+  "cap": 1,
+  "vers": 54,
+  "texto": "El duque Magdiel, el duque Iram. Estos fueron los duques de Edom."
+ },
+ {
+  "cap": 2,
+  "vers": 1,
+  "texto": "ESTOS son los hijos de Israel: Rubén, Simeón, Leví, Judá, Isacar, Zabulón,"
+ },
+ {
+  "cap": 2,
+  "vers": 2,
+  "texto": "Dan, José, Benjamín, Neftalí, Gad, y Aser."
+ },
+ {
+  "cap": 2,
+  "vers": 3,
+  "texto": "Los hijos de Judá: Er, Onán, y Sela. Estos tres le nacieron de la hija de Sua, Cananea. Y Er, primogénito de Judá, fue malo delante de Jehová; y matolo."
+ },
+ {
+  "cap": 2,
+  "vers": 4,
+  "texto": "Y Tamar su nuera le parió a Fares y a Zara. Todos los hijos de Judá fueron cinco."
+ },
+ {
+  "cap": 2,
+  "vers": 5,
+  "texto": "Los hijos de Fares: Hesrón y Hamul."
+ },
+ {
+  "cap": 2,
+  "vers": 6,
+  "texto": "Y los hijos de Zara: Zimri, Etán, Hemán, y Calcol, y Darda; en todos cinco."
+ },
+ {
+  "cap": 2,
+  "vers": 7,
+  "texto": "Hijo de Carmi fue Achâr, el que alborotó a Israel, porque prevaricó en el anatema."
+ },
+ {
+  "cap": 2,
+  "vers": 8,
+  "texto": "Azaría fue hijo de Etán."
+ },
+ {
+  "cap": 2,
+  "vers": 9,
+  "texto": "Los hijos que nacieron a Hesrón: Jerameel, Ram, y Chêlubai."
+ },
+ {
+  "cap": 2,
+  "vers": 10,
+  "texto": "Y Ram engendró a Aminadab; y Aminadab engendró a Nahasón, príncipe de los hijos de Judá;"
+ },
+ {
+  "cap": 2,
+  "vers": 11,
+  "texto": "Y Nahasón engendró a Salma, y Salma engendró a Booz;"
+ },
+ {
+  "cap": 2,
+  "vers": 12,
+  "texto": "Y Booz engendró a Obed, y Obed engendró a Isaí;"
+ },
+ {
+  "cap": 2,
+  "vers": 13,
+  "texto": "E Isaí engendró a Eliab, su primogénito, y el segundo Abinadab, y Sima el tercero;"
+ },
+ {
+  "cap": 2,
+  "vers": 14,
+  "texto": "El cuarto Natanael, el quinto Radai;"
+ },
+ {
+  "cap": 2,
+  "vers": 15,
+  "texto": "El sexto Osem, el séptimo David:"
+ },
+ {
+  "cap": 2,
+  "vers": 16,
+  "texto": "De los cuales Sarvia y Abigail fueron hermanas. Los hijos de Sarvia fueron tres: Abisai, Joab, y Asael."
+ },
+ {
+  "cap": 2,
+  "vers": 17,
+  "texto": "Abigail engendró a Amasa, cuyo padre fue Jeter Ismaelita."
+ },
+ {
+  "cap": 2,
+  "vers": 18,
+  "texto": "Caleb hijo de Hesrón engendró a Jerioth de su mujer Azuba. Y los hijos de ella fueron Jeser, Sobad, y Ardón."
+ },
+ {
+  "cap": 2,
+  "vers": 19,
+  "texto": "Y muerta Azuba, tomó Caleb por mujer a Efrata, la cual le parió a Hur."
+ },
+ {
+  "cap": 2,
+  "vers": 20,
+  "texto": "Y Hur engendró a Uri, y Uri engendró a Bezaleel."
+ },
+ {
+  "cap": 2,
+  "vers": 21,
+  "texto": "Después entró Hesrón a la hija de Maquir padre de Galaad, la cual tomó siendo él de sesenta años, y ella le parió a Segub."
+ },
+ {
+  "cap": 2,
+  "vers": 22,
+  "texto": "Y Segub engendró a Jair, el cual tuvo veintitrés ciudades en la tierra de Galaad."
+ },
+ {
+  "cap": 2,
+  "vers": 23,
+  "texto": "Y Gesur y Aram tomaron las ciudades de Jair de ellos, y a Cenath con sus aldeas, sesenta lugares. Todos estos [fueron de] los hijos de Maquir padre de Galaad."
+ },
+ {
+  "cap": 2,
+  "vers": 24,
+  "texto": "Y muerto Hesrón en Caleb de Efrata, Abia mujer de Hesrón le parió a Ashur padre de Tecoa."
+ },
+ {
+  "cap": 2,
+  "vers": 25,
+  "texto": "Y los hijos de Jerameel primogénito de Hesrón fueron Ram su primogénito, Buna, Orem, Osem, y Achîa."
+ },
+ {
+  "cap": 2,
+  "vers": 26,
+  "texto": "Y tuvo Jerameel otra mujer llamada Atara, que fue madre de Onam."
+ },
+ {
+  "cap": 2,
+  "vers": 27,
+  "texto": "Y los hijos de Ram primogénito de Jerameel fueron Maas, Jamín, y Acar."
+ },
+ {
+  "cap": 2,
+  "vers": 28,
+  "texto": "Y los hijos de Onam fueron Sammai, y Jada. Los hijos de Sammai: Nadab, y Abisur."
+ },
+ {
+  "cap": 2,
+  "vers": 29,
+  "texto": "Y el nombre de la mujer de Abisur fue Abihail, la cual le parió a Abán, y a Molib."
+ },
+ {
+  "cap": 2,
+  "vers": 30,
+  "texto": "Y los hijos de Nadab: Seled y Aphaim. Y Seled murió sin hijos."
+ },
+ {
+  "cap": 2,
+  "vers": 31,
+  "texto": "E Isi fue hijo de Aphaim; y Sesam, hijo de Isi; e hijo de Sesam, Alai."
+ },
+ {
+  "cap": 2,
+  "vers": 32,
+  "texto": "Los hijos de Jada hermano de Simmai: Jeter y Jonatán. Y murió Jeter sin hijos."
+ },
+ {
+  "cap": 2,
+  "vers": 33,
+  "texto": "Y los hijos de Jonatán: Peleth, y Zaza. Estos fueron los hijos de Jerameel."
+ },
+ {
+  "cap": 2,
+  "vers": 34,
+  "texto": "Y Sesán no tuvo hijos, sino hijas."
+ },
+ {
+  "cap": 2,
+  "vers": 35,
+  "texto": "Y tuvo Sesán un siervo Egipcio, llamado Jarha, al cual dio Sesán por mujer a su hija; y ella le parió a Athai."
+ },
+ {
+  "cap": 2,
+  "vers": 36,
+  "texto": "Y Athai engendró a Natán, y Natán engendró a Zabad:"
+ },
+ {
+  "cap": 2,
+  "vers": 37,
+  "texto": "Y Zabad engendró a Ephlal, y Ephlal engendró a Obed;"
+ },
+ {
+  "cap": 2,
+  "vers": 38,
+  "texto": "Y Obed engendró a Jehú, y Jehú engendró a Azarías;"
+ },
+ {
+  "cap": 2,
+  "vers": 39,
+  "texto": "Y Azarías engendró a Heles, y Heles engedró a Elasa;"
+ },
+ {
+  "cap": 2,
+  "vers": 40,
+  "texto": "Elasa engendró a Sismai, y Sismai engendró a Sallum;"
+ },
+ {
+  "cap": 2,
+  "vers": 41,
+  "texto": "Y Sallum engendró a Jecamía, y Jecamía engendró a Elisama."
+ },
+ {
+  "cap": 2,
+  "vers": 42,
+  "texto": "Los hijos de Caleb hermano de Jerameel fueron Mesa su primogénito, que fue el padre de Zif; y los hijos de Maresa padre de Hebrón."
+ },
+ {
+  "cap": 2,
+  "vers": 43,
+  "texto": "Y los hijos de Hebrón: Core, y Thaphua, y Recem, y Sema."
+ },
+ {
+  "cap": 2,
+  "vers": 44,
+  "texto": "Y Sema engendró a Raham, padre de Jorcaam; y Recem engendró a Sammai."
+ },
+ {
+  "cap": 2,
+  "vers": 45,
+  "texto": "Maón fue hijo de Sammai, y Maón padre de Bet-zur."
+ },
+ {
+  "cap": 2,
+  "vers": 46,
+  "texto": "Y Efa, concubina de Caleb, le parió a Harán, y a Mosa, y a Gazez. Y Harán engendró a Gazez."
+ },
+ {
+  "cap": 2,
+  "vers": 47,
+  "texto": "Y los hijos de Joddai: Regem, Jotam, Gesán, Pelet, Epho, y Saaph."
+ },
+ {
+  "cap": 2,
+  "vers": 48,
+  "texto": "Maaca, concubina de Caleb, le parió a Sebet, y a Thirana."
+ },
+ {
+  "cap": 2,
+  "vers": 49,
+  "texto": "Y también le parió a Saaph padre de Madmannah, y a Seva padre de Macbena, y padre de Ghiba. Y Acsa fue hija de Caleb."
+ },
+ {
+  "cap": 2,
+  "vers": 50,
+  "texto": "Estos fueron los hijos de Caleb, hijo de Hur, primogénito de Efrata: Sobal, padre de Quiriat-jearim;"
+ },
+ {
+  "cap": 2,
+  "vers": 51,
+  "texto": "Salma, padre de Bet-lehem; Hareph, padre de Bet-gader."
+ },
+ {
+  "cap": 2,
+  "vers": 52,
+  "texto": "Y los hijos de Sobal padre de Quiriat-jearim fueron Haroeh, la mitad de los Manahethitas."
+ },
+ {
+  "cap": 2,
+  "vers": 53,
+  "texto": "Y las familias de Quiriat-jearim fueron los Ithreos, y los Phuteos, y los Samatheos, y los Misraiteos; de los cuales salieron los Soratitas, y los Estaolitas."
+ },
+ {
+  "cap": 2,
+  "vers": 54,
+  "texto": "Los hijos de Salma: Bet-lehem, y los Nethophatitas, [los cuales son] las coronas de la casa de Joab, y de la mitad de los Manahethitas, los Soraitas."
+ },
+ {
+  "cap": 2,
+  "vers": 55,
+  "texto": "Y las familias de los escribas, que moraban en Jabes, fueron los Thiratheos, Simatheos, Sucatheos; los cuales son los Cineos que vinieron de Hamat, padre de la casa de Recab."
+ },
+ {
+  "cap": 3,
+  "vers": 1,
+  "texto": "ESTOS son los hijos de David, que le nacieron en Hebrón: Amnón el primogénito, de Achînoam Jezreelita; el segundo, Daniel, de Abigail de Carmelo;"
+ },
+ {
+  "cap": 3,
+  "vers": 2,
+  "texto": "El tercero, Absalom, hijo de Maaca hija de Talmai rey de Gesur; el cuarto, Adonías hijo de Aggith;"
+ },
+ {
+  "cap": 3,
+  "vers": 3,
+  "texto": "El quinto, Sefatías, de Abithal; el sexto, Itream, de Egla su mujer."
+ },
+ {
+  "cap": 3,
+  "vers": 4,
+  "texto": "Estos seis le nacieron en Hebrón, donde reinó siete años y seis meses: y en Jerusalén reinó treinta y tres años."
+ },
+ {
+  "cap": 3,
+  "vers": 5,
+  "texto": "Estos cuatro le nacieron en Jerusalén: Simma, Sobab, Natán, y Salomón, de Bet-sua hija de Ammiel."
+ },
+ {
+  "cap": 3,
+  "vers": 6,
+  "texto": "Y [otros] nueve: Ibaar, Elisama, y Elifelet,"
+ },
+ {
+  "cap": 3,
+  "vers": 7,
+  "texto": "Noga, Nepheg, y Japhia,"
+ },
+ {
+  "cap": 3,
+  "vers": 8,
+  "texto": "Elisama, Eliada, y Elifelet."
+ },
+ {
+  "cap": 3,
+  "vers": 9,
+  "texto": "Todos estos fueron los hijos de David, sin los hijos de las concubinas. Y Tamar fue hermana de ellos."
+ },
+ {
+  "cap": 3,
+  "vers": 10,
+  "texto": "Hijo de Salomón fue Roboam, cuyo hijo [fue] Abía, del cual [fue] hijo Asa, cuyo hijo [fue] Josafat;"
+ },
+ {
+  "cap": 3,
+  "vers": 11,
+  "texto": "De quien [fue] hijo Joram, cuyo hijo [fue] Ocozías, hijo del cual [fue] Joas;"
+ },
+ {
+  "cap": 3,
+  "vers": 12,
+  "texto": "Del cual [fue] hijo Amasías, cuyo hijo [fue] Azarías, e hijo de éste Jotam;"
+ },
+ {
+  "cap": 3,
+  "vers": 13,
+  "texto": "E hijo del cual [fue] Acaz, del que [fue] hijo Ezequías, cuyo hijo [fue] Manasés;"
+ },
+ {
+  "cap": 3,
+  "vers": 14,
+  "texto": "Del cual [fue] hijo Amón, cuyo hijo [fue] Josías."
+ },
+ {
+  "cap": 3,
+  "vers": 15,
+  "texto": "Y los hijos de Josías: Johanán su primogénito, el segundo Joacim, el tercero Sedecías, el cuarto Sallum."
+ },
+ {
+  "cap": 3,
+  "vers": 16,
+  "texto": "Los hijos de Joacim: Jeconías su hijo, hijo del cual [fue] Sedecías."
+ },
+ {
+  "cap": 3,
+  "vers": 17,
+  "texto": "Y los hijos de Jeconías: Asir, Salatiel,"
+ },
+ {
+  "cap": 3,
+  "vers": 18,
+  "texto": "Mechiram, Pedaía, Seneaser, y Jecamía, Hosama, y Nedabía."
+ },
+ {
+  "cap": 3,
+  "vers": 19,
+  "texto": "Y los hijos de Pedaía: Zorobabel, y Simi. Y los hijos de Zorobabel: Mesullam, Hananías, y Selomit su hermana."
+ },
+ {
+  "cap": 3,
+  "vers": 20,
+  "texto": "Y [de Mesullam]: Hasuba, Ohel, y Berequías, Hasadía, y Jusabhesed; cinco [en todos]."
+ },
+ {
+  "cap": 3,
+  "vers": 21,
+  "texto": "Los hijos de Hananías: Pelatías, y Jesaías, hijo de Rephaías, hijo de Arnán, hijo de Obdías, hijo de Secanías."
+ },
+ {
+  "cap": 3,
+  "vers": 22,
+  "texto": "Hijo de Secanías [fue] Semaías; y los hijos de Semaías: Hattus, Igheal, Barias, Nearías, y Safat; seis."
+ },
+ {
+  "cap": 3,
+  "vers": 23,
+  "texto": "Los hijos de Nearías [fueron] estos tres: Elioenai, Ezequías, y Azricam."
+ },
+ {
+  "cap": 3,
+  "vers": 24,
+  "texto": "Los hijos de Elioenai [fueron] estos siete: Odavias, Eliasib, Palaías, Accub, Johanán, Dalaías, y Anani."
+ },
+ {
+  "cap": 4,
+  "vers": 1,
+  "texto": "LOS hijos de Judá: Fares, Hesrón, Carmi, Hur, y Sobal."
+ },
+ {
+  "cap": 4,
+  "vers": 2,
+  "texto": "Y Reaias hijo de Sobal, engendró a Jahat; y Jahat engendró a Ahumai y a Laad. Estas son las familias de los Sorathitas."
+ },
+ {
+  "cap": 4,
+  "vers": 3,
+  "texto": "Y estas son las del padre de Etam: Jezreel, Isma, e Ibdas. Y el nombre de su hermana fue Haslelponi."
+ },
+ {
+  "cap": 4,
+  "vers": 4,
+  "texto": "Y Penuel [fue] padre de Gedor, y Ezer padre de Husa. Estos fueron los hijos de Hur, primogénito de Efrata, padre de Bet-lehem."
+ },
+ {
+  "cap": 4,
+  "vers": 5,
+  "texto": "Y Asur padre de Tecoa tuvo dos mujeres, [a saber], Helea, y Naara."
+ },
+ {
+  "cap": 4,
+  "vers": 6,
+  "texto": "Y Naara le parió a Auzam, y a Hefer, a Themeni, y a Ahastari. Estos fueron los hijos de Naara."
+ },
+ {
+  "cap": 4,
+  "vers": 7,
+  "texto": "Y los hijos de Helea: Sereth, Jesohar, Ethnán."
+ },
+ {
+  "cap": 4,
+  "vers": 8,
+  "texto": "Y Cos engendró a Anob, y a Sobeba, y la familia de Aharhel hijo de Arum."
+ },
+ {
+  "cap": 4,
+  "vers": 9,
+  "texto": "Y Jabes fue más ilustre que sus hermanos, al cual su madre llamó Jabes, diciendo: Por cuanto le parí en dolor."
+ },
+ {
+  "cap": 4,
+  "vers": 10,
+  "texto": "E invocó Jabes al Dios de Israel, diciendo: ¡Oh si me dieras bendición, y ensancharas mi término, y si tu mano fuera conmigo, y me libraras de mal, que no me dañe! E hizo Dios que le viniese lo que pidió."
+ },
+ {
+  "cap": 4,
+  "vers": 11,
+  "texto": "Y Caleb hermano de Sua engendró a Maquir, el cual fue padre de Esthón."
+ },
+ {
+  "cap": 4,
+  "vers": 12,
+  "texto": "Y Esthón engendró a Bet-rapha, a Phasea, y a Tehinna, padre de la ciudad de Naas: estos son los varones de Rechâ."
+ },
+ {
+  "cap": 4,
+  "vers": 13,
+  "texto": "Los hijos de Cenes: Otniel, y Seraiah. Los hijos de Otniel: Hathath,"
+ },
+ {
+  "cap": 4,
+  "vers": 14,
+  "texto": "Y Maonathi, el cual engendró a Ofra: y Seraiah engendró a Joab, padre de [los habitantes] en el valle [llamado de] Carisim, porque fueron artífices."
+ },
+ {
+  "cap": 4,
+  "vers": 15,
+  "texto": "Los hijos de Caleb hijo de Jefone: Iru, Ela, y Naham; e hijo de Ela, [fue] Cenez."
+ },
+ {
+  "cap": 4,
+  "vers": 16,
+  "texto": "Los hijos de Jaleleel: Zip, Ziphas, Tirias, y Asareel."
+ },
+ {
+  "cap": 4,
+  "vers": 17,
+  "texto": "Y los hijos de Ezra: Jeter, Mered, Epher, y Jalón: también engendró a Mariam, y Sammai, y a Isba, padre de Estemoa."
+ },
+ {
+  "cap": 4,
+  "vers": 18,
+  "texto": "Y su mujer Judaía le parió a Jered padre de Gedor, y a Heber padre de Soco, y a Icuthiel padre de Zanoa. Estos fueron los hijos de Bethia hija de Faraón, con la cual casó Mered."
+ },
+ {
+  "cap": 4,
+  "vers": 19,
+  "texto": "Y los hijos de la mujer de Odías, hermana de Naham, [fueron] el padre de Keila de Garmi, y Estemoa de Maachâti."
+ },
+ {
+  "cap": 4,
+  "vers": 20,
+  "texto": "Y los hijos de Simón: Amnón, y Rinna, hijo de Hanán, y Tilón. Y los hijos de Isi: Zoheth, y Benzoheth."
+ },
+ {
+  "cap": 4,
+  "vers": 21,
+  "texto": "Los hijos de Sela, hijo de Judá: Er, padre de Lechâ, y Laada, padre de Maresa, y de la familia de la casa del oficio del lino en la casa de Asbea;"
+ },
+ {
+  "cap": 4,
+  "vers": 22,
+  "texto": "Y Joacim, y los varones de Chôzeba, y Joas, y Saraph, los cuales moraron en Moab, y Jasubi-lehem, que son palabras antiguas."
+ },
+ {
+  "cap": 4,
+  "vers": 23,
+  "texto": "Estos fueron alfareros y se hallaban en medio de plantíos y cercados, los cuales moraron allá con el rey en su obra."
+ },
+ {
+  "cap": 4,
+  "vers": 24,
+  "texto": "Los hijos de Simeón: Nemuel, Jamín, Jarib, Zera, Saúl;"
+ },
+ {
+  "cap": 4,
+  "vers": 25,
+  "texto": "También Sallum su hijo, Mibsam su hijo, y Misma su hijo."
+ },
+ {
+  "cap": 4,
+  "vers": 26,
+  "texto": "Los hijos de Misma: Hamuel su hijo, Zacur su hijo, y Simi su hijo."
+ },
+ {
+  "cap": 4,
+  "vers": 27,
+  "texto": "Los hijos de Simi fueron diez y seis, y seis hijas: mas sus hermanos no tuvieron muchos hijos, ni multiplicaron toda su familia como los hijos de Judá."
+ },
+ {
+  "cap": 4,
+  "vers": 28,
+  "texto": "Y habitaron en Beer-seba, y en Molada, y en Hasar-sual,"
+ },
+ {
+  "cap": 4,
+  "vers": 29,
+  "texto": "Y en Bala, y en Esem, y en Tholad,"
+ },
+ {
+  "cap": 4,
+  "vers": 30,
+  "texto": "Y en Betuel, y en Horma, y en Siclag,"
+ },
+ {
+  "cap": 4,
+  "vers": 31,
+  "texto": "Y en Bet-marchâboth, y en Hasasusim, y en Bet-birai, y en Saaraim. Estas fueron sus ciudades hasta el reino de David."
+ },
+ {
+  "cap": 4,
+  "vers": 32,
+  "texto": "Y sus aldeas fueron Etam, Ain, Rimmón, y Tochên, y Asán, cinco pueblos;"
+ },
+ {
+  "cap": 4,
+  "vers": 33,
+  "texto": "Y todos su villajes que estaban en contorno de estas ciudades hasta Baal. Esta fue su habitación, y esta su descendencia."
+ },
+ {
+  "cap": 4,
+  "vers": 34,
+  "texto": "Y Mesobab, y Jamlech, y Josías hijo de Amasías;"
+ },
+ {
+  "cap": 4,
+  "vers": 35,
+  "texto": "Joel, y Jehú hijo de Josibias, hijo de Seraíah, hijo de Aziel;"
+ },
+ {
+  "cap": 4,
+  "vers": 36,
+  "texto": "Y Elioenai, Jacoba, Jesohaía, Asaías, Adiel, Jesimiel, Benaías;"
+ },
+ {
+  "cap": 4,
+  "vers": 37,
+  "texto": "Y Ziza hijo de Siphi, hijo de Allón, hijo de Jedaía, hijo de Simri, hijo de Semaías."
+ },
+ {
+  "cap": 4,
+  "vers": 38,
+  "texto": "Estos por sus nombres son los principales que vinieron en sus familias, y que fueron multiplicados muy mucho en las casas de sus padres."
+ },
+ {
+  "cap": 4,
+  "vers": 39,
+  "texto": "Y llegaron hasta la entrada de Gador hasta el oriente del valle, buscando pastos para sus ganados."
+ },
+ {
+  "cap": 4,
+  "vers": 40,
+  "texto": "Y hallaron gruesos y buenos pastos, y tierra ancha y espaciosa, y quieta y reposada, porque los de Cam la habitaban de antes."
+ },
+ {
+  "cap": 4,
+  "vers": 41,
+  "texto": "Y estos que han sido escritos por [sus] nombres, vinieron en días de Ezequías rey de Judá, y desbarataron sus tiendas y estancias que allí hallaron, y destruyéronlos, hasta hoy, y habitaron allí en lugar de ellos; por cuanto había allí pastos para sus ganados."
+ },
+ {
+  "cap": 4,
+  "vers": 42,
+  "texto": "Y asimismo quinientos hombres de ellos, de los hijos de Simeón, se fueron al monte de Seir, llevando por capitanes a Pelatía, y a Nearías, y a Rephaías, y a Uzziel, hijos de Isi;"
+ },
+ {
+  "cap": 4,
+  "vers": 43,
+  "texto": "E hirieron a las reliquias que habían quedado de Amalec, y habitaron allí hasta hoy."
+ },
+ {
+  "cap": 5,
+  "vers": 1,
+  "texto": "Y LOS hijos de Rubén, primogénito de Israel, (porque él era el primogénito, mas como violó el lecho de su padre, sus derechos de primogenitura fueron dados a los hijos de José, hijo de Israel; y no fue contado por primogénito."
+ },
+ {
+  "cap": 5,
+  "vers": 2,
+  "texto": "Porque Judá fue el mayorazgo sobre sus hermanos, y el príncipe de ellos: mas el derecho de primogenitura fue de José.)"
+ },
+ {
+  "cap": 5,
+  "vers": 3,
+  "texto": "[Fueron pues] los hijos de Rubén, primogénito de Israel: Enoc, Phallu, Esrón y Carmi."
+ },
+ {
+  "cap": 5,
+  "vers": 4,
+  "texto": "Los hijos de Joel: Semaías su hijo, Gog su hijo, Simi su hijo;"
+ },
+ {
+  "cap": 5,
+  "vers": 5,
+  "texto": "Michâ su hijo, Recaía su hijo, Baal su hijo;"
+ },
+ {
+  "cap": 5,
+  "vers": 6,
+  "texto": "Beera su hijo, el cual fue trasportado por Thiglath-pilneser rey de los Asirios. Este era principal de los Rubenitas."
+ },
+ {
+  "cap": 5,
+  "vers": 7,
+  "texto": "Y sus hermanos por sus familias, cuando eran contados en sus descendencias, tenían por príncipes a Jeiel y a Zacarías."
+ },
+ {
+  "cap": 5,
+  "vers": 8,
+  "texto": "Y Bela hijo de Azaz, hijo de Sema, hijo de Joel, habitó en Aroer hasta Nebo y Baal-meón."
+ },
+ {
+  "cap": 5,
+  "vers": 9,
+  "texto": "Habitó también desde el oriente hasta la entrada del desierto desde el río Eufrates: porque tenía muchos ganados en la tierra de Galaad."
+ },
+ {
+  "cap": 5,
+  "vers": 10,
+  "texto": "Y en los días de Saúl trajeron guerra contra los Agarenos, los cuales cayeron en su mano; y ellos habitaron en sus tiendas sobre toda la haz oriental de Galaad."
+ },
+ {
+  "cap": 5,
+  "vers": 11,
+  "texto": "Y los hijos de Gad habitaron enfrente de ellos en la tierra de Basán hasta Salca."
+ },
+ {
+  "cap": 5,
+  "vers": 12,
+  "texto": "Y Joel fue el principal en Basán, el segundo Sephán, luego Janai, después Safat."
+ },
+ {
+  "cap": 5,
+  "vers": 13,
+  "texto": "Y sus hermanos, según las familias de sus padres, fueron Michâel, Mesullam, Seba, Jorai, Jachân, Zia, y Heber; [en todos] siete."
+ },
+ {
+  "cap": 5,
+  "vers": 14,
+  "texto": "Estos fueron los hijos de Abihail hijo de Huri, hijo de Jaroa, hijo de Galaad, hijo de Michâel, hijo de Jesiaí, hijo de Jaddo, hijo de Buz."
+ },
+ {
+  "cap": 5,
+  "vers": 15,
+  "texto": "También Ahí, hijo de Abdiel, hijo de Guni, [fue] principal en la casa de sus padres."
+ },
+ {
+  "cap": 5,
+  "vers": 16,
+  "texto": "Los cuales habitaron en Galaad, en Basán, y en sus aldeas, y en todos los ejidos de Sarón hasta salir de ellos."
+ },
+ {
+  "cap": 5,
+  "vers": 17,
+  "texto": "Todos estos fueron contados por sus generaciones en días de Jothán rey de Judá, y en días de Jeroboam rey de Israel."
+ },
+ {
+  "cap": 5,
+  "vers": 18,
+  "texto": "Los hijos de Rubén, y de Gad, y la media tribu de Manasés, hombres valientes, hombres que traían escudo y espada, que entesaban arco, y diestros en guerra, eran cuarenta y cuatro mil setecientos y sesenta que salían a batalla."
+ },
+ {
+  "cap": 5,
+  "vers": 19,
+  "texto": "Y tuvieron guerra con los Agarenos, y Jethur, y Naphis, y Nodab."
+ },
+ {
+  "cap": 5,
+  "vers": 20,
+  "texto": "Y fueron ayudados contra ellos, y los Agarenos se dieron en sus manos, y todos los que con ellos estaban; porque clamaron a Dios en la guerra, y fueles favorable, porque esperaron en él."
+ },
+ {
+  "cap": 5,
+  "vers": 21,
+  "texto": "Y tomaron sus ganados, cincuenta mil camellos, y doscientas cincuenta mil ovejas, dos mil asnos, y cien mil personas."
+ },
+ {
+  "cap": 5,
+  "vers": 22,
+  "texto": "Y cayeron muchos heridos, porque la guerra era de Dios; y habitaron en sus lugares hasta la transmigración."
+ },
+ {
+  "cap": 5,
+  "vers": 23,
+  "texto": "Y los hijos de la media tribu de Manasés habitaron en la tierra, desde Basán hasta Baal-Hermón, y Senir y el monte de Hermón, multiplicados en gran manera."
+ },
+ {
+  "cap": 5,
+  "vers": 24,
+  "texto": "Y estas fueron las cabezas de las casas de sus padres: Epher, Isi, y Eliel, Azriel, y Jeremías, y Odavia, y Jadiel, hombres valientes y de esfuerzo, varones de nombre y cabeceras de las casas de sus padres."
+ },
+ {
+  "cap": 5,
+  "vers": 25,
+  "texto": "Mas se rebelaron contra el Dios de sus padres, y fornicaron siguiendo los dioses de los pueblos de la tierra, a los cuales había Jehová quitado de delante de ellos."
+ },
+ {
+  "cap": 5,
+  "vers": 26,
+  "texto": "Por lo cual el Dios de Israel excitó el espíritu de Phul rey de los Asirios, y el espíritu de Thiglath-pilneser rey de los Asirios, el cual trasportó a los Rubenitas y Gaditas y a la media tribu de Manasés, y llevolos a Halad, y a Habor y a Ara, y al río de Gozán, hasta hoy."
+ },
+ {
+  "cap": 6,
+  "vers": 1,
+  "texto": "LOS hijos de Leví: Gersón, Coat, y Merari."
+ },
+ {
+  "cap": 6,
+  "vers": 2,
+  "texto": "Los hijos de Coat: Amram, Ishar, Hebrón y Uzziel."
+ },
+ {
+  "cap": 6,
+  "vers": 3,
+  "texto": "Los hijos de Amram: Aarón, Moisés, y Mariam. Los hijos de Aarón: Nadab, Abiú, Eleazar, e Itamar."
+ },
+ {
+  "cap": 6,
+  "vers": 4,
+  "texto": "Eleazar engendró a Finees, y Finees engendró a Abisua:"
+ },
+ {
+  "cap": 6,
+  "vers": 5,
+  "texto": "Y Abisua engendró a Bucci, y Bucci engendró a Uzzi;"
+ },
+ {
+  "cap": 6,
+  "vers": 6,
+  "texto": "Y Uzzi engendró a Zeraías, y Zeraías engendró a Meraioth;"
+ },
+ {
+  "cap": 6,
+  "vers": 7,
+  "texto": "Y Meraioth engendró a Amarías, y Amarías engendró a Achîtob;"
+ },
+ {
+  "cap": 6,
+  "vers": 8,
+  "texto": "Y Achîtob engendró a Sadoc, y Sadoc engendró a Achîmaas;"
+ },
+ {
+  "cap": 6,
+  "vers": 9,
+  "texto": "Y Achîmaas engendró a Azarías, y Azarías engendró a Johanan;"
+ },
+ {
+  "cap": 6,
+  "vers": 10,
+  "texto": "Y Johanan engendró a Azarías, el que tuvo el sacerdocio en la casa que Salomón edificó en Jerusalén;"
+ },
+ {
+  "cap": 6,
+  "vers": 11,
+  "texto": "Y Azarías engendró a Amarías, y Amarías engendró a Achîtob;"
+ },
+ {
+  "cap": 6,
+  "vers": 12,
+  "texto": "Y Achîtob engendró a Sadoc, y Sadoc engendró a Sallum;"
+ },
+ {
+  "cap": 6,
+  "vers": 13,
+  "texto": "Y Sallum engendró a Hilcías, e Hilcías engendró a Azarías;"
+ },
+ {
+  "cap": 6,
+  "vers": 14,
+  "texto": "Y Azarías engendró a Seraíah, y Seraíah engendró a Josadec."
+ },
+ {
+  "cap": 6,
+  "vers": 15,
+  "texto": "Y Josadec fue [cautivo] cuando Jehová trasportó a Judá y a Jerusalén por mano de Nabucodonosor."
+ },
+ {
+  "cap": 6,
+  "vers": 16,
+  "texto": "Los hijos de Leví: Gersón, Coat, y Merari."
+ },
+ {
+  "cap": 6,
+  "vers": 17,
+  "texto": "Y estos son los nombres de los hijos de Gersón: Libni, y Simi."
+ },
+ {
+  "cap": 6,
+  "vers": 18,
+  "texto": "Los hijos de Coat: Amram, Ishar, Hebrón, y Uzziel."
+ },
+ {
+  "cap": 6,
+  "vers": 19,
+  "texto": "Los hijos de Merari: Mahali, y Musi. Estas son las familias de Leví, según sus descendencias."
+ },
+ {
+  "cap": 6,
+  "vers": 20,
+  "texto": "Gersón: Libni su hijo, Joath su hijo, Zimma su hijo,"
+ },
+ {
+  "cap": 6,
+  "vers": 21,
+  "texto": "Joab su hijo, Iddo su hijo, Zera su hijo, Jeothrai su hijo."
+ },
+ {
+  "cap": 6,
+  "vers": 22,
+  "texto": "Los hijos de Coat: Aminadab su hijo, Coré su hijo, Asir su hijo,"
+ },
+ {
+  "cap": 6,
+  "vers": 23,
+  "texto": "Elcana su hijo, Abiasaph su hijo, Asir su hijo,"
+ },
+ {
+  "cap": 6,
+  "vers": 24,
+  "texto": "Thahath su hijo, Uriel su hijo, Uzzia su hijo, y Saúl su hijo."
+ },
+ {
+  "cap": 6,
+  "vers": 25,
+  "texto": "Los hijos de Elcana: Amasai, Achîmoth, y Elcana."
+ },
+ {
+  "cap": 6,
+  "vers": 26,
+  "texto": "Los hijos de Elcana: Sophai su hijo, Nahath su hijo,"
+ },
+ {
+  "cap": 6,
+  "vers": 27,
+  "texto": "Eliab su hijo, Jeroham su hijo, Elcana su hijo."
+ },
+ {
+  "cap": 6,
+  "vers": 28,
+  "texto": "Los hijos de Samuel: el primogénito Vasni, y Abías."
+ },
+ {
+  "cap": 6,
+  "vers": 29,
+  "texto": "Los hijos de Merari: Mahali, Libni su hijo, Simi su hijo, Uzza su hijo,"
+ },
+ {
+  "cap": 6,
+  "vers": 30,
+  "texto": "Sima su hijo, Haggía su hijo, Assía su hijo."
+ },
+ {
+  "cap": 6,
+  "vers": 31,
+  "texto": "Y estos son a los que David dio cargo de las cosas de la música de la casa de Jehová, después que el arca tuvo reposo:"
+ },
+ {
+  "cap": 6,
+  "vers": 32,
+  "texto": "Los cuales servían delante de la tienda del tabernáculo del testimonio en cantares, hasta que Salomón edificó la casa de Jehová en Jerusalén: después estuvieron en su ministerio según su costumbre."
+ },
+ {
+  "cap": 6,
+  "vers": 33,
+  "texto": "Estos pues con sus hijos asistían: de los hijos de Coat, Hemán cantor, hijo de Joel, hijo de Samuel;"
+ },
+ {
+  "cap": 6,
+  "vers": 34,
+  "texto": "Hijo de Elcana, hijo de Jeroham, hijo de Eliel, hijo de Thoa;"
+ },
+ {
+  "cap": 6,
+  "vers": 35,
+  "texto": "Hijo de Suph, hijo de Elcana, hijo Mahath, hijo de Amasai;"
+ },
+ {
+  "cap": 6,
+  "vers": 36,
+  "texto": "Hijo de Elcana, hijo de Joel, hijo de Azarías, hijo de Sofonías;"
+ },
+ {
+  "cap": 6,
+  "vers": 37,
+  "texto": "Hijo de Thahat, hijo de Asir, hijo de Abiasaph, hijo de Core;"
+ },
+ {
+  "cap": 6,
+  "vers": 38,
+  "texto": "Hijo de Ishar, hijo de Coat, hijo de Leví, hijo de Israel."
+ },
+ {
+  "cap": 6,
+  "vers": 39,
+  "texto": "Y su hermano Asaf, el cual estaba a su mano derecha: Asaf, hijo de Berachîas, hijo de Sima;"
+ },
+ {
+  "cap": 6,
+  "vers": 40,
+  "texto": "Hijo de Michâel, hijo de Baasías, hijo de Malquías;"
+ },
+ {
+  "cap": 6,
+  "vers": 41,
+  "texto": "Hijo de Athanai, hijo de Zera, hijo de Adaia;"
+ },
+ {
+  "cap": 6,
+  "vers": 42,
+  "texto": "Hijo de Etán, hijo de Zimma, hijo de Simi;"
+ },
+ {
+  "cap": 6,
+  "vers": 43,
+  "texto": "Hijo de Jahat, hijo de Gersón, hijo de Leví."
+ },
+ {
+  "cap": 6,
+  "vers": 44,
+  "texto": "Mas los hijos de Merari sus hermanos estaban a la mano siniestra, [es a saber], Etán hijo de Chîsi, hijo de Abdi, hijo de Maluch;"
+ },
+ {
+  "cap": 6,
+  "vers": 45,
+  "texto": "Hijo de Hasabías, hijo de Amasías, hijo de Hilcías;"
+ },
+ {
+  "cap": 6,
+  "vers": 46,
+  "texto": "Hijo de Amasai, hijo de Bani, hijo de Semer;"
+ },
+ {
+  "cap": 6,
+  "vers": 47,
+  "texto": "Hijo de Mahali, hijo de Musi, hijo de Merari, hijo de Leví."
+ },
+ {
+  "cap": 6,
+  "vers": 48,
+  "texto": "Y sus hermanos los Levitas fueron puestos sobre todo el ministerio del tabernáculo de la casa de Dios."
+ },
+ {
+  "cap": 6,
+  "vers": 49,
+  "texto": "Mas Aarón y sus hijos ofrecían perfume sobre el altar del holocausto, y sobre el altar del perfume, en toda la obra del lugar santísimo, y para hacer las expiaciones sobre Israel, conforme a todo lo que Moisés siervo de Dios había mandado."
+ },
+ {
+  "cap": 6,
+  "vers": 50,
+  "texto": "Y los hijos de Aarón son estos: Eleazar su hijo, Finees su hijo, Abisua su hijo;"
+ },
+ {
+  "cap": 6,
+  "vers": 51,
+  "texto": "Bucci su hijo, Uzzi su hijo, Zeraías su hijo;"
+ },
+ {
+  "cap": 6,
+  "vers": 52,
+  "texto": "Meraioth su hijo, Amarías su hijo, Achîtob su hijo;"
+ },
+ {
+  "cap": 6,
+  "vers": 53,
+  "texto": "Sadoc su hijo, Achîmaas su hijo."
+ },
+ {
+  "cap": 6,
+  "vers": 54,
+  "texto": "Y estas son sus habitaciones, conforme a sus domicilios y sus términos, [las] de los hijos de Aarón por las familias de los Coatitas, porque de ellos fue la suerte:"
+ },
+ {
+  "cap": 6,
+  "vers": 55,
+  "texto": "Les dieron pues a Hebrón en tierra de Judá, y sus ejidos alrededor de ella."
+ },
+ {
+  "cap": 6,
+  "vers": 56,
+  "texto": "Mas el territorio de la ciudad y sus aldeas se dieron a Caleb, hijo de Jefone."
+ },
+ {
+  "cap": 6,
+  "vers": 57,
+  "texto": "Y a los hijos de Aarón dieron las ciudades de Judá de acogimiento, [es a saber], a Hebrón, y a Libna con sus ejidos;"
+ },
+ {
+  "cap": 6,
+  "vers": 58,
+  "texto": "A Jathir, y Estemoa con sus ejidos, y a Hilem con sus ejidos, y a Debir con sus ejidos;"
+ },
+ {
+  "cap": 6,
+  "vers": 59,
+  "texto": "A Asán con sus ejidos, y a Bet-semes con sus ejidos:"
+ },
+ {
+  "cap": 6,
+  "vers": 60,
+  "texto": "Y de la tribu de Benjamín, a Geba con sus ejidos, y a Alemeth con sus ejidos, y a Anatot con sus ejidos. Todas sus ciudades fueron trece ciudades, [repartidas] por sus linajes."
+ },
+ {
+  "cap": 6,
+  "vers": 61,
+  "texto": "A los hijos de Coat, que quedaron de su parentela, [dieron] diez ciudades de la media tribu de Manasés por suerte."
+ },
+ {
+  "cap": 6,
+  "vers": 62,
+  "texto": "Y a los hijos de Gersón, por sus linajes, [dieron] de la tribu de Isacar, y de la tribu de Aser, y de la tribu de Neftalí, y de la tribu de Manasés en Basán, trece ciudades."
+ },
+ {
+  "cap": 6,
+  "vers": 63,
+  "texto": "Y a los hijos de Merari, por sus linajes, de la tribu de Rubén, y de la tribu de Gad, y de la tribu de Zabulón, [se dieron] por suerte doce ciudades."
+ },
+ {
+  "cap": 6,
+  "vers": 64,
+  "texto": "Y dieron los hijos de Israel a los Levitas ciudades con sus ejidos."
+ },
+ {
+  "cap": 6,
+  "vers": 65,
+  "texto": "Y dieron por suerte de la tribu de los hijos de Judá, y de la tribu de los hijos de Simeón, y de la tribu de los hijos de Benjamín, las ciudades que nombraron por sus nombres."
+ },
+ {
+  "cap": 6,
+  "vers": 66,
+  "texto": "Y a los linajes de los hijos de Coat [dieron] ciudades con sus términos de la tribu de Efraín."
+ },
+ {
+  "cap": 6,
+  "vers": 67,
+  "texto": "Y diéronles las ciudades de acogimiento, a Siquem con sus ejidos en el monte de Efraín, y a Gezer con sus ejidos,"
+ },
+ {
+  "cap": 6,
+  "vers": 68,
+  "texto": "Y a Jocmeam con sus ejidos, y a Bet-oron con sus ejidos,"
+ },
+ {
+  "cap": 6,
+  "vers": 69,
+  "texto": "Y a Ajalón con sus ejidos, y a Gat-rimmón con sus ejidos."
+ },
+ {
+  "cap": 6,
+  "vers": 70,
+  "texto": "De la media tribu de Manasés, a Aner con sus ejidos, y a Bilam con sus ejidos, para los del linaje de los hijos de Coat que habían quedado."
+ },
+ {
+  "cap": 6,
+  "vers": 71,
+  "texto": "Y a los hijos de Gersón [dieron] de la familia de la media tribu de Manasés, a Golan en Basán con sus ejidos y a Astharoth con sus ejidos;"
+ },
+ {
+  "cap": 6,
+  "vers": 72,
+  "texto": "Y de la tribu de Isacar, a Cedes con sus ejidos, a Dobrath con sus ejidos,"
+ },
+ {
+  "cap": 6,
+  "vers": 73,
+  "texto": "Y a Ramot con sus ejidos, y a Anem con sus ejidos;"
+ },
+ {
+  "cap": 6,
+  "vers": 74,
+  "texto": "Y de la tribu de Aser, a Masal con sus ejidos, y a Abdón con sus ejidos,"
+ },
+ {
+  "cap": 6,
+  "vers": 75,
+  "texto": "Y a Ucoc con sus ejidos, y a Rehob con sus ejidos;"
+ },
+ {
+  "cap": 6,
+  "vers": 76,
+  "texto": "Y de la tribu de Neftalí, a Cedes en Galilea con sus ejidos, y a Ammón con sus ejidos, a Quiriat-jearim con sus ejidos."
+ },
+ {
+  "cap": 6,
+  "vers": 77,
+  "texto": "Y a los hijos de Merari que habían quedado, [dieron] de la tribu de Zabulón a Rimmono con sus ejidos, y a Tabor con sus ejidos;"
+ },
+ {
+  "cap": 6,
+  "vers": 78,
+  "texto": "Y de la otra parte del Jordán de Jericó, al oriente del Jordán, [dieron], de la tribu de Rubén, a Beser en el desierto con sus ejidos; y a Jasa con sus ejidos,"
+ },
+ {
+  "cap": 6,
+  "vers": 79,
+  "texto": "Y a Chêdemoth con sus ejidos, y a Mephaath con sus ejidos;"
+ },
+ {
+  "cap": 6,
+  "vers": 80,
+  "texto": "Y de la tribu de Gad, a Ramot en Galaad con sus ejidos, y a Mahanaim con sus ejidos,"
+ },
+ {
+  "cap": 6,
+  "vers": 81,
+  "texto": "Y a Hesbón con sus ejidos, y a Jacer con sus ejidos."
+ },
+ {
+  "cap": 7,
+  "vers": 1,
+  "texto": "LOS hijos de Isacar, cuatro: Tola, Phúa, Jabsub, y Simrón."
+ },
+ {
+  "cap": 7,
+  "vers": 2,
+  "texto": "Los hijos de Tola: Uzzi, Rephaías, Jeriel, Jamai, Jibsam y Samuel, cabezas en las familias de sus padres. De Tola fueron contados por sus linajes en el tiempo de David, veintidós mil seiscientos hombres muy valerosos."
+ },
+ {
+  "cap": 7,
+  "vers": 3,
+  "texto": "Hijo de Uzzi fue Izrahías; y los hijos de Izrahías: Michâel, Obadías, Joel, e Isías: todos, cinco príncipes."
+ },
+ {
+  "cap": 7,
+  "vers": 4,
+  "texto": "Y había con ellos en sus linajes, por las familias de sus padres, treinta y seis mil [hombres] de guerra: porque tuvieron muchas mujeres e hijos."
+ },
+ {
+  "cap": 7,
+  "vers": 5,
+  "texto": "Y sus hermanos por todas las familias de Isacar, contados todos por sus genealogías, eran ochenta y siete mil [hombres] valientes en extremo."
+ },
+ {
+  "cap": 7,
+  "vers": 6,
+  "texto": "Los [hijos] de Benjamín fueron tres: Bela, Bequer, y Jediael."
+ },
+ {
+  "cap": 7,
+  "vers": 7,
+  "texto": "Los hijos de Bela: Esbon, Uzzi, Uzziel, Jerimot, e Iri; cinco cabezas de casas de linajes, hombres de gran valor, y de cuya descendencia fueron contados veintidós mil treinta y cuatro."
+ },
+ {
+  "cap": 7,
+  "vers": 8,
+  "texto": "Los hijos de Bequer: Zemira, Joas, Eliezer, Elioenai, Omri, Jerimot, Abías, Anatot y Alemeth; todos estos fueron hijos de Bequer."
+ },
+ {
+  "cap": 7,
+  "vers": 9,
+  "texto": "Y contados por sus descendencias, por sus linajes, los que eran cabezas de sus familias, [resultaron] veinte mil y doscientos hombres de grande esfuerzo."
+ },
+ {
+  "cap": 7,
+  "vers": 10,
+  "texto": "Hijo de Jediael fue Bilhán; y los hijos de Bilhán: Jebús, Benjamín, Aod, Quenaana, Zethán, Tarsis, y Ahisahar."
+ },
+ {
+  "cap": 7,
+  "vers": 11,
+  "texto": "Todos estos fueron hijos de Jediael, cabezas de familias, hombres muy valerosos, diecisiete mil y doscientos que salían a combatir en la guerra."
+ },
+ {
+  "cap": 7,
+  "vers": 12,
+  "texto": "Y Suppim y Huppim fueron hijos de Hir: y Husim, hijo de Aher."
+ },
+ {
+  "cap": 7,
+  "vers": 13,
+  "texto": "Los hijos de Neftalí: Jaoel, Guni, Jezer, y Sallum, hijos de Bilha."
+ },
+ {
+  "cap": 7,
+  "vers": 14,
+  "texto": "Los hijos de Manasés: Asriel, el cual le parió su concubina la Sira: (la cual también le parió a Maquir, padre de Galaad:"
+ },
+ {
+  "cap": 7,
+  "vers": 15,
+  "texto": "Y Maquir tomó por mujer [la hermana] de Huppim y Suppim, cuya hermana tuvo por nombre Maaca:) y el nombre del segundo fue Salphaad. Y Salphaad tuvo hijas."
+ },
+ {
+  "cap": 7,
+  "vers": 16,
+  "texto": "Y Maaca mujer de Maquir le parió un hijo, y llamole Peres; y el nombre de su hermano fue Seres, cuyos hijos fueron Ulam y Recem."
+ },
+ {
+  "cap": 7,
+  "vers": 17,
+  "texto": "Hijo de Ulam fue Bedán. Estos fueron los hijos de Galaad, hijo de Maquir, hijo de Manasés."
+ },
+ {
+  "cap": 7,
+  "vers": 18,
+  "texto": "Y su hermana Molechêt parió a Ischôd, y a Abiezer, y Mahala."
+ },
+ {
+  "cap": 7,
+  "vers": 19,
+  "texto": "Y los hijos de Semida fueron Ahián, Sechêm, Licci, y Aniam."
+ },
+ {
+  "cap": 7,
+  "vers": 20,
+  "texto": "Los hijos de Efraín: Suthela, Bered su hijo, su hijo Thahath, Elada su hijo, Thahath su hijo,"
+ },
+ {
+  "cap": 7,
+  "vers": 21,
+  "texto": "Zabad su hijo, y Suthela su hijo, Ezer, y Elad. Mas los hijos de Gat, naturales de aquella tierra, los mataron, porque vinieron a tomarles sus ganados."
+ },
+ {
+  "cap": 7,
+  "vers": 22,
+  "texto": "Y Efraín su padre hizo duelo por muchos días, y vinieron sus hermanos a consolarlo."
+ },
+ {
+  "cap": 7,
+  "vers": 23,
+  "texto": "Entrando él después a su mujer ella concibió, y parió un hijo, al cual puso por nombre Bería; por cuanto había estado en aflicción en su casa."
+ },
+ {
+  "cap": 7,
+  "vers": 24,
+  "texto": "Y su hija fue Seera, la cual edificó a Bet-oron la baja y la alta, y a Uzzen-seera."
+ },
+ {
+  "cap": 7,
+  "vers": 25,
+  "texto": "Hijo de este [Bería] fue Repha, y Reseph, y Thela su hijo, y Taán su hijo,"
+ },
+ {
+  "cap": 7,
+  "vers": 26,
+  "texto": "Laadán su hijo, Ammiud su hijo, Elisama su hijo,"
+ },
+ {
+  "cap": 7,
+  "vers": 27,
+  "texto": "Nun su hijo, Josué su hijo."
+ },
+ {
+  "cap": 7,
+  "vers": 28,
+  "texto": "Y la heredad y habitación de ellos fue Bet-el con sus aldeas: y hacia el oriente Naarán, y a la parte del occidente Gezer y sus aldeas: asimismo Siquem con sus aldeas, hasta Asa y sus aldeas;"
+ },
+ {
+  "cap": 7,
+  "vers": 29,
+  "texto": "Y a la parte de los hijos de Manasés, Bet-seán con sus aldeas, Thanach con sus aldeas, Megiddo con sus aldeas, Dor con sus aldeas. En estos [lugares] habitaron los hijos de José, hijo de Israel."
+ },
+ {
+  "cap": 7,
+  "vers": 30,
+  "texto": "Los hijos de Aser: Imna, Isua, Isui, Bería, y su hermana Sera."
+ },
+ {
+  "cap": 7,
+  "vers": 31,
+  "texto": "Los hijos de Bería: Heber, y Machîel, el cual fue padre de Birzabith."
+ },
+ {
+  "cap": 7,
+  "vers": 32,
+  "texto": "Y Heber engendró a Japhlet, Semer, Hotham, y Sua hermana de ellos."
+ },
+ {
+  "cap": 7,
+  "vers": 33,
+  "texto": "Los hijos de Japhlet: Pasac, Bimhal, y Asvath. Aquestos los hijos de Japhlet."
+ },
+ {
+  "cap": 7,
+  "vers": 34,
+  "texto": "Y los hijos de Semer: Ahi, Roega, Jehubba, y Aram."
+ },
+ {
+  "cap": 7,
+  "vers": 35,
+  "texto": "Los hijos de Helem su hermano: Sopha, Imna, Selles, y Amal."
+ },
+ {
+  "cap": 7,
+  "vers": 36,
+  "texto": "Los hijos de Sopha: Sua, Harnapher, Sual, Beri, Imra,"
+ },
+ {
+  "cap": 7,
+  "vers": 37,
+  "texto": "Beser, Hod, Samma, Silsa, Ithrán y Beera."
+ },
+ {
+  "cap": 7,
+  "vers": 38,
+  "texto": "Los hijos de Jeter: Jefone, Pispa, y Ara."
+ },
+ {
+  "cap": 7,
+  "vers": 39,
+  "texto": "Y los hijos de Ulla; Ara, y Haniel, y Resia."
+ },
+ {
+  "cap": 7,
+  "vers": 40,
+  "texto": "Y todos estos fueron hijos de Aser, cabezas de familias paternas, escogidos, esforzados, cabezas de príncipes: y contados que fueron por sus linajes entre los de armas tomar, el número de ellos fue veintiséis mil hombres."
+ },
+ {
+  "cap": 8,
+  "vers": 1,
+  "texto": "BENJAMÍN engendró a Bela su primogénito, Asbel el segundo, Ara el tercero,"
+ },
+ {
+  "cap": 8,
+  "vers": 2,
+  "texto": "Noha el cuarto, y Rapha el quinto."
+ },
+ {
+  "cap": 8,
+  "vers": 3,
+  "texto": "Y los hijos de Bela fueron Addar, Gera, Abiud,"
+ },
+ {
+  "cap": 8,
+  "vers": 4,
+  "texto": "Abisua, Naamán, Ahoa,"
+ },
+ {
+  "cap": 8,
+  "vers": 5,
+  "texto": "Y Gera, Sephuphim, y Huram."
+ },
+ {
+  "cap": 8,
+  "vers": 6,
+  "texto": "Y estos son los hijos de Ehud, estos las cabezas de padres que habitaron en Gabaa, y fueron trasportados a Manahath:"
+ },
+ {
+  "cap": 8,
+  "vers": 7,
+  "texto": "[Es a saber]: Naamán, Achîas, y Gera: éste los trasportó, y engendró a Uzza, y a Ahihud."
+ },
+ {
+  "cap": 8,
+  "vers": 8,
+  "texto": "Y Saharaim engendró hijos en la provincia de Moab, después que dejó a Husim y a Baara que eran sus mujeres."
+ },
+ {
+  "cap": 8,
+  "vers": 9,
+  "texto": "Engendró pues de Chôdes su mujer, a Jobab, Sibias, Mesa, Malchâm,"
+ },
+ {
+  "cap": 8,
+  "vers": 10,
+  "texto": "Jeus, Sochîas, y Mirma. Estos son sus hijos, cabezas de familias."
+ },
+ {
+  "cap": 8,
+  "vers": 11,
+  "texto": "Mas de Husim engendró a Abitob, y a Elphaal."
+ },
+ {
+  "cap": 8,
+  "vers": 12,
+  "texto": "Y los hijos de Elphaal: Heber, Misam, y Semeb, (el cual edificó a Ono, y a Lot con sus aldeas,)"
+ },
+ {
+  "cap": 8,
+  "vers": 13,
+  "texto": "Berías también, y Sema, que fueron las cabezas de las familias de los moradores de Ajalón, los cuales echaron a los moradores de Gat;"
+ },
+ {
+  "cap": 8,
+  "vers": 14,
+  "texto": "Y Ahío, Sasac, Jeremot;"
+ },
+ {
+  "cap": 8,
+  "vers": 15,
+  "texto": "Zebadías, Arad, Heder;"
+ },
+ {
+  "cap": 8,
+  "vers": 16,
+  "texto": "Michâel, Ispha, y Joa, hijos de Berías;"
+ },
+ {
+  "cap": 8,
+  "vers": 17,
+  "texto": "Y Zebadías, Mesullam, Hizchî, Heber;"
+ },
+ {
+  "cap": 8,
+  "vers": 18,
+  "texto": "Ismari, Izlia, y Jobab, hijos de Elphaal."
+ },
+ {
+  "cap": 8,
+  "vers": 19,
+  "texto": "Y Jacim, Zicri, Zabdi;"
+ },
+ {
+  "cap": 8,
+  "vers": 20,
+  "texto": "Elioenai, Silithai, Eliel;"
+ },
+ {
+  "cap": 8,
+  "vers": 21,
+  "texto": "Adaías, Baraías, y Simrath, hijos de Simi;"
+ },
+ {
+  "cap": 8,
+  "vers": 22,
+  "texto": "E Isphán, Heber, Eliel;"
+ },
+ {
+  "cap": 8,
+  "vers": 23,
+  "texto": "Adón, Zicri, Hanán;"
+ },
+ {
+  "cap": 8,
+  "vers": 24,
+  "texto": "Hananía, Belam, Anathothías;"
+ },
+ {
+  "cap": 8,
+  "vers": 25,
+  "texto": "Iphdaías, y Peniel, hijos de Sasac;"
+ },
+ {
+  "cap": 8,
+  "vers": 26,
+  "texto": "Y Samseri, Seharías, Atalía;"
+ },
+ {
+  "cap": 8,
+  "vers": 27,
+  "texto": "Jaarsías, Elías, Zicri, hijos de Jeroham."
+ },
+ {
+  "cap": 8,
+  "vers": 28,
+  "texto": "Estos fueron jefes principales de familias por sus linajes, y habitaron en Jerusalén."
+ },
+ {
+  "cap": 8,
+  "vers": 29,
+  "texto": "Y en Gabaón habitaron Abiga-baón, la mujer del cual se llamó Maaca:"
+ },
+ {
+  "cap": 8,
+  "vers": 30,
+  "texto": "Y su hijo primogénito, Abdón, luego Sur, Cis, Baal, Nadab,"
+ },
+ {
+  "cap": 8,
+  "vers": 31,
+  "texto": "Gedor, Ahíe, y Zechêr."
+ },
+ {
+  "cap": 8,
+  "vers": 32,
+  "texto": "Y Micloth engendró a Simea. Estos también habitaron con sus hermanos en Jerusalén, enfrente de ellos."
+ },
+ {
+  "cap": 8,
+  "vers": 33,
+  "texto": "Y Ner engendró a Cis, y Cis engendró a Saúl, y Saúl engendró a Jonatán, Malchî-súa, Abinadab, y Esbaal."
+ },
+ {
+  "cap": 8,
+  "vers": 34,
+  "texto": "Hijo de Jonatán fue Merib-baal, y Merib-baal engendró a Michâ."
+ },
+ {
+  "cap": 8,
+  "vers": 35,
+  "texto": "Los hijos de Michâ: Phitón, Melec, Thaarea y Ahaz."
+ },
+ {
+  "cap": 8,
+  "vers": 36,
+  "texto": "Y Ahaz engendró a Joadda; y Joadda engendró a Elemeth, y a Azmavet, y a Zimri; y Zimri engendró a Mosa;"
+ },
+ {
+  "cap": 8,
+  "vers": 37,
+  "texto": "Y Mosa engendró a Bina, hijo del cual fue Rapha, hijo del cual [fue] Elasa, cuyo hijo [fue] Asel."
+ },
+ {
+  "cap": 8,
+  "vers": 38,
+  "texto": "Y los hijos de Asel fueron seis, cuyos nombres son Azricam, Bochru, Ismael, Searías, Obadías, y Hanán: todos estos fueron hijos de Asel."
+ },
+ {
+  "cap": 8,
+  "vers": 39,
+  "texto": "Y los hijos de Esec su hermano: Ulam su primogénito, Jehus el segundo, Elipheleth el tercero."
+ },
+ {
+  "cap": 8,
+  "vers": 40,
+  "texto": "Y fueron los hijos de Ulam hombres valientes y vigorosos, flecheros diestros, los cuales tuvieron muchos hijos y nietos, ciento y cincuenta. Todos estos fueron de los hijos de Benjamín."
+ },
+ {
+  "cap": 9,
+  "vers": 1,
+  "texto": "Y CONTADO todo Israel por el orden de los linajes, fueron escritos en el libro de los reyes de Israel y de Judá, [que] fueron trasportados a Babilonia por su rebelión."
+ },
+ {
+  "cap": 9,
+  "vers": 2,
+  "texto": "Los primeros moradores que entraron en sus posesiones en sus ciudades, fueron así de Israel, como de los sacerdotes, Levitas, y Netineos."
+ },
+ {
+  "cap": 9,
+  "vers": 3,
+  "texto": "Y habitaron en Jerusalén de los hijos de Judá, de los hijos de Benjamín, de los hijos de Efraín y Manasés:"
+ },
+ {
+  "cap": 9,
+  "vers": 4,
+  "texto": "Urai hijo de Amiud, hijo de Omri, hijo de Imrai, hijo de Bani, de los hijos de Fares hijo de Judá."
+ },
+ {
+  "cap": 9,
+  "vers": 5,
+  "texto": "Y de Siloni, Asaías el primogénito, y sus hijos."
+ },
+ {
+  "cap": 9,
+  "vers": 6,
+  "texto": "Y de los hijos de Zara, Jehuel y sus hermanos, seiscientos noventa."
+ },
+ {
+  "cap": 9,
+  "vers": 7,
+  "texto": "Y de los hijos de Benjamín: Sallu hijo de Mesullam, hijo de Odavía, hijo de Asenua;"
+ },
+ {
+  "cap": 9,
+  "vers": 8,
+  "texto": "E Ibnías hijo de Jeroham, y Ela hijo de Uzzi, hijo de Michri; y Mesullam hijo de Sefatías, hijo de Rehuel, hijo de Ibnías."
+ },
+ {
+  "cap": 9,
+  "vers": 9,
+  "texto": "Y sus hermanos por sus linajes fueron nuevecientos cincuenta y seis. Todos estos hombres fueron cabezas de familia en las casas de sus padres."
+ },
+ {
+  "cap": 9,
+  "vers": 10,
+  "texto": "Y de los sacerdotes: Jedaía, Joiarib, Joachîm;"
+ },
+ {
+  "cap": 9,
+  "vers": 11,
+  "texto": "Y Azarías hijo de Hilcías, hijo de Mesullam, hijo de Sadoc, hijo de Meraioth, hijo de Achîtob, príncipe de la casa de Dios;"
+ },
+ {
+  "cap": 9,
+  "vers": 12,
+  "texto": "Y Adaías hijo de Jeroham, hijo de Phasur, hijo de Machîas; y Masai hijo de Adiel, hijo de Jazera, hijo de Mesullam, hijo de Mesillemith, hijo de Immer;"
+ },
+ {
+  "cap": 9,
+  "vers": 13,
+  "texto": "Y sus hermanos, cabezas de las casas de sus padres, [en número de] mil setecientos sesenta, hombres de grande eficacia en la obra del ministerio en la casa de Dios."
+ },
+ {
+  "cap": 9,
+  "vers": 14,
+  "texto": "Y de los Levitas: Semeías, hijo de Hassub, hijo de Azricam, hijo de Hasabías, de los hijos de Merari;"
+ },
+ {
+  "cap": 9,
+  "vers": 15,
+  "texto": "Y Bacbaccar, Heres, y Galal, y Mattanía hijo de Michâs, hijo de Zicri, hijo de Asaf;"
+ },
+ {
+  "cap": 9,
+  "vers": 16,
+  "texto": "Y Obadías hijo de Semeías, hijo de Galal, hijo de Iduthum: y Berachîas hijo de Asa, hijo de Elcana, el cual habitó en las aldeas de Nethophati."
+ },
+ {
+  "cap": 9,
+  "vers": 17,
+  "texto": "Y los porteros: Sallum, Accub, Talmon, Ahiman, y sus hermanos. Sallum era el jefe."
+ },
+ {
+  "cap": 9,
+  "vers": 18,
+  "texto": "Y hasta ahora entre las cuadrillas de los hijos de Leví [han sido] estos los porteros en la puerta del rey [que está] al oriente."
+ },
+ {
+  "cap": 9,
+  "vers": 19,
+  "texto": "Y Sallum hijo de Core, hijo de Abiasath, hijo de Corah, y sus hermanos los Coraitas por la casa de su padre, tuvieron cargo de la obra del ministerio, guardando las puertas del tabernáculo; y sus padres fueron sobre la cuadrilla de Jehová guardas de la entrada."
+ },
+ {
+  "cap": 9,
+  "vers": 20,
+  "texto": "Y Finees hijo de Eleazar fue antes capitán sobre ellos, [siendo] Jehová con él."
+ },
+ {
+  "cap": 9,
+  "vers": 21,
+  "texto": "Y Zacarías hijo de Meselemia era portero de la puerta del tabernáculo del testimonio."
+ },
+ {
+  "cap": 9,
+  "vers": 22,
+  "texto": "Todos estos, escogidos para guardas en las puertas, eran doscientos doce cuando fueron contados por el orden de sus linajes en sus villas, a los cuales constituyó en su oficio David y Samuel el vidente."
+ },
+ {
+  "cap": 9,
+  "vers": 23,
+  "texto": "Así ellos y sus hijos eran porteros por sus turnos a las puertas de la casa de Jehová, y de la casa del tabernáculo."
+ },
+ {
+  "cap": 9,
+  "vers": 24,
+  "texto": "Y estaban los porteros a los cuatro vientos, al oriente, al occidente, al septentrión, y al mediodía."
+ },
+ {
+  "cap": 9,
+  "vers": 25,
+  "texto": "Y sus hermanos que estaban en sus aldeas, venían cada siete días por sus tiempos con ellos."
+ },
+ {
+  "cap": 9,
+  "vers": 26,
+  "texto": "Porque cuatro principales de los porteros Levitas estaban en el oficio, y tenían cargo de las cámaras, y de los tesoros de la casa de Dios."
+ },
+ {
+  "cap": 9,
+  "vers": 27,
+  "texto": "Estos moraban alrededor de la casa de Dios, porque tenían cargo de la guardia, y el de abrir aquélla todas las mañanas."
+ },
+ {
+  "cap": 9,
+  "vers": 28,
+  "texto": "Algunos de estos tenían cargo de los vasos del ministerio, los cuales se metían por cuenta, y por cuenta se sacaban."
+ },
+ {
+  "cap": 9,
+  "vers": 29,
+  "texto": "Y otros de ellos tenían cargo de la vajilla, y de todos los vasos del santuario, y de la harina, y del vino, y del aceite, y del incienso, y de los aromas."
+ },
+ {
+  "cap": 9,
+  "vers": 30,
+  "texto": "Y algunos de los hijos de los sacerdotes hacían los ungüentos aromáticos."
+ },
+ {
+  "cap": 9,
+  "vers": 31,
+  "texto": "Y Mathathías, uno de los Levitas, primogénito de Sallum Coraita, tenía cargo de las cosas que se hacían en sartén."
+ },
+ {
+  "cap": 9,
+  "vers": 32,
+  "texto": "Y algunos de los hijos de Coat, y de sus hermanos, tenían el cargo de los panes de la proposición, los cuales ponían por orden cada sábado."
+ },
+ {
+  "cap": 9,
+  "vers": 33,
+  "texto": "Y de estos había cantores, principales de familias de los Levitas, [los cuales estaban en sus] cámaras exentos; porque de día y de noche estaban en [aquella] obra."
+ },
+ {
+  "cap": 9,
+  "vers": 34,
+  "texto": "Estos eran jefes de familias de los Levitas por sus linajes, jefes que habitaban en Jerusalén."
+ },
+ {
+  "cap": 9,
+  "vers": 35,
+  "texto": "Y en Gabaón habitaban Jehiel padre de Gabaón, el nombre de cuya mujer era Maaca;"
+ },
+ {
+  "cap": 9,
+  "vers": 36,
+  "texto": "Y su hijo primogénito Abdón, luego Sur, Cis, Baal, Ner, Nadab;"
+ },
+ {
+  "cap": 9,
+  "vers": 37,
+  "texto": "Gedor, Ahio, Zacarías, y Micloth."
+ },
+ {
+  "cap": 9,
+  "vers": 38,
+  "texto": "Y Micloth engendró a Samaán. Y estos habitaban también en Jerusalén con sus hermanos enfrente de ellos."
+ },
+ {
+  "cap": 9,
+  "vers": 39,
+  "texto": "Y Ner engendró a Cis, y Cis engendró a Saúl, y Saúl engendró a Jonatán, Malchîsua, Abinadab, y Esbaal."
+ },
+ {
+  "cap": 9,
+  "vers": 40,
+  "texto": "E hijo de Jonatán fue Merib-baal, y Merib-baal engendró a Michâ."
+ },
+ {
+  "cap": 9,
+  "vers": 41,
+  "texto": "Y los hijos de Michâ: Phitón, Melec, Tharea, y Ahaz."
+ },
+ {
+  "cap": 9,
+  "vers": 42,
+  "texto": "Ahaz engendró a Jara, y Jara engendró a Alemeth, Azmavet, y Zimri: y Zimri engendró a Mosa;"
+ },
+ {
+  "cap": 9,
+  "vers": 43,
+  "texto": "Y Mosa engendró a Bina, cuyo hijo fue Rephaía, del que fue hijo Elasa, cuyo hijo fue Asel."
+ },
+ {
+  "cap": 9,
+  "vers": 44,
+  "texto": "Y Asel tuvo seis hijos, los nombres de los cuales son: Azricam, Bochru, Ismael, Seraía, Obadías, y Hanán: estos fueron los hijos de Asel."
+ },
+ {
+  "cap": 10,
+  "vers": 1,
+  "texto": "LOS Filisteos pelearon con Israel; y huyeron delante de ellos los Israelitas, y cayeron heridos en el monte de Gilboa."
+ },
+ {
+  "cap": 10,
+  "vers": 2,
+  "texto": "Y los Filisteos siguieron a Saúl y a sus hijos; y mataron los Filisteos a Jonatán, y a Abinadab, y a Malchîsua, hijos de Saúl."
+ },
+ {
+  "cap": 10,
+  "vers": 3,
+  "texto": "Y agravose la batalla sobre Saúl, y le alcanzaron los flecheros, y fue de los flecheros herido."
+ },
+ {
+  "cap": 10,
+  "vers": 4,
+  "texto": "Entonces dijo Saúl a su escudero: Saca tu espada, y pásame con ella, porque no vengan estos incircuncisos, y hagan escarnio de mí; mas su escudero no quiso, porque tenía gran miedo. Entonces Saúl tomó la espada, y echose sobre ella."
+ },
+ {
+  "cap": 10,
+  "vers": 5,
+  "texto": "Y como su escudero vio a Saúl muerto, él también se echó sobre su espada, y matose."
+ },
+ {
+  "cap": 10,
+  "vers": 6,
+  "texto": "Así murió Saúl, y sus tres hijos; y toda su casa murió juntamente con él."
+ },
+ {
+  "cap": 10,
+  "vers": 7,
+  "texto": "Y viendo todos los de Israel que [habitaban] en el valle, que habían huído, y que Saúl y sus hijos eran muertos, dejaron sus ciudades, y huyeron: y vinieron los Filisteos, y habitaron en ellas."
+ },
+ {
+  "cap": 10,
+  "vers": 8,
+  "texto": "Y fue que viniendo el día siguiente los Filisteos a despojar los muertos, hallaron a Saúl y a sus hijos tendidos en el monte de Gilboa."
+ },
+ {
+  "cap": 10,
+  "vers": 9,
+  "texto": "Y luego que le hubieron desnudado, tomaron su cabeza y sus armas, y enviáronlo [todo] a la tierra de los Filisteos por todas partes, para que fuese denunciado a sus ídolos y al pueblo."
+ },
+ {
+  "cap": 10,
+  "vers": 10,
+  "texto": "Y pusieron sus armas en el templo de su dios, y colgaron la cabeza en el templo de Dagón."
+ },
+ {
+  "cap": 10,
+  "vers": 11,
+  "texto": "Y oyendo todos los de Jabes de Galaad lo que los Filisteos habían hecho de Saúl,"
+ },
+ {
+  "cap": 10,
+  "vers": 12,
+  "texto": "Levantáronse todos los hombres valientes, y tomaron el cuerpo de Saúl, y los cuerpos de sus hijos, y trajéronlos a Jabes; y enterraron sus huesos debajo del alcornoque en Jabes, y ayunaron siete días."
+ },
+ {
+  "cap": 10,
+  "vers": 13,
+  "texto": "Así murió Saúl por su rebelión con que prevaricó contra Jehová, contra la palabra de Jehová, la cual no guardó; y porque consultó al pitón, preguntándo[le],"
+ },
+ {
+  "cap": 10,
+  "vers": 14,
+  "texto": "Y no consultó a Jehová: por esta causa lo mató, y traspasó el reino a David, hijo de Isaí."
+ },
+ {
+  "cap": 11,
+  "vers": 1,
+  "texto": "ENTONCES todo Israel se juntó a David en Hebrón, diciendo: He aquí nosotros somos tu hueso y tu carne."
+ },
+ {
+  "cap": 11,
+  "vers": 2,
+  "texto": "Y además antes de ahora, aun mientras Saúl reinaba, tú sacabas y metías a Israel. También Jehová tu Dios te ha dicho: Tú apacentarás mi pueblo Israel, y tú serás príncipe sobre Israel mi pueblo."
+ },
+ {
+  "cap": 11,
+  "vers": 3,
+  "texto": "Y vinieron todos los ancianos de Israel al rey en Hebrón, y David hizo con ellos alianza delante de Jehová; y ungieron a David por rey sobre Israel, conforme a la palabra de Jehová por mano de Samuel."
+ },
+ {
+  "cap": 11,
+  "vers": 4,
+  "texto": "Entonces se fue David con todo Israel a Jerusalén, la cual es Jebus; y allí era el Jebuseo habitador de aquella tierra."
+ },
+ {
+  "cap": 11,
+  "vers": 5,
+  "texto": "Y los moradores de Jebus dijeron a David: No entrarás acá. Mas David tomó la fortaleza de Sion, que es la ciudad de David."
+ },
+ {
+  "cap": 11,
+  "vers": 6,
+  "texto": "Y David había dicho: El que primero hiriere al Jebuseo, será cabeza y jefe. Entonces Joab hijo de Sarvia subió el primero, y fue hecho jefe."
+ },
+ {
+  "cap": 11,
+  "vers": 7,
+  "texto": "Y David habitó en la fortaleza, y por esto le llamaron la ciudad de David."
+ },
+ {
+  "cap": 11,
+  "vers": 8,
+  "texto": "Y edificó la ciudad alrededor, desde Millo hasta la cerca: y Joab reparó el resto de la ciudad."
+ },
+ {
+  "cap": 11,
+  "vers": 9,
+  "texto": "Y David iba adelantando y creciendo, y Jehová de los ejércitos era con él."
+ },
+ {
+  "cap": 11,
+  "vers": 10,
+  "texto": "Estos son los principales de los valientes que David tuvo, y los que le ayudaron en su reino, con todo Israel, para hacerle rey sobre Israel, conforme a la palabra de Jehová."
+ },
+ {
+  "cap": 11,
+  "vers": 11,
+  "texto": "Y este es el número de los valientes que David tuvo: Jasobam hijo de Hachmoni, caudillo de los treinta, el cual blandió su lanza una vez contra trescientos, a los cuales mató."
+ },
+ {
+  "cap": 11,
+  "vers": 12,
+  "texto": "Tras de éste fue Eleazar hijo de Dodo, Ahohita, el cual era de los tres valientes."
+ },
+ {
+  "cap": 11,
+  "vers": 13,
+  "texto": "Este estuvo con David en Pasdammin, estando allí juntos en batalla los Filisteos: y había [allí] una suerte de tierra llena de cebada, y huyendo el pueblo delante de los Filisteos,"
+ },
+ {
+  "cap": 11,
+  "vers": 14,
+  "texto": "Pusiéronse ellos en medio de la haza, y la defendieron, y vencieron a los Filisteos; y favoreciolos Jehová con grande salvamento."
+ },
+ {
+  "cap": 11,
+  "vers": 15,
+  "texto": "Y tres de los treinta principales descendieron a la peña a David, a la cueva de Adullam, estando el campo de los Filisteos en el valle de Raphaim."
+ },
+ {
+  "cap": 11,
+  "vers": 16,
+  "texto": "Y David estaba entonces en la fortaleza, y había a la sazón guarnición de Filisteos en Bet-lehem."
+ },
+ {
+  "cap": 11,
+  "vers": 17,
+  "texto": "David deseó entonces, y dijo: ¡Quién me diera a beber de las aguas del pozo de Bet-lehem, que está a la puerta!"
+ },
+ {
+  "cap": 11,
+  "vers": 18,
+  "texto": "Y aquellos tres rompieron por el campo de los Filisteos, y sacaron agua del pozo de Bet-lehem, que está a la puerta, y tomaron y trajéronla a David: mas él no la quiso beber, sino que la derramó a Jehová, y dijo:"
+ },
+ {
+  "cap": 11,
+  "vers": 19,
+  "texto": "Guárdeme mi Dios de hacer esto: ¿había yo de beber la sangre de estos varones con sus vidas, que con [peligro de] sus vidas la han traído? Y no la quiso beber. Esto hicieron aquellos tres valientes."
+ },
+ {
+  "cap": 11,
+  "vers": 20,
+  "texto": "Y Abisai, hermano de Joab, era cabeza de los tres, el cual blandió su lanza sobre trescientos, a los cuales hirió; y fue entre los tres nombrado."
+ },
+ {
+  "cap": 11,
+  "vers": 21,
+  "texto": "De los tres fue más ilustre que los [otros] dos, y fue el principal de ellos: mas no llegó a los tres [primeros]."
+ },
+ {
+  "cap": 11,
+  "vers": 22,
+  "texto": "Benaías hijo de Joiada, hijo de varón de esfuerzo, de grandes hechos, de Cabseel: él venció los dos leones de Moab: también descendió, e hirió un león en mitad de un foso en tiempo de nieve."
+ },
+ {
+  "cap": 11,
+  "vers": 23,
+  "texto": "El mismo venció a un Egipcio, hombre de cinco codos de estatura: y el Egipcio traía una lanza como un enjullo de tejedor; mas él descendió a él con un bastón, y arrebató al Egipcio la lanza de la mano, y matolo con su misma lanza."
+ },
+ {
+  "cap": 11,
+  "vers": 24,
+  "texto": "Esto hizo Benaías hijo de Joiada, y fue nombrado entre los tres valientes."
+ },
+ {
+  "cap": 11,
+  "vers": 25,
+  "texto": "Y fue el más honrado de los treinta, mas no llegó a los tres [primeros]. A éste puso David en su consejo."
+ },
+ {
+  "cap": 11,
+  "vers": 26,
+  "texto": "Y los valientes de los ejércitos: Asael hermano de Joab, y Elchânan hijo de Dodo de Bet-lehem;"
+ },
+ {
+  "cap": 11,
+  "vers": 27,
+  "texto": "Samoth de Arori, Helles Pelonita;"
+ },
+ {
+  "cap": 11,
+  "vers": 28,
+  "texto": "Ira hijo de Acces Tecoita, Abiezer Anathothita;"
+ },
+ {
+  "cap": 11,
+  "vers": 29,
+  "texto": "Sibbecai Husatita, Ilai Ahohita;"
+ },
+ {
+  "cap": 11,
+  "vers": 30,
+  "texto": "Maharai Nethophathita, Heled hijo de Baana Nethophathita;"
+ },
+ {
+  "cap": 11,
+  "vers": 31,
+  "texto": "Ithai hijo de Ribai de Gabaath de los hijos de Benjamín, Benaías Phirathita;"
+ },
+ {
+  "cap": 11,
+  "vers": 32,
+  "texto": "Hurai del río Gaas, Abiel Arbathonita;"
+ },
+ {
+  "cap": 11,
+  "vers": 33,
+  "texto": "Azmavet Baharumita, Eliaba Saalbonita;"
+ },
+ {
+  "cap": 11,
+  "vers": 34,
+  "texto": "Los hijos de Asem Gizonita, Jonatán hijo de Sajé Hararita;"
+ },
+ {
+  "cap": 11,
+  "vers": 35,
+  "texto": "Ahiam hijo de Sachâr Ararita, Eliphal hijo de Ur;"
+ },
+ {
+  "cap": 11,
+  "vers": 36,
+  "texto": "Hefer Mechêrathita, Ahía Phelonita;"
+ },
+ {
+  "cap": 11,
+  "vers": 37,
+  "texto": "Hesro Carmelita, Nahari hijo de Ezbai;"
+ },
+ {
+  "cap": 11,
+  "vers": 38,
+  "texto": "Joel hermano de Natán, Mibhar hijo de Agrai;"
+ },
+ {
+  "cap": 11,
+  "vers": 39,
+  "texto": "Selec Ammonita, Naarai Berothita, escudero de Joab hijo de Sarvia;"
+ },
+ {
+  "cap": 11,
+  "vers": 40,
+  "texto": "Ira Ithreo, Yared Ithreo;"
+ },
+ {
+  "cap": 11,
+  "vers": 41,
+  "texto": "Uría Heteo, Zabad hijo de Ahli;"
+ },
+ {
+  "cap": 11,
+  "vers": 42,
+  "texto": "Adina hijo de Siza Rubenita, príncipe de los Rubenitas, y con él treinta;"
+ },
+ {
+  "cap": 11,
+  "vers": 43,
+  "texto": "Hanán hijo de Maaca, y Josafat Mithnita;"
+ },
+ {
+  "cap": 11,
+  "vers": 44,
+  "texto": "Uzzías Astarothita, Samma y Jehiel hijos de Hotham Arorita;"
+ },
+ {
+  "cap": 11,
+  "vers": 45,
+  "texto": "Jediael hijo de Simri, y Joha su hermano, Thisaita;"
+ },
+ {
+  "cap": 11,
+  "vers": 46,
+  "texto": "Eliel de Mahaví, Jeribai y Josabia hijos de Elnaam, e Ithma Moabita;"
+ },
+ {
+  "cap": 11,
+  "vers": 47,
+  "texto": "Eliel, y Obed, y Jaasiel de Mesobia."
+ },
+ {
+  "cap": 12,
+  "vers": 1,
+  "texto": "ESTOS son los que vinieron a David a Siclag, estando él aún encerrado por causa de Saúl hijo de Cis, y eran de los valientes ayudadores de la guerra."
+ },
+ {
+  "cap": 12,
+  "vers": 2,
+  "texto": "Estaban armados de arcos, y usaban de ambas manos en tirar piedras con honda, y saetas con arco. De los hermanos de Saúl de Benjamín:"
+ },
+ {
+  "cap": 12,
+  "vers": 3,
+  "texto": "El principal Ahiezer, después Joas, hijos de Semaa Gabaathita; y Jeziel, y Pheleth, hijos de Azmavet, y Beracah, y Jehú Anathothita;"
+ },
+ {
+  "cap": 12,
+  "vers": 4,
+  "texto": "E Ismaías Gabaonita, valiente entre los treinta, y más que los treinta; y Jeremías, Jahaziel, Joanán, Jozabad Gederathita,"
+ },
+ {
+  "cap": 12,
+  "vers": 5,
+  "texto": "Eluzai, y Jeremot, Bealías, Semarías, y Sefatías Haruphita;"
+ },
+ {
+  "cap": 12,
+  "vers": 6,
+  "texto": "Elcana, e Isías, y Azareel, y Joezer, y Jasobam, de Coré;"
+ },
+ {
+  "cap": 12,
+  "vers": 7,
+  "texto": "Y Joela, y Zebadías, hijos de Jeroham de Gedor."
+ },
+ {
+  "cap": 12,
+  "vers": 8,
+  "texto": "También de los de Gad se huyeron a David, [estando] en la fortaleza en el desierto, muy valientes hombres de guerra para pelear, dispuestos [a hacerlo] con escudo y pavés: sus rostros como rostros de leones, y ligeros como las cabras monteses."
+ },
+ {
+  "cap": 12,
+  "vers": 9,
+  "texto": "Eser el primero, Obadías el segundo, Eliab el tercero,"
+ },
+ {
+  "cap": 12,
+  "vers": 10,
+  "texto": "Mismana el cuarto, Jeremías el quinto,"
+ },
+ {
+  "cap": 12,
+  "vers": 11,
+  "texto": "Attai el sexto, Eliel el séptimo,"
+ },
+ {
+  "cap": 12,
+  "vers": 12,
+  "texto": "Johanán el octavo, Elzabad el nono,"
+ },
+ {
+  "cap": 12,
+  "vers": 13,
+  "texto": "Jeremías el décimo, Machbani el undécimo."
+ },
+ {
+  "cap": 12,
+  "vers": 14,
+  "texto": "Estos fueron capitanes del ejército de los hijos de Gad. El menor tenía cargo de cien hombres, y el mayor de mil."
+ },
+ {
+  "cap": 12,
+  "vers": 15,
+  "texto": "Estos pasaron el Jordán en el mes primero, cuando había salido sobre todas sus riberas; e hicieron huir a todos los de los valles al oriente y al poniente."
+ },
+ {
+  "cap": 12,
+  "vers": 16,
+  "texto": "Asimismo algunos de los hijos de Benjamín y de Judá vinieron a David a la fortaleza."
+ },
+ {
+  "cap": 12,
+  "vers": 17,
+  "texto": "Y David salió a ellos, y habloles diciendo: Si habéis venido a mí para paz y para ayudarme, mi corazón será unido con vosotros; mas si para engañarme en pro de mis enemigos, siendo mis manos sin iniquidad, véalo el Dios de nuestros padres, y demándelo."
+ },
+ {
+  "cap": 12,
+  "vers": 18,
+  "texto": "Entonces se envistió el espíritu en Amasai, príncipe de treinta, [y dijo]: Por ti, oh David, y contigo, oh hijo de Isaí. Paz, paz contigo, y paz con tus ayudadores; pues que también tu Dios te ayuda. Y David los recibió, y púsolos entre los capitanes de la cuadrilla."
+ },
+ {
+  "cap": 12,
+  "vers": 19,
+  "texto": "También se pasaron a David algunos de Manasés, cuando vino con los Filisteos a la batalla contra Saúl, aunque no les ayudaron; porque los sátrapas de los Filisteos, habido consejo, lo despidieron, diciendo: Con nuestras cabezas se pasará a su señor Saúl."
+ },
+ {
+  "cap": 12,
+  "vers": 20,
+  "texto": "Así que viniendo él a Siclag, se pasaron a él de los de Manasés, Adnas, Jozabad, Jediaiel, Michâel, Jozabad, Eliú, y Sillethai, príncipes de millares de los de Manasés."
+ },
+ {
+  "cap": 12,
+  "vers": 21,
+  "texto": "Estos ayudaron a David contra aquella compañía; porque todos ellos eran hombres valientes, y fueron capitanes en el ejército."
+ },
+ {
+  "cap": 12,
+  "vers": 22,
+  "texto": "Porque entonces todos los días venía ayuda a David, hasta hacerse un grande ejército, como ejército de Dios."
+ },
+ {
+  "cap": 12,
+  "vers": 23,
+  "texto": "Y este es el número de los principales que estaban a punto de guerra, y vinieron a David en Hebrón, para traspasarle el reino de Saúl, conforme a la palabra de Jehová:"
+ },
+ {
+  "cap": 12,
+  "vers": 24,
+  "texto": "De los hijos de Judá que traían escudo y lanza, seis mil y ochocientos, a punto de guerra."
+ },
+ {
+  "cap": 12,
+  "vers": 25,
+  "texto": "De los hijos de Simeón, valientes y esforzados hombres para la guerra, siete mil y ciento."
+ },
+ {
+  "cap": 12,
+  "vers": 26,
+  "texto": "De los hijos de Leví, cuatro mil y seiscientos;"
+ },
+ {
+  "cap": 12,
+  "vers": 27,
+  "texto": "Asimismo Joiada, príncipe de [los del linaje de] Aarón, y con él tres mil y setecientos;"
+ },
+ {
+  "cap": 12,
+  "vers": 28,
+  "texto": "Y Sadoc, mancebo valiente y esforzado, con veinte y dos de los principales de la casa de su padre."
+ },
+ {
+  "cap": 12,
+  "vers": 29,
+  "texto": "De los hijos de Benjamín hermanos de Saúl, tres mil; porque aun en aquel tiempo muchos de ellos tenían la parte de la casa de Saúl."
+ },
+ {
+  "cap": 12,
+  "vers": 30,
+  "texto": "Y de los hijos de Efraín, veinte mil y ochocientos, muy valientes, varones ilustres en las casas de sus padres."
+ },
+ {
+  "cap": 12,
+  "vers": 31,
+  "texto": "De la media tribu de Manasés, diez y ocho mil, los cuales fueron tomados por lista para venir a poner a David por rey."
+ },
+ {
+  "cap": 12,
+  "vers": 32,
+  "texto": "Y de los hijos de Isacar, doscientos principales, entendidos en los tiempos, y que sabían lo que Israel debía hacer, cuyo dicho seguían todos sus hermanos."
+ },
+ {
+  "cap": 12,
+  "vers": 33,
+  "texto": "Y de Zabulón cincuenta mil, que salían a campaña a punto de guerra, con todas armas de guerra, dispuestos a pelear sin doblez de corazón."
+ },
+ {
+  "cap": 12,
+  "vers": 34,
+  "texto": "Y de Neftalí mil capitanes, y con ellos treinta y siete mil con escudo y lanza."
+ },
+ {
+  "cap": 12,
+  "vers": 35,
+  "texto": "De los de Dan, dispuestos a pelear, veinte y ocho mil y seiscientos."
+ },
+ {
+  "cap": 12,
+  "vers": 36,
+  "texto": "Y de Aser, a punto de guerra y aparejados a pelear, cuarenta mil."
+ },
+ {
+  "cap": 12,
+  "vers": 37,
+  "texto": "Y de la otra parte del Jordán, de los Rubenitas y de los de Gad y de la media tribu de Manasés, ciento y veinte mil con toda suerte de armas de guerra."
+ },
+ {
+  "cap": 12,
+  "vers": 38,
+  "texto": "Todos estos hombres de guerra, dispuestos para guerrear, vinieron con corazón perfecto a Hebrón, para poner a David por rey sobre todo Israel; asimismo todos los demás de Israel estaban de un mismo ánimo para poner a David por rey."
+ },
+ {
+  "cap": 12,
+  "vers": 39,
+  "texto": "Y estuvieron allí con David tres días comiendo y bebiendo, porque sus hermanos habían prevenido para ellos."
+ },
+ {
+  "cap": 12,
+  "vers": 40,
+  "texto": "Y también los que les eran vecinos, hasta Isacar y Zabulón y Neftalí, trajeron pan en asnos, y camellos, y mulos, y bueyes; y provisión de harina, masas de higos, y pasas, vino y aceite, bueyes y ovejas en abundancia, porque en Israel había alegría."
+ },
+ {
+  "cap": 13,
+  "vers": 1,
+  "texto": "ENTONCES David tomó consejo con los capitanes de millares y de cientos, y con todos los jefes."
+ },
+ {
+  "cap": 13,
+  "vers": 2,
+  "texto": "Y dijo David a todo el congreso de Israel: Si os parece bien y de Jehová nuestro Dios, enviaremos a todas partes [a llamar] nuestros hermanos que han quedado en todas las tierras de Israel, y a los sacerdotes y Levitas [que están] con ellos en sus ciudades y ejidos que se junten con nosotros;"
+ },
+ {
+  "cap": 13,
+  "vers": 3,
+  "texto": "Y traigamos el arca de nuestro Dios a nosotros, porque desde el tiempo de Saúl no hemos hecho caso de ella."
+ },
+ {
+  "cap": 13,
+  "vers": 4,
+  "texto": "Y dijo todo el congreso que se hiciese así, porque la cosa parecía bien a todo el pueblo."
+ },
+ {
+  "cap": 13,
+  "vers": 5,
+  "texto": "Entonces juntó David a todo Israel, desde Sihor de Egipto hasta entrar en Hamat, para que trajesen el arca de Dios de Quiriat-jearim."
+ },
+ {
+  "cap": 13,
+  "vers": 6,
+  "texto": "Y subió David con todo Israel a Baala de Quiriat-jearim, que es en Judá, para pasar de allí el arca de Jehová Dios que habita entre los querubines, sobre la cual su nombre es invocado."
+ },
+ {
+  "cap": 13,
+  "vers": 7,
+  "texto": "Y lleváronse el arca de Dios de la casa de Abinadab en un carro nuevo; y Uzza y su hermano guiaban el carro."
+ },
+ {
+  "cap": 13,
+  "vers": 8,
+  "texto": "Y David y todo Israel hacían alegrías delante de Dios con todas sus fuerzas, con canciones, arpas, salterios, tamboriles, címbalos y trompetas."
+ },
+ {
+  "cap": 13,
+  "vers": 9,
+  "texto": "Y como llegaron a la era de Chidón, Uzza extendió su mano al arca para tenerla, porque los bueyes se desmandaban."
+ },
+ {
+  "cap": 13,
+  "vers": 10,
+  "texto": "Y el furor de Jehová se encendió contra Uzza, e hiriolo, porque había extendido su mano al arca: y murió allí delante de Dios."
+ },
+ {
+  "cap": 13,
+  "vers": 11,
+  "texto": "Y David tuvo pesar, porque Jehová había hecho rotura en Uzza; por lo que llamó aquel lugar Pérez-uzza, hasta hoy."
+ },
+ {
+  "cap": 13,
+  "vers": 12,
+  "texto": "Y David temió a Dios aquel día, y dijo: ¿Cómo he de traer a mi casa el arca de Dios?"
+ },
+ {
+  "cap": 13,
+  "vers": 13,
+  "texto": "Y no trajo David el arca a su casa en la ciudad de David, sino llevola a casa de Obed-edom Geteo."
+ },
+ {
+  "cap": 13,
+  "vers": 14,
+  "texto": "Y el arca de Dios estuvo en casa de Obed-edom, en su casa, tres meses: y bendijo Jehová la casa de Obed-edom, y todas las cosas que tenía."
+ },
+ {
+  "cap": 14,
+  "vers": 1,
+  "texto": "E HIRAM rey de Tiro envió embajadores a David, y madera de cedro, y albañiles y carpinteros, que le edificasen una casa."
+ },
+ {
+  "cap": 14,
+  "vers": 2,
+  "texto": "Y entendió David que Jehová lo había confirmado por rey sobre Israel, y que había ensalzado su reino sobre su pueblo Israel."
+ },
+ {
+  "cap": 14,
+  "vers": 3,
+  "texto": "Entonces David tomó también mujeres en Jerusalén y aun engendró David hijos e hijas."
+ },
+ {
+  "cap": 14,
+  "vers": 4,
+  "texto": "Y estos son los nombres de los que le nacieron en Jerusalén: Samua, Sobab, Natán, Salomón,"
+ },
+ {
+  "cap": 14,
+  "vers": 5,
+  "texto": "Ibhar, Elisua, Elifelet,"
+ },
+ {
+  "cap": 14,
+  "vers": 6,
+  "texto": "Noga, Nepheg, Japhías,"
+ },
+ {
+  "cap": 14,
+  "vers": 7,
+  "texto": "Elisama, Beel-iada y Elifelet."
+ },
+ {
+  "cap": 14,
+  "vers": 8,
+  "texto": "Y oyendo los Filisteos que David había sido ungido por rey sobre todo Israel, subieron todos los Filisteos en busca de David. Y como David lo oyó, salió contra ellos."
+ },
+ {
+  "cap": 14,
+  "vers": 9,
+  "texto": "Y vinieron los Filisteos, y extendiéronse por el valle de Raphaim."
+ },
+ {
+  "cap": 14,
+  "vers": 10,
+  "texto": "Entonces David consultó a Dios, diciendo: ¿Subiré contra los Filisteos? ¿los entregarás en mi mano? Y Jehová le dijo: Sube, que yo los entregaré en tus manos."
+ },
+ {
+  "cap": 14,
+  "vers": 11,
+  "texto": "Subieron pues a Baal-perasim, y allí los hirió David. Dijo luego David: Dios rompió mis enemigos por mi mano, como se rompen las aguas. Por esto llamaron el nombre de aquel lugar Baal-perasim."
+ },
+ {
+  "cap": 14,
+  "vers": 12,
+  "texto": "Y dejaron allí sus dioses, y David dijo que los quemasen al fuego."
+ },
+ {
+  "cap": 14,
+  "vers": 13,
+  "texto": "Y volviendo los Filisteos a extenderse por el valle,"
+ },
+ {
+  "cap": 14,
+  "vers": 14,
+  "texto": "David volvió a consultar a Dios, y Dios le dijo: No subas tras ellos, sino rodéalos, para venir a ellos por delante de los morales;"
+ },
+ {
+  "cap": 14,
+  "vers": 15,
+  "texto": "Y así que oyeres venir un estruendo por las copas de los morales, sal luego a la batalla: porque Dios saldrá delante de ti, y herirá el campo de los Filisteos."
+ },
+ {
+  "cap": 14,
+  "vers": 16,
+  "texto": "Hizo pues David como Dios le mandó, e hirieron el campo de los Filisteos desde Gabaón hasta Gezer."
+ },
+ {
+  "cap": 14,
+  "vers": 17,
+  "texto": "Y la fama de David fue divulgada por todas aquellas tierras: y puso Jehová temor de David sobre todas las gentes."
+ },
+ {
+  "cap": 15,
+  "vers": 1,
+  "texto": "HIZO también casas para sí en la ciudad de David, y labró un lugar para el arca de Dios, y tendiole una tienda."
+ },
+ {
+  "cap": 15,
+  "vers": 2,
+  "texto": "Entonces dijo David: El arca de Dios no debe ser traída sino por los Levitas; porque a ellos ha elegido Jehová para que lleven el arca de Jehová, y le sirvan perpetuamente."
+ },
+ {
+  "cap": 15,
+  "vers": 3,
+  "texto": "Y juntó David a todo Israel en Jerusalén, para que pasasen el arca de Jehová a su lugar, el cual le había él preparado."
+ },
+ {
+  "cap": 15,
+  "vers": 4,
+  "texto": "Juntó también David a los hijos de Aarón y a los Levitas:"
+ },
+ {
+  "cap": 15,
+  "vers": 5,
+  "texto": "De los hijos de Coat, Uriel el principal, y sus hermanos, ciento y veinte;"
+ },
+ {
+  "cap": 15,
+  "vers": 6,
+  "texto": "De los hijos de Merari, Asaías el principal, y sus hermanos, doscientos y veinte;"
+ },
+ {
+  "cap": 15,
+  "vers": 7,
+  "texto": "De los hijos de Gersón, Joel el principal, y sus hermanos, ciento y treinta;"
+ },
+ {
+  "cap": 15,
+  "vers": 8,
+  "texto": "De los hijos de Elisaphán, Semeías el principal, y sus hermanos, doscientos;"
+ },
+ {
+  "cap": 15,
+  "vers": 9,
+  "texto": "De los hijos de Hebrón, Eliel el principal, y sus hermanos, ochenta;"
+ },
+ {
+  "cap": 15,
+  "vers": 10,
+  "texto": "De los hijos de Uzziel, Aminadab el principal, y sus hermanos, ciento y doce."
+ },
+ {
+  "cap": 15,
+  "vers": 11,
+  "texto": "Y llamó David a Sadoc y a Abiatar, sacerdotes, y a los Levitas, Uriel, Asaías, Joel, Semeías, Eliel, y Aminadab;"
+ },
+ {
+  "cap": 15,
+  "vers": 12,
+  "texto": "Y díjoles: Vosotros que sois los principales de padres entre los Levitas, santificaos, vosotros y vuestros hermanos, y pasad el arca de Jehová Dios de Israel al [lugar] que le he preparado;"
+ },
+ {
+  "cap": 15,
+  "vers": 13,
+  "texto": "Pues por no [haberlo hecho así] vosotros la primera vez, Jehová nuestro Dios hizo en nosotros rotura, por cuanto no le buscamos según la ordenanza."
+ },
+ {
+  "cap": 15,
+  "vers": 14,
+  "texto": "Así los sacerdotes y los Levitas se santificaron para traer el arca de Jehová Dios de Israel."
+ },
+ {
+  "cap": 15,
+  "vers": 15,
+  "texto": "Y los hijos de los Levitas trajeron el arca de Dios puesta sobre sus hombros en las barras, como lo había mandado Moisés conforme a la palabra de Jehová."
+ },
+ {
+  "cap": 15,
+  "vers": 16,
+  "texto": "Asimismo dijo David a los principales de los Levitas, que constituyesen de sus hermanos cantores, con instrumentos de música, con salterios, y arpas, y címbalos, que resonasen, y alzasen la voz con alegría."
+ },
+ {
+  "cap": 15,
+  "vers": 17,
+  "texto": "Y los Levitas constituyeron a Hemán hijo de Joel; y de sus hermanos, a Asaf hijo de Berequías; y de los hijos de Merari y de sus hermanos, a Etán hijo de Cusaías;"
+ },
+ {
+  "cap": 15,
+  "vers": 18,
+  "texto": "Y con ellos a sus hermanos del segundo orden, a Zacarías, Ben y Jaaziel, Semiramoth, Jehiel, Unni, Eliab, Benaías, Maasías, y Matitías, Eliphelehu, Micnías, Obed-edom, y Jehiel, los porteros."
+ },
+ {
+  "cap": 15,
+  "vers": 19,
+  "texto": "Así Hemán, Asaf, y Etán, que eran cantores, sonaban con címbalos de metal."
+ },
+ {
+  "cap": 15,
+  "vers": 20,
+  "texto": "Y Zacarías, Jaaziel, Semiramoth, Jehiel, Unni, Eliab, Maasías, y Benaías, con salterios sobre Alamoth."
+ },
+ {
+  "cap": 15,
+  "vers": 21,
+  "texto": "Y Matitías, Eliphelehu, Micnías, Obed-edom, Jehiel, y Azazías, [cantaban] con arpas en la octava sobresaliendo."
+ },
+ {
+  "cap": 15,
+  "vers": 22,
+  "texto": "Y Chênanías, principal de los Levitas, estaba para la entonación; pues él presidía en el canto, porque era entendido."
+ },
+ {
+  "cap": 15,
+  "vers": 23,
+  "texto": "Y Berequías y Elcana eran porteros del arca."
+ },
+ {
+  "cap": 15,
+  "vers": 24,
+  "texto": "Y Sebanías, Josafat, Natanael, Amasai, Zacarías, Benaías, y Eliezer, sacerdotes, tocaban las trompetas delante del arca de Dios: Obed-edom y Jehías eran también porteros del arca."
+ },
+ {
+  "cap": 15,
+  "vers": 25,
+  "texto": "David pues y los ancianos de Israel, y los capitanes de millares, fueron a traer el arca del pacto de Jehová, de casa de Obed-edom, con alegría."
+ },
+ {
+  "cap": 15,
+  "vers": 26,
+  "texto": "Y ayudando Dios a los Levitas que llevaban el arca del pacto de Jehová, sacrificaban siete novillos y siete carneros."
+ },
+ {
+  "cap": 15,
+  "vers": 27,
+  "texto": "Y David iba vestido de lino fino y también todos los Levitas que llevaban el arca, y asimismo los cantores; y Chênanías [era] maestro de canto entre los cantores. Llevaba también David sobre sí un efod de lino."
+ },
+ {
+  "cap": 15,
+  "vers": 28,
+  "texto": "De esta manera llevaba todo Israel el arca del pacto de Jehová, con júbilo y sonido de bocinas, y trompetas, y címbalos, y al son de salterios y arpas."
+ },
+ {
+  "cap": 15,
+  "vers": 29,
+  "texto": "Y como el arca del pacto de Jehová llegó a la ciudad de David, Mical, hija de Saúl, mirando por una ventana, vio al rey David que saltaba y bailaba; y menospreciolo en su corazón."
+ },
+ {
+  "cap": 16,
+  "vers": 1,
+  "texto": "ASÍ trajeron el arca de Dios, y asentáronla en medio de la tienda que David había tendido para ella: y ofrecieron holocaustos y pacíficos delante de Dios."
+ },
+ {
+  "cap": 16,
+  "vers": 2,
+  "texto": "Y como David hubo acabado de ofrecer el holocausto y los pacíficos, bendijo al pueblo en el nombre de Jehová."
+ },
+ {
+  "cap": 16,
+  "vers": 3,
+  "texto": "Y repartió a todo Israel, así a hombres como a mujeres, a cada uno una torta de pan, y una pieza de carne, y un frasco de vino."
+ },
+ {
+  "cap": 16,
+  "vers": 4,
+  "texto": "Y puso delante del arca de Jehová ministros de los Levitas, para que recordasen, y confesasen, y loasen a Jehová Dios de Israel:"
+ },
+ {
+  "cap": 16,
+  "vers": 5,
+  "texto": "Asaf el primero, el segundo después de él Zacarías, Jeiel, Semiramoth, Jehiel, Matitías, Eliab, Benaías, Obed-edom, y Jehiel, con sus instrumentos de salterios y arpas; mas Asaf hacía sonido con címbalos:"
+ },
+ {
+  "cap": 16,
+  "vers": 6,
+  "texto": "Benaías también y Jahaziel, sacerdotes, continuamente con trompetas delante del arca del pacto de Dios."
+ },
+ {
+  "cap": 16,
+  "vers": 7,
+  "texto": "Entonces, en aquel día, dio David principio a celebrar a Jehová por mano de Asaf y de sus hermanos:"
+ },
+ {
+  "cap": 16,
+  "vers": 8,
+  "texto": "Confesad a Jehová, invocad su nombre, haced notorias en los pueblos sus obras."
+ },
+ {
+  "cap": 16,
+  "vers": 9,
+  "texto": "Cantad a él, cantadle salmos; hablad de todas sus maravillas."
+ },
+ {
+  "cap": 16,
+  "vers": 10,
+  "texto": "Gloriaos en su santo nombre; alégrese el corazón de los que buscan a Jehová."
+ },
+ {
+  "cap": 16,
+  "vers": 11,
+  "texto": "Buscad a Jehová y su fortaleza; buscad su rostro continuamente."
+ },
+ {
+  "cap": 16,
+  "vers": 12,
+  "texto": "Haced memoria de sus maravillas que ha obrado, de sus prodigios, y de los juicios de su boca,"
+ },
+ {
+  "cap": 16,
+  "vers": 13,
+  "texto": "Oh vosotros, simiente de Israel su siervo, hijos de Jacob, sus escogidos."
+ },
+ {
+  "cap": 16,
+  "vers": 14,
+  "texto": "Jehová, él es nuestro Dios; sus juicios en toda la tierra."
+ },
+ {
+  "cap": 16,
+  "vers": 15,
+  "texto": "Haced memoria de su alianza perpetuamente, y de la palabra que él mandó en mil generaciones;"
+ },
+ {
+  "cap": 16,
+  "vers": 16,
+  "texto": "[Del pacto] que concertó con Abraham, y de su juramento a Isaac;"
+ },
+ {
+  "cap": 16,
+  "vers": 17,
+  "texto": "El cual confirmó a Jacob por estatuto, y a Israel por pacto sempiterno,"
+ },
+ {
+  "cap": 16,
+  "vers": 18,
+  "texto": "Diciendo: A ti daré la tierra de Canaán, suerte de vuestra herencia;"
+ },
+ {
+  "cap": 16,
+  "vers": 19,
+  "texto": "Cuando erais pocos en número, pocos y peregrinos en ella;"
+ },
+ {
+  "cap": 16,
+  "vers": 20,
+  "texto": "Y andaban de nación en nación, y de un reino a otro pueblo."
+ },
+ {
+  "cap": 16,
+  "vers": 21,
+  "texto": "No permitió que nadie los oprimiese: antes por amor de ellos castigó a los reyes."
+ },
+ {
+  "cap": 16,
+  "vers": 22,
+  "texto": "No toquéis, [dijo], a mis ungidos, ni hagáis mal a mis profetas."
+ },
+ {
+  "cap": 16,
+  "vers": 23,
+  "texto": "Cantad a Jehová, toda la tierra, anunciad de día en día su salud."
+ },
+ {
+  "cap": 16,
+  "vers": 24,
+  "texto": "Cantad entre las gentes su gloria, y en todos los pueblos sus maravillas."
+ },
+ {
+  "cap": 16,
+  "vers": 25,
+  "texto": "Porque grande es Jehová, y digno de ser grandemente loado, y de ser temido sobre todos los dioses."
+ },
+ {
+  "cap": 16,
+  "vers": 26,
+  "texto": "Porque todos los dioses de los pueblos son nada: mas Jehová hizo los cielos."
+ },
+ {
+  "cap": 16,
+  "vers": 27,
+  "texto": "Poderío y hermosura delante de él; fortaleza y alegría en su morada."
+ },
+ {
+  "cap": 16,
+  "vers": 28,
+  "texto": "Atribuid a Jehová, oh familias de los pueblos, atribuid a Jehová gloria y potencia."
+ },
+ {
+  "cap": 16,
+  "vers": 29,
+  "texto": "Tributad a Jehová la gloria debida a su nombre: traed ofrenda, y venid delante de él; postraos delante de Jehová en la hermosura de su santidad."
+ },
+ {
+  "cap": 16,
+  "vers": 30,
+  "texto": "Temed en su presencia, toda la tierra: el mundo será aún establecido, para que no se conmueva."
+ },
+ {
+  "cap": 16,
+  "vers": 31,
+  "texto": "Alégrense los cielos, y gócese la tierra, y digan en las naciones: Reina Jehová."
+ },
+ {
+  "cap": 16,
+  "vers": 32,
+  "texto": "Resuene la mar, y la plenitud de ella: alégrese el campo, y todo lo que contiene."
+ },
+ {
+  "cap": 16,
+  "vers": 33,
+  "texto": "Entonces cantarán los árboles de los bosques delante de Jehová, porque viene a juzgar la tierra."
+ },
+ {
+  "cap": 16,
+  "vers": 34,
+  "texto": "Celebrad a Jehová, porque es bueno; porque su misericordia es eterna."
+ },
+ {
+  "cap": 16,
+  "vers": 35,
+  "texto": "Y decid: Sálvanos, oh Dios, salud nuestra: júntanos, y líbranos de las gentes, para que confesemos tu santo nombre, y nos gloriemos en tus alabanzas."
+ },
+ {
+  "cap": 16,
+  "vers": 36,
+  "texto": "Bendito sea Jehová Dios de Israel, de eternidad a eternidad. Y dijo todo el pueblo, Amén: y alabó a Jehová."
+ },
+ {
+  "cap": 16,
+  "vers": 37,
+  "texto": "Y dejó allí, delante del arca del pacto de Jehová, a Asaf y a sus hermanos, para que ministrasen de continuo delante del arca, cada cosa en su día:"
+ },
+ {
+  "cap": 16,
+  "vers": 38,
+  "texto": "Y a Obed-edom y a sus hermanos, sesenta y ocho; y a Obed-edom hijo de Jedutún, y a Asa, por porteros:"
+ },
+ {
+  "cap": 16,
+  "vers": 39,
+  "texto": "Asimismo a Sadoc el sacerdote, y a sus hermanos los sacerdotes, delante del tabernáculo de Jehová en el alto que estaba en Gabaón,"
+ },
+ {
+  "cap": 16,
+  "vers": 40,
+  "texto": "Para que sacrificasen continuamente, a mañana y tarde, holocaustos a Jehová en el altar del holocausto, conforme a todo lo que está escrito en la ley de Jehová, que él prescribió a Israel;"
+ },
+ {
+  "cap": 16,
+  "vers": 41,
+  "texto": "Y con ellos a Hemán y a Jedutún, y los otros escogidos declarados por sus nombres, para glorificar a Jehová, porque es eterna su misericordia;"
+ },
+ {
+  "cap": 16,
+  "vers": 42,
+  "texto": "Con ellos a Hemán y a Jedutún con trompetas y címbalos para tañer, y con [otros] instrumentos de música de Dios; y a los hijos de Jedutún, por porteros."
+ },
+ {
+  "cap": 16,
+  "vers": 43,
+  "texto": "Y todo el pueblo se fue cada uno a su casa; y David se volvió para bendecir su casa."
+ },
+ {
+  "cap": 17,
+  "vers": 1,
+  "texto": "Y ACONTECIÓ que morando David en su casa, dijo David al profeta Natán: He aquí yo habito en casa de cedro, y el arca del pacto de Jehová debajo de cortinas."
+ },
+ {
+  "cap": 17,
+  "vers": 2,
+  "texto": "Y Natán dijo a David: Haz todo lo que está en tu corazón, porque Dios es contigo."
+ },
+ {
+  "cap": 17,
+  "vers": 3,
+  "texto": "En aquella misma noche fue palabra de Dios a Natán, diciendo:"
+ },
+ {
+  "cap": 17,
+  "vers": 4,
+  "texto": "Ve y di a David mi siervo: Así ha dicho Jehová: Tú no me edificarás casa en que habite:"
+ },
+ {
+  "cap": 17,
+  "vers": 5,
+  "texto": "Porque no he habitado en casa [alguna] desde el día que saqué a los hijos de Israel hasta hoy; antes estuve de tienda en tienda, y de tabernáculo [en tabernáculo]."
+ },
+ {
+  "cap": 17,
+  "vers": 6,
+  "texto": "En todo cuanto anduve con todo Israel ¿hablé una palabra a alguno de los jueces de Israel, a los cuales mandé que apacentasen mi pueblo, para decirles: Por qué no me edificáis una casa de cedro?"
+ },
+ {
+  "cap": 17,
+  "vers": 7,
+  "texto": "Por tanto, ahora dirás a mi siervo David: Así dijo Jehová de los ejércitos: Yo te tomé de la majada, de detrás del ganado, para que fueses príncipe sobre mi pueblo Israel;"
+ },
+ {
+  "cap": 17,
+  "vers": 8,
+  "texto": "Y he sido contigo en todo cuanto has andado, y he talado a todos tus enemigos de delante de ti, y hete hecho grande nombre, como el nombre de los grandes que son en la tierra."
+ },
+ {
+  "cap": 17,
+  "vers": 9,
+  "texto": "Asimismo he dispuesto lugar a mi pueblo Israel, y lo he plantado para que habite por sí, y que no sea más conmovido: ni los hijos de iniquidad lo consumirán más, como antes,"
+ },
+ {
+  "cap": 17,
+  "vers": 10,
+  "texto": "Y desde el tiempo que puse los jueces sobre mi pueblo Israel; mas humillaré a todos tus enemigos. Hágote además saber que Jehová te ha de edificar casa."
+ },
+ {
+  "cap": 17,
+  "vers": 11,
+  "texto": "Y será que, cuando tus días fueren cumplidos para irte con tus padres, levantaré tu simiente después de ti, la cual será de tus hijos, y afirmaré su reino."
+ },
+ {
+  "cap": 17,
+  "vers": 12,
+  "texto": "El me edificará casa, y yo confirmaré su trono eternalmente."
+ },
+ {
+  "cap": 17,
+  "vers": 13,
+  "texto": "Yo le seré por padre, y él me será por hijo: y no quitaré de él mi misericordia, como la quité de aquel que fue antes de ti;"
+ },
+ {
+  "cap": 17,
+  "vers": 14,
+  "texto": "Mas yo lo confirmaré en mi casa y en mi reino eternalmente; y su trono será firme para siempre."
+ },
+ {
+  "cap": 17,
+  "vers": 15,
+  "texto": "Conforme a todas estas palabras, y conforme a toda esta visión, así habló Natán a David."
+ },
+ {
+  "cap": 17,
+  "vers": 16,
+  "texto": "Y entró el rey David, y estuvo delante de Jehová, y dijo: Jehová Dios, ¿quién soy yo, y cuál es mi casa, que me has traído hasta este lugar?"
+ },
+ {
+  "cap": 17,
+  "vers": 17,
+  "texto": "Y aun esto, oh Dios, te ha parecido poco, pues que has hablado de la casa de tu siervo para más lejos, y me has mirado como a un hombre excelente, oh Jehová Dios."
+ },
+ {
+  "cap": 17,
+  "vers": 18,
+  "texto": "¿Qué más puede añadir David [pidiendo] de ti para glorificar a tu siervo? mas tú conoces a tu siervo."
+ },
+ {
+  "cap": 17,
+  "vers": 19,
+  "texto": "Oh Jehová, por amor de tu siervo y según tu corazón, has hecho toda esta grandeza, para hacer notorias todas [tus] grandezas."
+ },
+ {
+  "cap": 17,
+  "vers": 20,
+  "texto": "Jehová, no hay semejante a ti, ni hay Dios sino tú, según todas las cosas que hemos oído con nuestros oídos."
+ },
+ {
+  "cap": 17,
+  "vers": 21,
+  "texto": "¿Y qué gente hay en la tierra como tu pueblo Israel, cuyo Dios fuese y se redimiera un pueblo, para hacerte nombre con grandezas y maravillas, echando las gentes de delante de tu pueblo, que tú rescataste de Egipto?"
+ },
+ {
+  "cap": 17,
+  "vers": 22,
+  "texto": "Tú has constituído a tu pueblo Israel por pueblo tuyo para siempre; y tú, Jehová, has venido a ser su Dios."
+ },
+ {
+  "cap": 17,
+  "vers": 23,
+  "texto": "Ahora pues, Jehová, la palabra que has hablado acerca de tu siervo y de su casa, sea firme para siempre, y haz como has dicho."
+ },
+ {
+  "cap": 17,
+  "vers": 24,
+  "texto": "Permanezca pues, y sea engrandecido tu nombre para siempre, a fin de que se diga: Jehová de los ejércitos, Dios de Israel, es Dios para Israel. Y sea la casa de tu siervo David firme delante de ti."
+ },
+ {
+  "cap": 17,
+  "vers": 25,
+  "texto": "Porque tú, Dios mío, revelaste al oído a tu siervo que le has de edificar casa; por eso ha hallado tu siervo [motivo] de orar delante de ti."
+ },
+ {
+  "cap": 17,
+  "vers": 26,
+  "texto": "Ahora pues, Jehová, tú eres el Dios que has hablado de tu siervo este bien;"
+ },
+ {
+  "cap": 17,
+  "vers": 27,
+  "texto": "Y ahora has querido bendecir la casa de tu siervo, para que permanezca perpetuamente delante de ti: porque tú, Jehová, la has bendecido, y será bendita para siempre."
+ },
+ {
+  "cap": 18,
+  "vers": 1,
+  "texto": "DESPUÉS de estas cosas aconteció que David hirió a los Filisteos, y los humilló; y tomó a Gat y sus villas de mano de los Filisteos."
+ },
+ {
+  "cap": 18,
+  "vers": 2,
+  "texto": "También hirió a Moab; y los Moabitas fueron siervos de David trayéndole presentes."
+ },
+ {
+  "cap": 18,
+  "vers": 3,
+  "texto": "Asimismo hirió David a Adarezer rey de Soba, en Hamat, yendo él a asegurar su dominio al río de Eufrates."
+ },
+ {
+  "cap": 18,
+  "vers": 4,
+  "texto": "Y tomoles David mil carros, y siete mil de a caballo, y veinte mil hombres de a pie: y desjarretó David los caballos de todos los carros, excepto los de cien carros que dejó."
+ },
+ {
+  "cap": 18,
+  "vers": 5,
+  "texto": "Y viniendo los Siros de Damasco en ayuda de Adarezer rey de Soba, David hirió de los Siros veintidós mil hombres."
+ },
+ {
+  "cap": 18,
+  "vers": 6,
+  "texto": "Y puso David [guarnición] en Siria la de Damasco, y los Siros fueron hechos siervos de David, trayéndole presentes: porque Jehová salvaba a David donde quiera que iba."
+ },
+ {
+  "cap": 18,
+  "vers": 7,
+  "texto": "Tomó también David los escudos de oro que llevaban los siervos de Adarezer, y trájolos a Jerusalén."
+ },
+ {
+  "cap": 18,
+  "vers": 8,
+  "texto": "Asimismo de Thibath y de Chûn ciudades de Adarezer, tomó David muy mucho metal, de que Salomón hizo el mar de bronce, las columnas, y vasos de bronce."
+ },
+ {
+  "cap": 18,
+  "vers": 9,
+  "texto": "Y oyendo Tou rey de Hamat, que David había deshecho todo el ejército de Adarezer, rey de Soba,"
+ },
+ {
+  "cap": 18,
+  "vers": 10,
+  "texto": "Envió a Adoram su hijo al rey David, a saludarle y a bendecirle por haber peleado con Adarezer, y haberle vencido; porque Tou tenía guerra con Adarezer. [Enviole] también toda suerte de vasos de oro, de plata y de metal;"
+ },
+ {
+  "cap": 18,
+  "vers": 11,
+  "texto": "Los cuales el rey David dedicó a Jehová, con la plata y oro que había tomado de todas las naciones, de Edom, de Moab, de los hijos de Ammón, de los Filisteos, y de Amalec."
+ },
+ {
+  "cap": 18,
+  "vers": 12,
+  "texto": "A más de esto Abisai hijo de Sarvia hirió en el valle de la Sal dieciocho mil Idumeos."
+ },
+ {
+  "cap": 18,
+  "vers": 13,
+  "texto": "Y puso guarnición en Edom, y todos los Idumeos fueron siervos de David: porque Jehová guardaba a David donde quiera que iba."
+ },
+ {
+  "cap": 18,
+  "vers": 14,
+  "texto": "Y reinó David sobre todo Israel, y hacía juicio y justicia a todo su pueblo."
+ },
+ {
+  "cap": 18,
+  "vers": 15,
+  "texto": "Y Joab hijo de Sarvia era general del ejército; y Josafat hijo de Ahilud, canciller;"
+ },
+ {
+  "cap": 18,
+  "vers": 16,
+  "texto": "Y Sadoc hijo de Achîtob, y Abimelec hijo de Abiatar, eran sacerdotes; y Sausa, secretario;"
+ },
+ {
+  "cap": 18,
+  "vers": 17,
+  "texto": "Y Benaías hijo de Joiada era sobre los Cereteos y Peleteos; y los hijos de David [eran] los príncipes cerca del rey."
+ },
+ {
+  "cap": 19,
+  "vers": 1,
+  "texto": "DESPUÉS de estas cosas aconteció que murió Naas rey de los hijos de Ammón, y reinó en su lugar su hijo."
+ },
+ {
+  "cap": 19,
+  "vers": 2,
+  "texto": "Y dijo David: Haré misericordia con Hanán hijo de Naas, porque también su padre hizo conmigo misericordia. Así David envió embajadores que lo consolasen de la muerte de su padre. Mas venidos los siervos de David en la tierra de los hijos de Ammón a Hanán, para consolarle,"
+ },
+ {
+  "cap": 19,
+  "vers": 3,
+  "texto": "Los príncipes de los hijos de Ammón dijeron a Hanán: ¿A tu parecer honra David a tu padre, que te ha enviado consoladores? ¿no vienen antes sus siervos a ti para escudriñar, e inquirir, y reconocer la tierra?"
+ },
+ {
+  "cap": 19,
+  "vers": 4,
+  "texto": "Entonces Hanán tomó los siervos de David, y rapolos, y cortoles los vestidos por medio, hasta las nalgas, y despacholos."
+ },
+ {
+  "cap": 19,
+  "vers": 5,
+  "texto": "Fuéronse pues, y dada que fue la nueva a David de aquellos varones, él envió a recibirlos, porque estaban muy afrentados. E hízoles decir el rey: Estaos en Jericó hasta que os crezca la barba, y entonces volveréis."
+ },
+ {
+  "cap": 19,
+  "vers": 6,
+  "texto": "Y viendo los hijos de Ammón que se habían hecho odiosos a David, Hanán y los hijos de Ammón enviaron mil talentos de plata, para tomar a sueldo carros y gente de a caballo de Siria de los ríos, y de la Siria de Maaca, y de Soba."
+ },
+ {
+  "cap": 19,
+  "vers": 7,
+  "texto": "Y tomaron a sueldo treinta y dos mil carros, y al rey de Maaca y a su pueblo, los cuales vinieron y asentaron su campo delante de Medeba. Y juntáronse también los hijos de Ammón de sus ciudades, y vinieron a la guerra."
+ },
+ {
+  "cap": 19,
+  "vers": 8,
+  "texto": "Oyéndolo David, envió a Joab con todo el ejército de los hombres valientes."
+ },
+ {
+  "cap": 19,
+  "vers": 9,
+  "texto": "Y los hijos de Ammón salieron, y ordenaron su tropa a la entrada de la ciudad; y los reyes que habían venido, estaban por sí en el campo."
+ },
+ {
+  "cap": 19,
+  "vers": 10,
+  "texto": "Y viendo Joab que la haz de la batalla estaba contra él delante y a las espaldas, escogió de todos los más aventajados que había en Israel, y ordenó su escuadrón contra los Siros."
+ },
+ {
+  "cap": 19,
+  "vers": 11,
+  "texto": "Puso luego el resto de la gente en mano de Abisai su hermano, ordenándolos en batalla contra los Ammonitas."
+ },
+ {
+  "cap": 19,
+  "vers": 12,
+  "texto": "Y dijo: Si los Siros fueren más fuertes que yo, tú me salvarás; y si los Ammonitas fueren más fuertes que tú, yo te salvaré."
+ },
+ {
+  "cap": 19,
+  "vers": 13,
+  "texto": "Esfuérzate, y esforcémonos por nuestro pueblo, y por las ciudades de nuestro Dios; y haga Jehová lo que bien le pareciere."
+ },
+ {
+  "cap": 19,
+  "vers": 14,
+  "texto": "Acercose luego Joab y el pueblo que tenía consigo, para pelear contra los Siros; mas ellos huyeron delante de él."
+ },
+ {
+  "cap": 19,
+  "vers": 15,
+  "texto": "Y los hijos de Ammón, viendo que los Siros habían huído, huyeron también ellos delante de Abisai su hermano, y entráronse en la ciudad. Entonces Joab se volvió a Jerusalén."
+ },
+ {
+  "cap": 19,
+  "vers": 16,
+  "texto": "Y viendo los Siros que habían caído delante de Israel, enviaron embajadores, y trajeron a los Siros que estaban de la otra parte del río, cuyo capitán era Sophach, general del ejército de Adarezer."
+ },
+ {
+  "cap": 19,
+  "vers": 17,
+  "texto": "Luego que fue dado aviso a David, juntó a todo Israel, y pasando el Jordán vino a ellos, y ordenó contra ellos su ejército. Y como David hubo ordenado su tropa contra ellos, pelearon con él los Siros."
+ },
+ {
+  "cap": 19,
+  "vers": 18,
+  "texto": "Mas el Siro huyó delante de Israel; y mató David de los Siros siete mil [hombres de los] carros, y cuarenta mil hombres de a pie: asimismo mató a Sophach, general del ejército."
+ },
+ {
+  "cap": 19,
+  "vers": 19,
+  "texto": "Y viendo los Siros de Adarezer que habían caído delante de Israel, concertaron paz con David, y fueron sus siervos; y nunca más quiso el Siro ayudar a los hijos de Ammón."
+ },
+ {
+  "cap": 20,
+  "vers": 1,
+  "texto": "Y ACONTECIÓ a la vuelta del año, en el tiempo que suelen los reyes salir [a la guerra], que Joab sacó las fuerzas del ejército, y destruyó la tierra de los hijos de Ammón, y vino y cercó a Rabba. Mas David estaba en Jerusalén: y Joab batió a Rabba, y destruyola."
+ },
+ {
+  "cap": 20,
+  "vers": 2,
+  "texto": "Y tomó David la corona de su rey de encima de su cabeza, y hallola de peso de un talento de oro, y había en ella piedras preciosas; y fue puesta sobre la cabeza de David. Y además de esto sacó de la ciudad un muy gran despojo."
+ },
+ {
+  "cap": 20,
+  "vers": 3,
+  "texto": "Sacó también al pueblo que [estaba] en ella, y cortolos con sierras, y con trillos de hierro, y segures. Lo mismo hizo David a todas las ciudades de los hijos de Ammón. Y volviose David con todo el pueblo a Jerusalén."
+ },
+ {
+  "cap": 20,
+  "vers": 4,
+  "texto": "Después de esto aconteció que se levantó guerra en Gezer con los Filisteos; e hirió Sibbecai Husathita a Sippai, del linaje de los gigantes; y fueron humillados."
+ },
+ {
+  "cap": 20,
+  "vers": 5,
+  "texto": "Y volviose a levantar guerra con los Filisteos; e hirió Elhanán hijo de Jair a Lahmi, hermano de Goliat Geteo, el asta de cuya lanza era como un enjullo de tejedores."
+ },
+ {
+  "cap": 20,
+  "vers": 6,
+  "texto": "Y volvió a haber guerra en Gat, donde hubo un hombre de grande estatura, el cual tenía seis dedos [en pies y manos], [en todos] veinticuatro: y también era hijo de Rapha."
+ },
+ {
+  "cap": 20,
+  "vers": 7,
+  "texto": "Denostó él a Israel, mas hiriolo Jonatán, hijo de Sima hermano de David."
+ },
+ {
+  "cap": 20,
+  "vers": 8,
+  "texto": "Estos fueron hijos de Rapha en Gat, los cuales cayeron por mano de David y de sus siervos."
+ },
+ {
+  "cap": 21,
+  "vers": 1,
+  "texto": "MAS Satanás se levantó contra Israel, e incitó a David a que contase a Israel."
+ },
+ {
+  "cap": 21,
+  "vers": 2,
+  "texto": "Y dijo David a Joab y a los príncipes del pueblo: Id, contad a Israel desde Beer-seba hasta Dan, y traedme el número de ellos para que yo lo sepa."
+ },
+ {
+  "cap": 21,
+  "vers": 3,
+  "texto": "Y dijo Joab: Añada Jehová a su pueblo cien veces otros tantos. Rey señor mío, ¿no son todos estos siervos de mi señor? ¿para qué procura mi señor esto, que será pernicioso a Israel?"
+ },
+ {
+  "cap": 21,
+  "vers": 4,
+  "texto": "Mas el mandamiento del rey pudo más que Joab. Salió por tanto Joab, y fue por todo Israel; y volvió a Jerusalén, y dio la cuenta del número del pueblo a David."
+ },
+ {
+  "cap": 21,
+  "vers": 5,
+  "texto": "Y hallose [en] todo Israel que sacaban espada, once veces cien mil; y de Judá cuatrocientos y setenta mil hombres que sacaban espada."
+ },
+ {
+  "cap": 21,
+  "vers": 6,
+  "texto": "Entre estos no fueron contados los Levitas, ni los hijos de Benjamín, porque Joab abominaba el mandamiento del rey."
+ },
+ {
+  "cap": 21,
+  "vers": 7,
+  "texto": "Asimismo desagradó este negocio a los ojos de Dios, e hirió a Israel."
+ },
+ {
+  "cap": 21,
+  "vers": 8,
+  "texto": "Y dijo David a Dios: He pecado gravemente en hacer esto: ruégote que hagas pasar la iniquidad de tu siervo, porque yo he hecho muy locamente."
+ },
+ {
+  "cap": 21,
+  "vers": 9,
+  "texto": "Y habló Jehová a Gad, vidente de David, diciendo:"
+ },
+ {
+  "cap": 21,
+  "vers": 10,
+  "texto": "Ve, y habla a David, y dile: Así ha dicho Jehová: Tres cosas te propongo; escoge de ellas una que yo haga contigo."
+ },
+ {
+  "cap": 21,
+  "vers": 11,
+  "texto": "Y viniendo Gad a David, díjole: Así ha dicho Jehová:"
+ },
+ {
+  "cap": 21,
+  "vers": 12,
+  "texto": "Escógete, o tres años de hambre; o ser por tres meses deshecho delante de tus enemigos, y que la espada de tus adversarios te alcance; o por tres días la espada de Jehová y pestilencia en la tierra, y que el ángel de Jehová destruya en todo el término de Israel: mira pues qué he de responder al que me ha enviado."
+ },
+ {
+  "cap": 21,
+  "vers": 13,
+  "texto": "Entonces David dijo a Gad: Estoy en grande angustia: ruego que yo caiga en la mano de Jehová; porque sus misericordias son muchas en extremo, y que no caiga yo en manos de hombres."
+ },
+ {
+  "cap": 21,
+  "vers": 14,
+  "texto": "Así Jehová dio pestilencia en Israel, y cayeron de Israel setenta mil hombres."
+ },
+ {
+  "cap": 21,
+  "vers": 15,
+  "texto": "Y envió Jehová el ángel a Jerusalén para destruirla: pero estando él destruyendo, miró Jehová, y arrepintiose de aquel mal,"
+ },
+ {
+  "cap": 21,
+  "vers": 16,
+  "texto": "Y dijo al ángel que destruía: Basta ya; detén tu mano. Y el ángel de Jehová estaba junto a la era de Ornán Jebuseo."
+ },
+ {
+  "cap": 21,
+  "vers": 17,
+  "texto": "Y alzando David sus ojos, vio al ángel de Jehová, que estaba entre el cielo y la tierra, teniendo un espada desnuda en su mano, extendida contra Jerusalén. Entonces David y los ancianos se postraron sobre sus rostros, cubiertos de sacos."
+ },
+ {
+  "cap": 21,
+  "vers": 18,
+  "texto": "Y dijo David a Dios: ¿No soy yo el que hizo contar el pueblo? Yo mismo soy el que pequé, y ciertamente he hecho mal; mas estas ovejas, ¿qué han hecho? Jehová Dios mío, sea ahora tu mano contra mí, y contra la casa de mi padre, y no haya plaga en tu pueblo."
+ },
+ {
+  "cap": 21,
+  "vers": 19,
+  "texto": "Y el ángel de Jehová ordenó a Gad que dijese a David, que subiese y construyese un altar a Jehová en la era de Ornán Jebuseo."
+ },
+ {
+  "cap": 21,
+  "vers": 20,
+  "texto": "Entonces David subió, conforme a la palabra de Gad que le había dicho en nombre de Jehová."
+ },
+ {
+  "cap": 21,
+  "vers": 21,
+  "texto": "Y volviéndose Ornán vio al ángel; por lo que se escondieron cuatro hijos suyos que con él estaban. Y Ornán trillaba el trigo."
+ },
+ {
+  "cap": 21,
+  "vers": 22,
+  "texto": "Y viniendo David a Ornán, miró éste, y vio a David: y saliendo de la era, postrose en tierra a David."
+ },
+ {
+  "cap": 21,
+  "vers": 23,
+  "texto": "Entonces dijo David a Ornán: Dame [este] lugar de la era, en que edifique un altar a Jehová, y dámelo por [su] cabal precio, para que cese la plaga del pueblo."
+ },
+ {
+  "cap": 21,
+  "vers": 24,
+  "texto": "Y Ornán respondió a David: Tómalo para ti, y haga mi señor el rey lo que bien le pareciere: y aun los bueyes daré para el holocausto, y los trillos para leña, y trigo para el presente: yo lo doy todo."
+ },
+ {
+  "cap": 21,
+  "vers": 25,
+  "texto": "Entonces el rey David dijo a Ornán: No, sino que efectivamente la compraré por [su] justo precio: porque no tomaré para Jehová lo que es tuyo, ni sacrificaré holocausto que nada me cueste."
+ },
+ {
+  "cap": 21,
+  "vers": 26,
+  "texto": "Y dio David a Ornán por el lugar seiscientos siclos de oro por peso."
+ },
+ {
+  "cap": 21,
+  "vers": 27,
+  "texto": "Y edificó allí David un altar a Jehová, en el que ofreció holocaustos y sacrificios pacíficos, e invocó a Jehová, el cual le respondió por fuego de los cielos en el altar del holocausto."
+ },
+ {
+  "cap": 21,
+  "vers": 28,
+  "texto": "Y como Jehová habló al ángel, él volvió su espada a la vaina."
+ },
+ {
+  "cap": 21,
+  "vers": 29,
+  "texto": "Entonces viendo David que Jehová le había oído en la era de Ornán Jebuseo, sacrificó allí."
+ },
+ {
+  "cap": 21,
+  "vers": 30,
+  "texto": "Y el tabernáculo de Jehová que Moisés había hecho en el desierto, y el altar del holocausto, estaban entonces en el alto de Gabaón: Mas David no pudo ir allá a consultar a Dios, porque estaba espantado a causa de la espada del ángel de Jehová."
+ },
+ {
+  "cap": 22,
+  "vers": 1,
+  "texto": "Y DIJO David: Esta es la casa de Jehová Dios, y este es el altar del holocausto para Israel."
+ },
+ {
+  "cap": 22,
+  "vers": 2,
+  "texto": "Después mandó David que se juntasen los extranjeros que estaban en la tierra de Israel, y señaló de ellos canteros que labrasen piedras para edificar la casa de Dios."
+ },
+ {
+  "cap": 22,
+  "vers": 3,
+  "texto": "Asimismo aparejó David mucho hierro para la clavazón de las puertas, y para las junturas; y mucho metal sin peso, y madera de cedro sin cuenta."
+ },
+ {
+  "cap": 22,
+  "vers": 4,
+  "texto": "Porque los Sidonios y Tirios habían traído a David madera de cedro innumerable."
+ },
+ {
+  "cap": 22,
+  "vers": 5,
+  "texto": "Y dijo David: Salomón mi hijo es muchacho y tierno, y la casa que se ha de edificar a Jehová ha de ser magnífica por excelencia, para nombre y honra en todas las tierras; ahora pues yo le aparejaré [lo necesario]. Y preparó David antes de su muerte en grande abundancia."
+ },
+ {
+  "cap": 22,
+  "vers": 6,
+  "texto": "Llamó entonces David a Salomón su hijo, y mandole que edificase casa a Jehová Dios de Israel."
+ },
+ {
+  "cap": 22,
+  "vers": 7,
+  "texto": "Y dijo David a Salomón: Hijo mío, en mi corazón tuve el edificar templo al nombre de Jehová mi Dios."
+ },
+ {
+  "cap": 22,
+  "vers": 8,
+  "texto": "Mas vino a mí palabra de Jehová, diciendo: Tú has derramado mucha sangre, y has traído grandes guerras: no edificarás casa a mi nombre, porque has derramado mucha sangre en la tierra delante de mí:"
+ },
+ {
+  "cap": 22,
+  "vers": 9,
+  "texto": "He aquí, un hijo te nacerá, el cual será varón de reposo, porque yo le daré quietud de todos sus enemigos en derredor; por tanto su nombre será Salomón; y yo daré paz y reposo sobre Israel en sus días:"
+ },
+ {
+  "cap": 22,
+  "vers": 10,
+  "texto": "El edificará casa a mi nombre, y él me será a mí por hijo, y yo le seré por padre; y afirmaré el trono de su reino sobre Israel para siempre."
+ },
+ {
+  "cap": 22,
+  "vers": 11,
+  "texto": "Ahora pues, hijo mío, sea contigo Jehová, y seas prosperado, y edifiques casa a Jehová tu Dios, como él ha dicho de ti."
+ },
+ {
+  "cap": 22,
+  "vers": 12,
+  "texto": "Y Jehová te dé entendimiento y prudencia, y él te dé mandamientos para Israel; y que tú guardes la ley de Jehová tu Dios."
+ },
+ {
+  "cap": 22,
+  "vers": 13,
+  "texto": "Entonces serás prosperado, si cuidares de poner por obra los estatutos y derechos que Jehová mandó a Moisés para Israel. Esfuérzate pues, y cobra ánimo; no temas, ni desmayes."
+ },
+ {
+  "cap": 22,
+  "vers": 14,
+  "texto": "He aquí, yo en mi estrechez he prevenido para la casa de Jehová cien mil talentos de oro, y un millar de millares de talentos de plata: no tiene peso el metal ni el hierro, porque es mucho. Asimismo he aprestado madera y piedra, a lo cual tú añadirás."
+ },
+ {
+  "cap": 22,
+  "vers": 15,
+  "texto": "Tú tienes contigo muchos oficiales, canteros, albañiles, y carpinteros, y todo hombre experto en toda obra."
+ },
+ {
+  "cap": 22,
+  "vers": 16,
+  "texto": "Del oro, de la plata, del metal, y del hierro, no hay número. Levántate [pues], y a la obra; que Jehová será contigo."
+ },
+ {
+  "cap": 22,
+  "vers": 17,
+  "texto": "Asimismo mandó David a todos los principales de Israel que diesen ayuda a Salomón su hijo, [diciendo]:"
+ },
+ {
+  "cap": 22,
+  "vers": 18,
+  "texto": "¿No es con vosotros Jehová vuestro Dios, el cual os ha dado quietud de todas partes? porque él ha entregado en mi mano los moradores de la tierra, y la tierra ha sido sujetada delante de Jehová, y delante de su pueblo."
+ },
+ {
+  "cap": 22,
+  "vers": 19,
+  "texto": "Poned, [pues], ahora vuestros corazones y vuestros ánimos en buscar a Jehová vuestro Dios; y levantaos, y edificad el santuario del Dios Jehová, para traer el arca del pacto de Jehová, y lo santos vasos de Dios, a la casa edificada al nombre de Jehová."
+ },
+ {
+  "cap": 23,
+  "vers": 1,
+  "texto": "SIENDO pues David ya viejo y harto de días, hizo a Salomón su hijo rey sobre Israel."
+ },
+ {
+  "cap": 23,
+  "vers": 2,
+  "texto": "Y juntando a todos los principales de Israel, y a los sacerdotes y Levitas,"
+ },
+ {
+  "cap": 23,
+  "vers": 3,
+  "texto": "Fueron contados los Levitas de treinta años arriba; y fue el número de ellos por sus cabezas, contados uno a uno, treinta y ocho mil."
+ },
+ {
+  "cap": 23,
+  "vers": 4,
+  "texto": "De éstos, veinticuatro mil para dar prisa a la obra de la casa de Jehová; y gobernadores y jueces, seis mil;"
+ },
+ {
+  "cap": 23,
+  "vers": 5,
+  "texto": "Además cuatro mil porteros; y cuatro mil para alabar a Jehová, [dijo David], con los instrumentos que he hecho para rendir alabanzas."
+ },
+ {
+  "cap": 23,
+  "vers": 6,
+  "texto": "Y repartiolos David en órdenes conforme a los hijos de Leví, Gersón y Coat y Merari."
+ },
+ {
+  "cap": 23,
+  "vers": 7,
+  "texto": "Los hijos de Gersón: Ladán, y Simi."
+ },
+ {
+  "cap": 23,
+  "vers": 8,
+  "texto": "Los hijos de Ladán, tres: Jehiel el primero, después Zetham y Joel."
+ },
+ {
+  "cap": 23,
+  "vers": 9,
+  "texto": "Los hijos de Simi, tres: Selomit, Haziel, y Arán. Estos fueron los príncipes de las familias de Ladán."
+ },
+ {
+  "cap": 23,
+  "vers": 10,
+  "texto": "Y los hijos de Simi: Jahat, Zinat, Jeus, y Berías. Estos cuatro fueron los hijos de Simi."
+ },
+ {
+  "cap": 23,
+  "vers": 11,
+  "texto": "Jahat era el primero, Zinat el segundo; mas Jeus y Berías no multiplicaron [en] hijos, por lo cual fueron contados por una familia."
+ },
+ {
+  "cap": 23,
+  "vers": 12,
+  "texto": "Los hijos de Coat: Amram, Ishar, Hebrón, y Uzziel, ellos cuatro."
+ },
+ {
+  "cap": 23,
+  "vers": 13,
+  "texto": "Los hijos de Amram: Aarón y Moisés. Y Aarón fue apartado para ser dedicado a las más santas cosas, él y sus hijos para siempre, para que quemasen perfumes delante de Jehová, y le ministrasen, y bendijesen en su nombre, para siempre."
+ },
+ {
+  "cap": 23,
+  "vers": 14,
+  "texto": "Y los hijos de Moisés, varón de Dios, fueron contados en la tribu de Leví."
+ },
+ {
+  "cap": 23,
+  "vers": 15,
+  "texto": "Los hijos de Moisés fueron Gersón y Eliezer."
+ },
+ {
+  "cap": 23,
+  "vers": 16,
+  "texto": "Hijo de Gersón fue Sebuel el primero."
+ },
+ {
+  "cap": 23,
+  "vers": 17,
+  "texto": "E hijo de Eliezer fue Rehabía el primero. Y Eliezer no tuvo otros hijos; mas los hijos de Rehabía fueron muchos."
+ },
+ {
+  "cap": 23,
+  "vers": 18,
+  "texto": "Hijo de Ishar fue Selomit el primero."
+ },
+ {
+  "cap": 23,
+  "vers": 19,
+  "texto": "Los hijos de Hebrón: Jería el primero, Amarías el segundo, Jahaziel el tercero, y Jecamán el cuarto."
+ },
+ {
+  "cap": 23,
+  "vers": 20,
+  "texto": "Los hijos de Uzziel: Michâ el primero, e Isía el segundo."
+ },
+ {
+  "cap": 23,
+  "vers": 21,
+  "texto": "Los hijos de Merari: Mahali y Musi. Los hijos de Mahali: Eleazar y Cis."
+ },
+ {
+  "cap": 23,
+  "vers": 22,
+  "texto": "Y murió Eleazar sin hijos, mas tuvo hijas; y los hijos de Cis, sus hermanos, las tomaron [por mujeres]."
+ },
+ {
+  "cap": 23,
+  "vers": 23,
+  "texto": "Los hijos de Musi: Mahali, Eder y Jerimot, ellos tres."
+ },
+ {
+  "cap": 23,
+  "vers": 24,
+  "texto": "Estos son los hijos de Leví en las familias de sus padres, cabeceras de familias en sus delineaciones, contados por sus nombres, por sus cabezas, los cuales hacían obra en el ministerio de la casa de Jehová, de veinte años arriba."
+ },
+ {
+  "cap": 23,
+  "vers": 25,
+  "texto": "Porque David dijo: Jehová Dios de Israel ha dado reposo a su pueblo Israel, y el habitar en Jerusalén para siempre."
+ },
+ {
+  "cap": 23,
+  "vers": 26,
+  "texto": "Y también los Levitas no llevarán más el tabernáculo, y todos sus vasos para su ministerio."
+ },
+ {
+  "cap": 23,
+  "vers": 27,
+  "texto": "Así que, conforme a las postreras palabras de David, fue la cuenta de los hijos de Leví de veinte años arriba."
+ },
+ {
+  "cap": 23,
+  "vers": 28,
+  "texto": "Y estaban bajo la mano de los hijos de Aarón, para ministrar en la casa de Jehová, en los atrios y en las cámaras, y en la purificación de toda cosa santificada, y en la [demás] obra del ministerio de la casa de Dios;"
+ },
+ {
+  "cap": 23,
+  "vers": 29,
+  "texto": "Asimismo para los panes de la proposición, y para la flor de la harina para el sacrificio, y para las hojuelas sin levadura, y para la [fruta] de sartén, y para lo tostado, y para toda medida y cuenta;"
+ },
+ {
+  "cap": 23,
+  "vers": 30,
+  "texto": "Y para que asistiesen cada mañana todos los días a confesar y alabar a Jehová, y asimismo a la tarde;"
+ },
+ {
+  "cap": 23,
+  "vers": 31,
+  "texto": "Y para ofrecer todos los holocaustos a Jehová los sábados, nuevas lunas, y solemnidades, por la cuenta y forma que tenían, continuamente delante de Jehová."
+ },
+ {
+  "cap": 23,
+  "vers": 32,
+  "texto": "Y para que tuviesen la guarda del tabernáculo del testimonio, y la guarda del santuario, y las órdenes de los hijos de Aarón sus hermanos, en el ministerio de la casa de Jehová."
+ },
+ {
+  "cap": 24,
+  "vers": 1,
+  "texto": "TAMBIÉN los hijos de Aarón tuvieron sus repartimientos. Los hijos de Aarón: Nadab, Abiú, Eleazar e Itamar."
+ },
+ {
+  "cap": 24,
+  "vers": 2,
+  "texto": "Mas Nadab y Abiú murieron antes que su padre, y no tuvieron hijos: Eleazar e Itamar tuvieron el sacerdocio."
+ },
+ {
+  "cap": 24,
+  "vers": 3,
+  "texto": "Y David los repartió, [siendo] Sadoc de los hijos de Eleazar, y Ahimelec de los hijos de Itamar, por sus turnos en su ministerio."
+ },
+ {
+  "cap": 24,
+  "vers": 4,
+  "texto": "Y los hijos de Eleazar fueron hallados, cuanto a sus principales varones, muchos más que los hijos de Itamar; y repartiéronlos [así]: De los hijos de Eleazar había dieciséis cabezas de familias paternas; y de los hijos de Itamar por las familias de sus padres, ocho."
+ },
+ {
+  "cap": 24,
+  "vers": 5,
+  "texto": "Repartiéronlos pues por suerte los unos con los otros: porque de los hijos de Eleazar y de los hijos de Itamar hubo príncipes del santuario, y príncipes de [la casa] de Dios."
+ },
+ {
+  "cap": 24,
+  "vers": 6,
+  "texto": "Y Semeías escriba, hijo de Natanael, de los Levitas, escribiolos delante del rey y de los príncipes, y delante de Sadoc el sacerdote, y de Ahimelec hijo de Abiatar, y de los príncipes de las familias de los sacerdotes y Levitas: y adscribían una familia a Eleazar, y a Itamar otra."
+ },
+ {
+  "cap": 24,
+  "vers": 7,
+  "texto": "Y la primera suerte salió por Joiarib, la segunda por Jedaía;"
+ },
+ {
+  "cap": 24,
+  "vers": 8,
+  "texto": "La tercera por Harim, la cuarta por Seorim;"
+ },
+ {
+  "cap": 24,
+  "vers": 9,
+  "texto": "La quinta por Malquías, la sexta por Miamim;"
+ },
+ {
+  "cap": 24,
+  "vers": 10,
+  "texto": "La séptima por Cos, la octava por Abías;"
+ },
+ {
+  "cap": 24,
+  "vers": 11,
+  "texto": "La nona por Jesua, la décima por Sechânía;"
+ },
+ {
+  "cap": 24,
+  "vers": 12,
+  "texto": "La undécima por Eliasib, la duodécima por Jacim;"
+ },
+ {
+  "cap": 24,
+  "vers": 13,
+  "texto": "La décimatercia por Uppa, la décimacuarta por Isebeab;"
+ },
+ {
+  "cap": 24,
+  "vers": 14,
+  "texto": "La décimaquinta por Bilga, la décimasexta por Immer;"
+ },
+ {
+  "cap": 24,
+  "vers": 15,
+  "texto": "La décimaséptima por Hezir, la décimaoctava por Aphses;"
+ },
+ {
+  "cap": 24,
+  "vers": 16,
+  "texto": "La décimanona por Pethaía, la vigésima por Hezeciel;"
+ },
+ {
+  "cap": 24,
+  "vers": 17,
+  "texto": "La vigésimaprima por Jachim, la vigésimasegunda por Hamul;"
+ },
+ {
+  "cap": 24,
+  "vers": 18,
+  "texto": "La vigésimatercia por Delaía, la vigésimacuarta por Maazía."
+ },
+ {
+  "cap": 24,
+  "vers": 19,
+  "texto": "Estos fueron contados en su ministerio, para que entrasen en la casa de Jehová, conforme a su ordenanza, bajo el mando de Aarón su padre, de la manera que le había mandado Jehová el Dios de Israel."
+ },
+ {
+  "cap": 24,
+  "vers": 20,
+  "texto": "Y de los hijos de Leví que quedaron: Subael, de los hijos de Amram; y de los hijos de Subael, Jehedías."
+ },
+ {
+  "cap": 24,
+  "vers": 21,
+  "texto": "Y de los hijos de Rehabía, Isias el principal."
+ },
+ {
+  "cap": 24,
+  "vers": 22,
+  "texto": "De los Ishareos, Selemoth; e hijo de Selemoth, Jath."
+ },
+ {
+  "cap": 24,
+  "vers": 23,
+  "texto": "Y de los hijos [de Hebrón]: Jeria [el primero], el segundo Amarías, el tercero Jahaziel, el cuarto Jecamán."
+ },
+ {
+  "cap": 24,
+  "vers": 24,
+  "texto": "Hijo de Uzziel, Michâ; e hijo de Michâ, Samir."
+ },
+ {
+  "cap": 24,
+  "vers": 25,
+  "texto": "Hermano de Michâ, Isía; e hijo de Isía, Zacarías."
+ },
+ {
+  "cap": 24,
+  "vers": 26,
+  "texto": "Los hijos de Merari: Mahali y Musi; hijo de Jaazia, Benno."
+ },
+ {
+  "cap": 24,
+  "vers": 27,
+  "texto": "Los hijos de Merari por Jaazia: Benno, y Soam, Zacur e Ibri."
+ },
+ {
+  "cap": 24,
+  "vers": 28,
+  "texto": "Y de Mahali, Eleazar, el cual no tuvo hijos."
+ },
+ {
+  "cap": 24,
+  "vers": 29,
+  "texto": "Hijo de Cis, Jerameel."
+ },
+ {
+  "cap": 24,
+  "vers": 30,
+  "texto": "Los hijos de Musi: Maheli, Eder y Jerimot. Estos fueron los hijos de los Levitas conforme a las casas de sus familias."
+ },
+ {
+  "cap": 24,
+  "vers": 31,
+  "texto": "Estos también echaron suertes, como sus hermanos los hijos de Aarón, delante del rey David, y de Sadoc y de Ahimelec, y de los príncipes de las familias de los sacerdotes y Levitas: el principal de los padres igualmente que el menor de sus hermanos."
+ },
+ {
+  "cap": 25,
+  "vers": 1,
+  "texto": "ASIMISMO David y los príncipes del ejército apartaron para el ministerio a los hijos de Asaf, y de Hemán, y de Jedutún, los cuales profetizasen con arpas, salterios, y címbalos: y el número de ellos fue, de hombres [idóneos] para la obra de su ministerio respectivo:"
+ },
+ {
+  "cap": 25,
+  "vers": 2,
+  "texto": "De los hijos de Asaf: Zacur, José, Methanías, y Asareela, hijos de Asaf, bajo la dirección de Asaf, el cual profetizaba a la orden del rey."
+ },
+ {
+  "cap": 25,
+  "vers": 3,
+  "texto": "De Jedutún: los hijos de Jedutún, Gedalías, Sesi, Jesaías, Hasabías, y Matitías, [y Simi]: seis, bajo la mano de su padre Jedutún, el cual profetizaba con arpa, para celebrar y alabar a Jehová."
+ },
+ {
+  "cap": 25,
+  "vers": 4,
+  "texto": "De Hemán: los hijos de Hemán, Buccia, Mathanía, Uzziel, Sebuel, Jerimot, Hananías, Hanani, Eliatha, Gidalthi, Romamti-ezer, Josbecasa, Mallothi, Othir, y Mahazioth."
+ },
+ {
+  "cap": 25,
+  "vers": 5,
+  "texto": "Todos estos fueron hijos de Hemán, vidente del rey en palabras de Dios, para ensalzar el poder [suyo]: y dio Dios a Hemán catorce hijos y tres hijas."
+ },
+ {
+  "cap": 25,
+  "vers": 6,
+  "texto": "Y todos estos estaban bajo la dirección de su padre en la música, en la casa de Jehová, con címbalos, salterios y arpas, para el ministerio del templo de Dios, por disposición del rey [acerca] de Asaf, de Jedutún, y de Hemán."
+ },
+ {
+  "cap": 25,
+  "vers": 7,
+  "texto": "Y el número de ellos con sus hermanos instruídos en música de Jehová, todos los aptos, fue doscientos ochenta y ocho."
+ },
+ {
+  "cap": 25,
+  "vers": 8,
+  "texto": "Y echaron suertes para los turnos [del servicio], [entrando] el pequeño con el grande, lo mismo el maestro que el discípulo."
+ },
+ {
+  "cap": 25,
+  "vers": 9,
+  "texto": "Y la primera suerte salió por Asaf, a José: la segunda a Gedalías, quien con sus hermanos e hijos fueron doce;"
+ },
+ {
+  "cap": 25,
+  "vers": 10,
+  "texto": "La tercera a Zacur, con sus hijos y sus hermanos, doce;"
+ },
+ {
+  "cap": 25,
+  "vers": 11,
+  "texto": "La cuarta a Isri, con sus hijos y sus hermanos, doce;"
+ },
+ {
+  "cap": 25,
+  "vers": 12,
+  "texto": "La quinta a Netanías, con sus hijos y sus hermanos, doce;"
+ },
+ {
+  "cap": 25,
+  "vers": 13,
+  "texto": "La sexta a Buccia, con sus hijos y sus hermanos, doce;"
+ },
+ {
+  "cap": 25,
+  "vers": 14,
+  "texto": "La séptima a Jesarela, con sus hijos y sus hermanos, doce;"
+ },
+ {
+  "cap": 25,
+  "vers": 15,
+  "texto": "La octava a Jesahías, con sus hijos y sus hermanos, doce;"
+ },
+ {
+  "cap": 25,
+  "vers": 16,
+  "texto": "La nona a Matanías, con sus hijos y sus hermanos, doce;"
+ },
+ {
+  "cap": 25,
+  "vers": 17,
+  "texto": "La décima a Simi, con sus hijos y sus hermanos, doce;"
+ },
+ {
+  "cap": 25,
+  "vers": 18,
+  "texto": "La undécima a Azareel, con sus hijos y sus hermanos, doce;"
+ },
+ {
+  "cap": 25,
+  "vers": 19,
+  "texto": "La duodécima a Hasabías, con sus hijos y sus hermanos, doce;"
+ },
+ {
+  "cap": 25,
+  "vers": 20,
+  "texto": "La décimatercia a Subael, con sus hijos y sus hermanos, doce;"
+ },
+ {
+  "cap": 25,
+  "vers": 21,
+  "texto": "La décimacuarta a Matitías, con sus hijos y sus hermanos, doce;"
+ },
+ {
+  "cap": 25,
+  "vers": 22,
+  "texto": "La décimaquinta a Jerimot, con sus hijos y sus hermanos, doce;"
+ },
+ {
+  "cap": 25,
+  "vers": 23,
+  "texto": "La décimasexta a Hananías, con sus hijos y sus hermanos, doce;"
+ },
+ {
+  "cap": 25,
+  "vers": 24,
+  "texto": "La décimaséptima a Josbecasa, con sus hijos y sus hermanos, doce;"
+ },
+ {
+  "cap": 25,
+  "vers": 25,
+  "texto": "La décimaoctava a Hanani, con sus hijos y sus hermanos, doce;"
+ },
+ {
+  "cap": 25,
+  "vers": 26,
+  "texto": "La décimanona a Mallothi, con sus hijos y sus hermanos, doce;"
+ },
+ {
+  "cap": 25,
+  "vers": 27,
+  "texto": "La vigésima a Eliatha, con sus hijos y sus hermanos, doce;"
+ },
+ {
+  "cap": 25,
+  "vers": 28,
+  "texto": "La vigésimaprima a Othir, con sus hijos y sus hermanos, doce;"
+ },
+ {
+  "cap": 25,
+  "vers": 29,
+  "texto": "La vigésimasegunda a Giddalthi, con sus hijos y sus hermanos, doce;"
+ },
+ {
+  "cap": 25,
+  "vers": 30,
+  "texto": "La vigésimatercia a Mahazioth, con sus hijos y sus hermanos, doce;"
+ },
+ {
+  "cap": 25,
+  "vers": 31,
+  "texto": "La vigésimacuarta a Romamti-ezer, con sus hijos y sus hermanos, doce."
+ },
+ {
+  "cap": 26,
+  "vers": 1,
+  "texto": "CUANTO a los repartimientos de los porteros: De los Coraitas: Meselemia hijo de Coré, de los hijos de Asaf."
+ },
+ {
+  "cap": 26,
+  "vers": 2,
+  "texto": "Los hijos de Meselemia: Zacarías el primogénito, Jediael el segundo, Zebadías el tercero, Jatnael el cuarto;"
+ },
+ {
+  "cap": 26,
+  "vers": 3,
+  "texto": "Elam el quinto, Johanam el sexto, Elioenai el séptimo."
+ },
+ {
+  "cap": 26,
+  "vers": 4,
+  "texto": "Los hijos de Obed-edom: Semeías el primogénito, Jozabad el segundo, Joab el tercero, el cuarto Sachâr, el quinto Natanael;"
+ },
+ {
+  "cap": 26,
+  "vers": 5,
+  "texto": "El sexto Anmiel, el séptimo Isacar, el octavo Peullethai: porque Dios había bendecido a Obed-edom."
+ },
+ {
+  "cap": 26,
+  "vers": 6,
+  "texto": "También de Semeías su hijo nacieron hijos que fueron señores sobre la casa de sus padres; porque eran varones muy valerosos."
+ },
+ {
+  "cap": 26,
+  "vers": 7,
+  "texto": "Los hijos de Semeías: Othni, Raphael, Obed, Elzabad, y sus hermanos, hombres esforzados; asimismo Eliú, y Samachîas."
+ },
+ {
+  "cap": 26,
+  "vers": 8,
+  "texto": "Todos estos de los hijos de Obed-edom: ellos con sus hijos y sus hermanos, hombres robustos y fuertes para el ministerio; sesenta y dos, de Obed-edom."
+ },
+ {
+  "cap": 26,
+  "vers": 9,
+  "texto": "Y los hijos de Meselemia y sus hermanos, dieciocho hombres valientes."
+ },
+ {
+  "cap": 26,
+  "vers": 10,
+  "texto": "De Hosa, de los hijos de Merari: Simri el principal, (aunque no era el primogénito, mas su padre lo puso para que fuese cabeza;)"
+ },
+ {
+  "cap": 26,
+  "vers": 11,
+  "texto": "El segundo Hilcías, el tercero Tebelías, el cuarto Zacarías: todos los hijos de Hosa y sus hermanos fueron trece."
+ },
+ {
+  "cap": 26,
+  "vers": 12,
+  "texto": "Entre estos [se hizo] la distribución de los porteros, [alternando] los principales de los varones en la guardia con sus hermanos, para servir en la casa de Jehová."
+ },
+ {
+  "cap": 26,
+  "vers": 13,
+  "texto": "Y echaron suertes, el pequeño con el grande, por las casas de sus padres, para cada puerta."
+ },
+ {
+  "cap": 26,
+  "vers": 14,
+  "texto": "Y cayó la suerte al oriente a Selemía. Y a Zacarías su hijo, consejero entendido, metieron en las suertes: y salió la suerte suya al norte."
+ },
+ {
+  "cap": 26,
+  "vers": 15,
+  "texto": "Y por Obed-edom, al mediodía; y por sus hijos, la casa de la consulta."
+ },
+ {
+  "cap": 26,
+  "vers": 16,
+  "texto": "Por Suppim y Hosa al occidente, con la puerta de Sallechêt al camino de la subida, guardia contra guardia."
+ },
+ {
+  "cap": 26,
+  "vers": 17,
+  "texto": "Al oriente seis Levitas, al norte cuatro de día; al mediodía cuatro de día; y a la casa de la consulta, de dos en dos."
+ },
+ {
+  "cap": 26,
+  "vers": 18,
+  "texto": "En la cámara de los vasos al occidente, cuatro al camino, y dos en la cámara."
+ },
+ {
+  "cap": 26,
+  "vers": 19,
+  "texto": "Estos son los repartimientos de los porteros, hijos de los Coraitas, y de los hijos de Merari."
+ },
+ {
+  "cap": 26,
+  "vers": 20,
+  "texto": "Y de los Levitas, Achîas tenía cargo de los tesoros de la casa de Dios, y de los tesoros de las cosas santificadas."
+ },
+ {
+  "cap": 26,
+  "vers": 21,
+  "texto": "[Cuanto] a los hijos de Ladán, hijos de Gersón: de Ladán, los príncipes de las familias de Ladán [fueron] Gersón, y Jehieli."
+ },
+ {
+  "cap": 26,
+  "vers": 22,
+  "texto": "Los hijos de Jehieli, Zethán y Joel su hermano, tuvieron cargo de los tesoros de la casa de Jehová."
+ },
+ {
+  "cap": 26,
+  "vers": 23,
+  "texto": "Acerca de los Amramitas, de los Isharitas, de los Hebronitas, y de los Uzzielitas,"
+ },
+ {
+  "cap": 26,
+  "vers": 24,
+  "texto": "Sebuel hijo de Gersón, hijo de Moisés, era principal sobre los tesoros."
+ },
+ {
+  "cap": 26,
+  "vers": 25,
+  "texto": "En orden a su hermano Eliezer, hijo de éste [era] Rehabía, hijo de éste Isaías, hijo de éste Joram, hijo de éste Zicri, del que fue hijo Selomit."
+ },
+ {
+  "cap": 26,
+  "vers": 26,
+  "texto": "Este Selomit y sus hermanos tenían cargo de todos los tesoros de todas las cosas santificadas, que había consagrado el rey David, y los príncipes de las familias, y los capitanes de millares y de cientos, y los jefes del ejército;"
+ },
+ {
+  "cap": 26,
+  "vers": 27,
+  "texto": "De lo que habían consagrado de las guerras y de los despojos, para reparar la casa de Jehová."
+ },
+ {
+  "cap": 26,
+  "vers": 28,
+  "texto": "Asimismo todas las cosas que había consagrado Samuel vidente, y Saúl hijo de Cis, y Abner hijo de Ner, y Joab hijo de Sarvia: y todo lo que cualquiera consagraba, estaba bajo la mano de Selomit y de sus hermanos."
+ },
+ {
+  "cap": 26,
+  "vers": 29,
+  "texto": "De los Isharitas, Chenanía y sus hijos eran gobernadores y jueces sobre Israel en las obras de fuera."
+ },
+ {
+  "cap": 26,
+  "vers": 30,
+  "texto": "De los Hebronitas, Hasabías y sus hermanos, hombres de vigor, mil y setecientos, gobernaban a Israel de la otra parte del Jordán, al occidente, en toda la obra de Jehová, y en el servicio del rey."
+ },
+ {
+  "cap": 26,
+  "vers": 31,
+  "texto": "De los Hebronitas, Jerías era el principal entre los Hebronitas [repartidos] en sus linajes por sus familias. En el año cuarenta del reinado de David se registraron, y halláronse entre ellos fuertes y vigorosos en Jazer de Galaad."
+ },
+ {
+  "cap": 26,
+  "vers": 32,
+  "texto": "Y sus hermanos, hombres valientes, eran dos mil y setecientos, cabezas de familias, los cuales el rey David constituyó sobre los Rubenitas, Gaditas, y sobre la media tribu de Manasés, para todas las cosas de Dios, y los negocios del rey."
+ },
+ {
+  "cap": 27,
+  "vers": 1,
+  "texto": "Y LOS hijos de Israel según su número, [a saber], príncipes de familias, tribunos, centuriones y oficiales de los que servían al rey en todos los negocios de las divisiones que entraban y salían cada mes en todos los meses del año, eran en cada división veinte y cuatro mil."
+ },
+ {
+  "cap": 27,
+  "vers": 2,
+  "texto": "Sobre la primera división del primer mes estaba Jasobam hijo de Zabdiel; y había en su división veinte y cuatro mil."
+ },
+ {
+  "cap": 27,
+  "vers": 3,
+  "texto": "De los hijos de Fares [fue] él jefe de todos los capitanes de las compañías del primer mes."
+ },
+ {
+  "cap": 27,
+  "vers": 4,
+  "texto": "Sobre la división del segundo mes estaba Dodai Ahohita: y Micloth [era] mayor general en su división, en la que también había veinte y cuatro mil."
+ },
+ {
+  "cap": 27,
+  "vers": 5,
+  "texto": "El jefe de la tercera división para el tercer mes era Benaías, hijo de Joiada sumo sacerdote; y en su división había veinte y cuatro mil."
+ },
+ {
+  "cap": 27,
+  "vers": 6,
+  "texto": "Este Benaías era valiente entre los treinta y sobre los treinta; y en su división estaba Amisabad su hijo."
+ },
+ {
+  "cap": 27,
+  "vers": 7,
+  "texto": "El cuarto [jefe] para el cuarto mes era Asael hermano de Joab, y después de él Zebadías su hijo; y en su división había veinte y cuatro mil."
+ },
+ {
+  "cap": 27,
+  "vers": 8,
+  "texto": "El quinto jefe para el quinto mes era Sambuth Izrita: y en su división había veinte y cuatro mil."
+ },
+ {
+  "cap": 27,
+  "vers": 9,
+  "texto": "El sexto para el sexto mes era Hira hijo de Icces, de Tecoa; y en su división veinte y cuatro mil."
+ },
+ {
+  "cap": 27,
+  "vers": 10,
+  "texto": "El séptimo para el séptimo mes era Helles Pelonita, de los hijos de Efraín; y en su división veinte y cuatro mil."
+ },
+ {
+  "cap": 27,
+  "vers": 11,
+  "texto": "El octavo para el octavo mes era Sibbecai Husatita, de Zarahi; y en su división veinte y cuatro mil."
+ },
+ {
+  "cap": 27,
+  "vers": 12,
+  "texto": "El noveno para el noveno mes era Abiezer Anathothita, de los Benjamitas; y en su división veinte y cuatro mil."
+ },
+ {
+  "cap": 27,
+  "vers": 13,
+  "texto": "El décimo para el décimo mes era Maharai Nethophathita, de Zarahi; y en su división veinte y cuatro mil."
+ },
+ {
+  "cap": 27,
+  "vers": 14,
+  "texto": "El undécimo para el undécimo mes era Benaías Piratonita, de los hijos de Efraín; y en su división veinte y cuatro mil."
+ },
+ {
+  "cap": 27,
+  "vers": 15,
+  "texto": "El duodécimo para el duodécimo mes era Heldai Nethophathita, de Otniel; y en su división veinte y cuatro mil."
+ },
+ {
+  "cap": 27,
+  "vers": 16,
+  "texto": "Asimismo sobre las tribus de Israel: el jefe de los Rubenitas era Eliezer hijo de Zicri; de los Simeonitas, Sefatías, hijo de Maaca:"
+ },
+ {
+  "cap": 27,
+  "vers": 17,
+  "texto": "De los Levitas, Hasabías hijo de Camuel; de los Aaronitas, Sadoc;"
+ },
+ {
+  "cap": 27,
+  "vers": 18,
+  "texto": "De Judá, Eliú, uno de los hermanos de David; de los de Isacar, Omri hijo de Michâel;"
+ },
+ {
+  "cap": 27,
+  "vers": 19,
+  "texto": "De los de Zabulón, Ismaías hijo de Abdías; de los de Neftalí, Jerimot hijo de Azriel;"
+ },
+ {
+  "cap": 27,
+  "vers": 20,
+  "texto": "De los hijos de Efraín, Oseas hijo de Azazía; de la media tribu de Manasés, Joel hijo de Pedaía;"
+ },
+ {
+  "cap": 27,
+  "vers": 21,
+  "texto": "De la otra media tribu de Manasés en Galaad, Iddo hijo de Zacarías; de los de Benjamín, Jaaciel hijo de Abner;"
+ },
+ {
+  "cap": 27,
+  "vers": 22,
+  "texto": "Y de Dan, Azarael hijo de Jeroam. Estos fueron los jefes de las tribus de Israel."
+ },
+ {
+  "cap": 27,
+  "vers": 23,
+  "texto": "Y no tomó David el número de los que eran de veinte años abajo, por cuanto Jehová había dicho que él había de multiplicar a Israel como las estrellas del cielo."
+ },
+ {
+  "cap": 27,
+  "vers": 24,
+  "texto": "Joab hijo de Sarvia había comenzado a contar, mas no acabó, pues por esto vino la ira sobre Israel: y [así] el número no fue puesto en el registro de las crónicas del rey David."
+ },
+ {
+  "cap": 27,
+  "vers": 25,
+  "texto": "Y Azmavet hijo de Adiel tenía cargo de los tesoros del rey; y de los tesoros de los campos, y de las ciudades, y de las aldeas y castillos, Jonatán hijo de Uzzías;"
+ },
+ {
+  "cap": 27,
+  "vers": 26,
+  "texto": "Y de los que trabajaban en la labranza de las tierras, Ezri hijo de Chêlud;"
+ },
+ {
+  "cap": 27,
+  "vers": 27,
+  "texto": "Y de las viñas Simi Ramathita; y del fruto de las viñas para las bodegas, Zabdías Siphmita;"
+ },
+ {
+  "cap": 27,
+  "vers": 28,
+  "texto": "Y de los olivares e higuerales que había en las campiñas, Baal-hanan Gederita; y de los almacenes del aceite, Joas;"
+ },
+ {
+  "cap": 27,
+  "vers": 29,
+  "texto": "De las vacas que pastaban en Sarón, Sitrai Saronita; y de las vacas que estaban en los valles, Safat hijo de Adlai;"
+ },
+ {
+  "cap": 27,
+  "vers": 30,
+  "texto": "Y de los camellos, Obil Ismaelita; y de las asnas, Jedías Meronothita;"
+ },
+ {
+  "cap": 27,
+  "vers": 31,
+  "texto": "Y de las ovejas, Jaziz Agareno. Todos estos eran superintendentes de la hacienda del rey David."
+ },
+ {
+  "cap": 27,
+  "vers": 32,
+  "texto": "Y Jonatán, tío de David, era consejero, varón prudente y escriba; y Jehiel hijo de Hacmoni estaba con los hijos del rey."
+ },
+ {
+  "cap": 27,
+  "vers": 33,
+  "texto": "Y también Achitophel era consejero del rey; y Husai Arachîta amigo del rey."
+ },
+ {
+  "cap": 27,
+  "vers": 34,
+  "texto": "Después de Achitophel era Joiada hijo de Benaías, y Abiatar. Y Joab era el general del ejército del rey."
+ },
+ {
+  "cap": 28,
+  "vers": 1,
+  "texto": "Y JUNTÓ David en Jerusalén a todos los principales de Israel, los príncipes de las tribus, y los jefes de las divisiones que servían al rey, los tribunos y centuriones, con los superintendentes de toda la hacienda y posesión del rey, y sus hijos, con los eunucos, los poderosos, y todos sus hombres valientes."
+ },
+ {
+  "cap": 28,
+  "vers": 2,
+  "texto": "Y levantándose el rey David, [puesto] en pie dijo: Oídme, hermanos míos, y pueblo mío. Yo tenía en propósito edificar una casa, para que en ella reposara el arca del pacto de Jehová, y para el estrado de los pies de nuestro Dios; y había ya aprestado [todo] para edificar."
+ },
+ {
+  "cap": 28,
+  "vers": 3,
+  "texto": "Mas Dios me dijo: Tú no edificarás casa a mi nombre: porque eres hombre de guerra, y has derramado mucha sangre."
+ },
+ {
+  "cap": 28,
+  "vers": 4,
+  "texto": "Empero Jehová el Dios de Israel me eligió de toda la casa de mi padre, para que perpetuamente fuese rey sobre Israel: porque a Judá escogió por caudillo, y de la casa de Judá la familia de mi padre; y de entre los hijos de mi padre agradose de mí para ponerme por rey sobre todo Israel;"
+ },
+ {
+  "cap": 28,
+  "vers": 5,
+  "texto": "Y de todos mis hijos (porque Jehová me ha dado muchos hijos,) eligió a mi hijo Salomón para que se siente en el trono del reino de Jehová sobre Israel."
+ },
+ {
+  "cap": 28,
+  "vers": 6,
+  "texto": "Y me ha dicho: Salomón tu hijo, él edificará mi casa y mis atrios: porque a éste me he escogido por hijo, y yo le seré a él por padre."
+ },
+ {
+  "cap": 28,
+  "vers": 7,
+  "texto": "Asimismo yo confirmaré su reino para siempre, si él se esforzare a poner por obra mis mandamientos y mis juicios, como aqueste día."
+ },
+ {
+  "cap": 28,
+  "vers": 8,
+  "texto": "Ahora pues, delante de lo ojos de todo Israel, congregación de Jehová, y en oídos de nuestro Dios, guardad e inquirid todos los preceptos de Jehová vuestro Dios, para que poseáis la buena tierra, y la dejéis por heredad a vuestros hijos después de vosotros perpetuamente."
+ },
+ {
+  "cap": 28,
+  "vers": 9,
+  "texto": "Y tú, Salomón, hijo mío, conoce al Dios de tu padre, y sírvele con corazón perfecto, y con ánimo voluntario; porque Jehová escudriña los corazones de todos, y entiende toda imaginación de los pensamientos. Si tú le buscares, lo hallarás; mas si lo dejares, él te desechará para siempre."
+ },
+ {
+  "cap": 28,
+  "vers": 10,
+  "texto": "Mira, [pues], ahora que Jehová te ha elegido para que edifiques casa para santuario: esfuérzate, y haz[la]."
+ },
+ {
+  "cap": 28,
+  "vers": 11,
+  "texto": "Y David dio a Salomón su hijo la traza del pórtico, y de sus casas, y de sus oficinas, y de sus salas, y de sus recámaras, y de la casa del propiciatorio."
+ },
+ {
+  "cap": 28,
+  "vers": 12,
+  "texto": "Asimismo la traza de todas las cosas que tenía en su voluntad, para los atrios de la casa de Jehová, y para todas las cámaras en derredor, para los tesoros de la casa de Dios, y para los tesoros de las cosas santificadas:"
+ },
+ {
+  "cap": 28,
+  "vers": 13,
+  "texto": "También para los órdenes de los sacerdotes y de los Levitas, y para toda la obra del ministerio de la casa de Jehová, y para todos los vasos del ministerio de la casa de Jehová."
+ },
+ {
+  "cap": 28,
+  "vers": 14,
+  "texto": "Y [dio] oro por peso para [lo de] oro, para todos los vasos de cada servicio: y plata por peso para todos los vasos, para todos los vasos de cada servicio."
+ },
+ {
+  "cap": 28,
+  "vers": 15,
+  "texto": "[Oro] por peso para los candeleros de oro, y para sus candilejas; por peso el oro para cada candelero y sus candilejas: y para los candeleros de plata, [plata] por peso para el candelero y sus candilejas, conforme al servicio de cada candelero."
+ },
+ {
+  "cap": 28,
+  "vers": 16,
+  "texto": "Asimismo [dio] oro por peso para las mesas de la proposición, para cada mesa: del mismo modo plata para las mesas de plata:"
+ },
+ {
+  "cap": 28,
+  "vers": 17,
+  "texto": "También oro puro para los garfios y para las palanganas, y para los incensarios, y para los tazones de oro, para cada tazón por peso; y para los tazones de plata, por peso para cada tazón:"
+ },
+ {
+  "cap": 28,
+  "vers": 18,
+  "texto": "Además, oro puro por peso para el altar del perfume, y para el a manera de carro de los querubines de oro, que con las alas extendidas cubrían el arca del pacto de Jehová."
+ },
+ {
+  "cap": 28,
+  "vers": 19,
+  "texto": "Todas estas cosas, [dijo David], se me han representado por la mano de Jehová que me hizo entender todas las obras del diseño."
+ },
+ {
+  "cap": 28,
+  "vers": 20,
+  "texto": "Dijo más David a Salomón su hijo: Anímate y esfuérzate, y ponlo por obra; no temas, ni desmayes, porque el Dios Jehová, mi Dios, será contigo: él no te dejará, ni te desamparará, hasta que acabes toda la obra para el servicio de la casa de Jehová."
+ },
+ {
+  "cap": 28,
+  "vers": 21,
+  "texto": "He aquí los órdenes de los sacerdotes y de los Levitas, para todo el ministerio de la casa de Dios, serán contigo en toda la obra: asimismo todos los voluntarios e inteligentes para cualquiera especie de industria; y los príncipes, y todo el pueblo para [ejecutar] todas tus órdenes."
+ },
+ {
+  "cap": 29,
+  "vers": 1,
+  "texto": "DESPUÉS dijo el rey David a toda la asamblea: A solo Salomón mi hijo ha elegido Dios; él es joven y tierno, y la obra grande; porque la casa no es para hombre, sino para Jehová Dios."
+ },
+ {
+  "cap": 29,
+  "vers": 2,
+  "texto": "Yo empero con todas mis fuerzas he preparado para la casa de mi Dios, oro para las cosas de oro, y plata para las cosas de plata, y metal para las de metal, y hierro para las de hierro, y madera para las de madera, y piedras oniquinas, y piedras preciosas, y piedras negras, y piedras de diversos colores, y toda suerte de piedras preciosas, y piedras de mármol en abundancia."
+ },
+ {
+  "cap": 29,
+  "vers": 3,
+  "texto": "A más de esto, por cuanto tengo mi gusto en la casa de mi Dios, yo guardo en mi tesoro particular oro y plata [que], además de todas las cosas que he aprestado para la casa del santuario, he dado para la casa de mi Dios;"
+ },
+ {
+  "cap": 29,
+  "vers": 4,
+  "texto": "[A saber], tres mil talentos de oro, de oro de Ofir, y siete mil talentos de plata afinada para cubrir las paredes de las casas:"
+ },
+ {
+  "cap": 29,
+  "vers": 5,
+  "texto": "Oro pues para las cosas de oro, y plata para las cosas de plata, y para toda la obra de manos de los oficiales. ¿Y quién quiere hacer hoy ofrenda a Jehová?"
+ },
+ {
+  "cap": 29,
+  "vers": 6,
+  "texto": "Entonces los príncipes de las familias, y los príncipes de las tribus de Israel, tribunos y centuriones, con los superintendentes de la hacienda del rey, ofrecieron de su voluntad;"
+ },
+ {
+  "cap": 29,
+  "vers": 7,
+  "texto": "Y dieron para el servicio de la casa de Dios cinco mil talentos de oro y diez mil sueldos, y diez mil talentos de plata, y dieciocho mil talentos de metal, y cinco mil talentos de hierro."
+ },
+ {
+  "cap": 29,
+  "vers": 8,
+  "texto": "Y todo el que se halló con piedras preciosas, diolas para el tesoro de la casa de Jehová, en mano de Jehiel Gersonita."
+ },
+ {
+  "cap": 29,
+  "vers": 9,
+  "texto": "Y holgose el pueblo de haber contribuído de su voluntad; porque con entero corazón ofrecieron a Jehová voluntariamente."
+ },
+ {
+  "cap": 29,
+  "vers": 10,
+  "texto": "Asimismo holgose mucho el rey David, y bendijo a Jehová delante de toda la congregación; y dijo David: Bendito seas tú, oh Jehová, Dios de Israel nuestro padre, de uno a otro siglo."
+ },
+ {
+  "cap": 29,
+  "vers": 11,
+  "texto": "Tuya es, oh Jehová, la magnificencia, y el poder, y la gloria, la victoria, y el honor; porque todas las cosas que están en los cielos y en la tierra [son tuyas]. Tuyo, oh Jehová, es el reino, y la altura sobre todos [los que están] por cabeza."
+ },
+ {
+  "cap": 29,
+  "vers": 12,
+  "texto": "Las riquezas y la gloria están delante de ti, y tú señoreas a todos: y en tu mano está la potencia y la fortaleza, y en tu mano la grandeza y fuerza de todas las cosas."
+ },
+ {
+  "cap": 29,
+  "vers": 13,
+  "texto": "Ahora pues, Dios nuestro, nosotros te confesamos, y loamos tu glorioso nombre."
+ },
+ {
+  "cap": 29,
+  "vers": 14,
+  "texto": "Porque ¿quién soy yo, y quién es mi pueblo, para que pudiésemos ofrecer de nuestra voluntad cosas semejantes? porque todo es tuyo, y [lo recibido] de tu mano te damos."
+ },
+ {
+  "cap": 29,
+  "vers": 15,
+  "texto": "Porque nosotros, extranjeros y advenedizos somos delante de ti, como todos nuestros padres; y nuestros días cual sombra sobre la tierra, y no [dan] espera."
+ },
+ {
+  "cap": 29,
+  "vers": 16,
+  "texto": "Oh Jehová Dios nuestro, toda esta abundancia que hemos aprestado para edificar casa a tu santo nombre, de tu mano es, y todo es tuyo."
+ },
+ {
+  "cap": 29,
+  "vers": 17,
+  "texto": "Yo sé, Dios mío, que tú escudriñas los corazones, y que la rectitud te agrada: por eso yo con rectitud de mi corazón voluntariamente te he ofrecido todo esto, y ahora he visto con alegría que tu pueblo, que aquí se ha hallado ahora, ha dado para ti espontáneamente."
+ },
+ {
+  "cap": 29,
+  "vers": 18,
+  "texto": "Jehová, Dios de Abraham, de Isaac, y de Israel, nuestros padres, conserva perpetuamente esta voluntad del corazón de tu pueblo, y encamina su corazón a ti."
+ },
+ {
+  "cap": 29,
+  "vers": 19,
+  "texto": "Asimismo da a mi hijo Salomón corazón perfecto, para que guarde tus mandamientos, tus testimonios y tus estatutos, y para que haga todas las cosas, y te edifique la casa para la cual yo he hecho el apresto."
+ },
+ {
+  "cap": 29,
+  "vers": 20,
+  "texto": "Después dijo David a toda la congregación: Bendecid ahora a Jehová vuestro Dios. Entonces toda la congregación bendijo a Jehová Dios de sus padres, e inclinándose adoraron delante de Jehová, y del rey."
+ },
+ {
+  "cap": 29,
+  "vers": 21,
+  "texto": "Y sacrificaron víctimas a Jehová, y ofrecieron a Jehová holocaustos el día siguiente, mil becerros, mil carneros, mil corderos con sus libaciones, y muchos sacrificios por todo Israel."
+ },
+ {
+  "cap": 29,
+  "vers": 22,
+  "texto": "Y comieron y bebieron delante de Jehová aquel día con gran gozo; y dieron la segunda vez la investidura del reino a Salomón hijo de David, y ungiéronlo a Jehová por príncipe, y a Sadoc por sacerdote."
+ },
+ {
+  "cap": 29,
+  "vers": 23,
+  "texto": "Y sentose Salomón por rey en el trono de Jehová en lugar de David su padre, y fue prosperado; y obedeciole todo Israel."
+ },
+ {
+  "cap": 29,
+  "vers": 24,
+  "texto": "Y todos los príncipes y poderosos, y todos los hijos del rey David, prestaron homenaje al rey Salomón."
+ },
+ {
+  "cap": 29,
+  "vers": 25,
+  "texto": "Y Jehová engrandeció en extremo a Salomón a los ojos de todo Israel, y diole gloria del reino, cual ningún rey la tuvo antes de él en Israel."
+ },
+ {
+  "cap": 29,
+  "vers": 26,
+  "texto": "Así reinó David hijo de Isaí sobre todo Israel."
+ },
+ {
+  "cap": 29,
+  "vers": 27,
+  "texto": "Y el tiempo que reinó sobre Israel fue cuarenta años. Siete años reinó en Hebrón, y treinta y tres reinó en Jerusalén."
+ },
+ {
+  "cap": 29,
+  "vers": 28,
+  "texto": "Y murió en buena vejez, lleno de días, de riquezas, y de gloria: y reinó en su lugar Salomón su hijo."
+ },
+ {
+  "cap": 29,
+  "vers": 29,
+  "texto": "Y los hechos del rey David, primeros y postreros, están escritos en el libro de [las crónicas de] Samuel vidente, y en las crónicas del profeta Natán, y en las crónicas de Gad vidente,"
+ },
+ {
+  "cap": 29,
+  "vers": 30,
+  "texto": "Con todo [lo relativo] a su reinado, y su poder, y los tiempos que pasaron sobre él, y sobre Israel, y sobre todos los reinos de aquellas tierras."
+ }
+]

@@ -1,0 +1,4577 @@
+[
+ {
+  "cap": 1,
+  "vers": 1,
+  "texto": "LOS proverbios de Salomón, hijo de David, rey de Israel:"
+ },
+ {
+  "cap": 1,
+  "vers": 2,
+  "texto": "Para entender sabiduría y doctrina; para conocer las razones prudentes;"
+ },
+ {
+  "cap": 1,
+  "vers": 3,
+  "texto": "Para recibir el consejo de prudencia, justicia, y juicio y equidad;"
+ },
+ {
+  "cap": 1,
+  "vers": 4,
+  "texto": "Para dar sagacidad a los simples, y a los jóvenes inteligencia y cordura."
+ },
+ {
+  "cap": 1,
+  "vers": 5,
+  "texto": "Oirá el sabio, y aumentará el saber; y el entendido adquirirá consejo;"
+ },
+ {
+  "cap": 1,
+  "vers": 6,
+  "texto": "Para entender parábola y declaración; palabras de sabios, y sus dichos oscuros."
+ },
+ {
+  "cap": 1,
+  "vers": 7,
+  "texto": "El principio de la sabiduría es el temor de Jehová: los insensatos desprecian la sabiduría y la enseñanza."
+ },
+ {
+  "cap": 1,
+  "vers": 8,
+  "texto": "Oye, hijo mío, la doctrina de tu padre, y no desprecies la dirección de tu madre:"
+ },
+ {
+  "cap": 1,
+  "vers": 9,
+  "texto": "Porque adorno de gracia serán a tu cabeza, y collares a tu cuello."
+ },
+ {
+  "cap": 1,
+  "vers": 10,
+  "texto": "Hijo mío, si los pecadores te quisieren engañar, no consientas."
+ },
+ {
+  "cap": 1,
+  "vers": 11,
+  "texto": "Si dijeren: Ven con nosotros, pongamos asechanzas a la sangre, acechemos sin motivo al inocente;"
+ },
+ {
+  "cap": 1,
+  "vers": 12,
+  "texto": "Los tragaremos vivos como el sepulcro, y enteros, como los que caen en sima;"
+ },
+ {
+  "cap": 1,
+  "vers": 13,
+  "texto": "Hallaremos riquezas de todas suertes, henchiremos nuestras casas de despojos;"
+ },
+ {
+  "cap": 1,
+  "vers": 14,
+  "texto": "Echa tu suerte entre nosotros; tengamos todos una bolsa:"
+ },
+ {
+  "cap": 1,
+  "vers": 15,
+  "texto": "Hijo mío, no andes en camino con ellos; aparta tu pie de sus veredas:"
+ },
+ {
+  "cap": 1,
+  "vers": 16,
+  "texto": "Porque sus pies correrán al mal, e irán presurosos a derramar sangre."
+ },
+ {
+  "cap": 1,
+  "vers": 17,
+  "texto": "Porque en vano se tenderá la red ante los ojos de toda ave;"
+ },
+ {
+  "cap": 1,
+  "vers": 18,
+  "texto": "Mas ellos a su propia sangre ponen asechanzas, y a sus almas tienden lazo."
+ },
+ {
+  "cap": 1,
+  "vers": 19,
+  "texto": "Tales son las sendas de todo el que es dado a la codicia, [la cual] prenderá el alma de sus poseedores."
+ },
+ {
+  "cap": 1,
+  "vers": 20,
+  "texto": "La sabiduría clama de fuera, da su voz en las plazas:"
+ },
+ {
+  "cap": 1,
+  "vers": 21,
+  "texto": "Clama en los principales lugares de concurso; en las entradas de las puertas de la ciudad dice sus razones:"
+ },
+ {
+  "cap": 1,
+  "vers": 22,
+  "texto": "¿Hasta cuándo, oh simples, amaréis la simpleza, y los burladores desearán el burlar, y los insensatos aborrecerán la ciencia?"
+ },
+ {
+  "cap": 1,
+  "vers": 23,
+  "texto": "Volveos a mi reprensión: he aquí yo os derramaré mi espíritu, y os haré saber mis palabras."
+ },
+ {
+  "cap": 1,
+  "vers": 24,
+  "texto": "Por cuanto llamé, y no quisisteis; extendí mi mano, y no hubo quien escuchase;"
+ },
+ {
+  "cap": 1,
+  "vers": 25,
+  "texto": "Antes desechasteis todo consejo mío, y mi reprensión no quisisteis:"
+ },
+ {
+  "cap": 1,
+  "vers": 26,
+  "texto": "También yo me reiré en vuestra calamidad, y me burlaré cuando [os] viniere lo que teméis;"
+ },
+ {
+  "cap": 1,
+  "vers": 27,
+  "texto": "Cuando viniere como una destrucción lo que teméis, y vuestra calamidad llegare como un torbellino; cuando sobre vosotros viniere tribulación y angustia."
+ },
+ {
+  "cap": 1,
+  "vers": 28,
+  "texto": "Entonces me llamarán, y no responderé; buscarme han de mañana, y no me hallarán:"
+ },
+ {
+  "cap": 1,
+  "vers": 29,
+  "texto": "Por cuanto aborrecieron la sabiduría, y no escogieron el temor de Jehová,"
+ },
+ {
+  "cap": 1,
+  "vers": 30,
+  "texto": "Ni quisieron mi consejo, y menospreciaron toda reprensión mía:"
+ },
+ {
+  "cap": 1,
+  "vers": 31,
+  "texto": "Comerán pues del fruto de su camino, y se hartarán de sus consejos."
+ },
+ {
+  "cap": 1,
+  "vers": 32,
+  "texto": "Porque el reposo de los ignorantes los matará, y la prosperidad de los necios los echará a perder."
+ },
+ {
+  "cap": 1,
+  "vers": 33,
+  "texto": "Mas el que me oyere, habitará confiadamente, y vivirá reposado, sin temor de mal."
+ },
+ {
+  "cap": 2,
+  "vers": 1,
+  "texto": "HIJO mío, si tomares mis palabras, y mis mandamientos guardares dentro de ti,"
+ },
+ {
+  "cap": 2,
+  "vers": 2,
+  "texto": "Haciendo estar atento tu oído a la sabiduría; [si] inclinares tu corazón a la prudencia;"
+ },
+ {
+  "cap": 2,
+  "vers": 3,
+  "texto": "Si clamares a la inteligencia, y a la prudencia dieres tu voz;"
+ },
+ {
+  "cap": 2,
+  "vers": 4,
+  "texto": "Si como a la plata la buscares, y la escudriñares como a tesoros;"
+ },
+ {
+  "cap": 2,
+  "vers": 5,
+  "texto": "Entonces entenderás el temor de Jehová, y hallarás el conocimiento de Dios."
+ },
+ {
+  "cap": 2,
+  "vers": 6,
+  "texto": "Porque Jehová da la sabiduría, y de su boca [viene] el conocimiento y la inteligencia."
+ },
+ {
+  "cap": 2,
+  "vers": 7,
+  "texto": "El provee de sólida sabiduría a los rectos: [es] escudo a los que caminan rectamente."
+ },
+ {
+  "cap": 2,
+  "vers": 8,
+  "texto": "[Es] el que guarda las veredas del juicio, y preserva el camino de sus santos."
+ },
+ {
+  "cap": 2,
+  "vers": 9,
+  "texto": "Entonces entenderás justicia, juicio, y equidad, y todo buen camino."
+ },
+ {
+  "cap": 2,
+  "vers": 10,
+  "texto": "Cuando la sabiduría entrare en tu corazón, y la ciencia fuere dulce a tu alma,"
+ },
+ {
+  "cap": 2,
+  "vers": 11,
+  "texto": "El consejo te guardará, te preservará la inteligencia:"
+ },
+ {
+  "cap": 2,
+  "vers": 12,
+  "texto": "Para librarte del mal camino, de los hombres que hablan perversidades;"
+ },
+ {
+  "cap": 2,
+  "vers": 13,
+  "texto": "Que dejan las veredas derechas, por andar en caminos tenebrosos;"
+ },
+ {
+  "cap": 2,
+  "vers": 14,
+  "texto": "Que se alegran haciendo mal, que se huelgan en las perversidades del vicio;"
+ },
+ {
+  "cap": 2,
+  "vers": 15,
+  "texto": "Cuyas veredas son torcidas, y torcidos sus caminos."
+ },
+ {
+  "cap": 2,
+  "vers": 16,
+  "texto": "Para librarte de la mujer extraña, de la ajena que halaga con sus palabras;"
+ },
+ {
+  "cap": 2,
+  "vers": 17,
+  "texto": "Que desampara el príncipe de su mocedad, y se olvida del pacto de su Dios."
+ },
+ {
+  "cap": 2,
+  "vers": 18,
+  "texto": "Por lo cual su casa está inclinada a la muerte, y sus veredas hacia los muertos:"
+ },
+ {
+  "cap": 2,
+  "vers": 19,
+  "texto": "Todos los que a ella entraren, no volverán, ni tomarán las veredas de la vida."
+ },
+ {
+  "cap": 2,
+  "vers": 20,
+  "texto": "Para que andes por el camino de los buenos, y guardes las veredas de los justos."
+ },
+ {
+  "cap": 2,
+  "vers": 21,
+  "texto": "Porque los rectos habitarán la tierra, y los perfectos permanecerán en ella;"
+ },
+ {
+  "cap": 2,
+  "vers": 22,
+  "texto": "Mas los impíos serán cortados de la tierra, y los prevaricadores serán de ella desarraigados."
+ },
+ {
+  "cap": 3,
+  "vers": 1,
+  "texto": "HIJO mío, no te olvides de mi ley; y tu corazón guarde mis mandamientos:"
+ },
+ {
+  "cap": 3,
+  "vers": 2,
+  "texto": "Porque largura de días, y años de vida y paz te aumentarán."
+ },
+ {
+  "cap": 3,
+  "vers": 3,
+  "texto": "Misericordia y verdad no te desamparen; átalas a tu cuello, escríbelas en la tabla de tu corazón:"
+ },
+ {
+  "cap": 3,
+  "vers": 4,
+  "texto": "Y hallarás gracia y buena opinión en los ojos de Dios y de los hombres."
+ },
+ {
+  "cap": 3,
+  "vers": 5,
+  "texto": "Fíate de Jehová de todo tu corazón, y no estribes en tu prudencia."
+ },
+ {
+  "cap": 3,
+  "vers": 6,
+  "texto": "Reconócelo en todos tus caminos, y él enderezará tus veredas."
+ },
+ {
+  "cap": 3,
+  "vers": 7,
+  "texto": "No seas sabio en tu opinión: teme a Jehová, y apártate del mal;"
+ },
+ {
+  "cap": 3,
+  "vers": 8,
+  "texto": "Porque será medicina a tu ombligo, y tuétano a tus huesos."
+ },
+ {
+  "cap": 3,
+  "vers": 9,
+  "texto": "Honra a Jehová de tu sustancia, y de las primicias de todos tus frutos;"
+ },
+ {
+  "cap": 3,
+  "vers": 10,
+  "texto": "Y serán llenas tus trojes con abundancia, y tus lagares rebosarán de mosto."
+ },
+ {
+  "cap": 3,
+  "vers": 11,
+  "texto": "No deseches, hijo mío, el castigo de Jehová; ni te fatigues de su corrección:"
+ },
+ {
+  "cap": 3,
+  "vers": 12,
+  "texto": "Porque al que ama castiga, como el padre al hijo a quien quiere."
+ },
+ {
+  "cap": 3,
+  "vers": 13,
+  "texto": "Bienaventurado el hombre que halla la sabiduría, y que obtiene la inteligencia:"
+ },
+ {
+  "cap": 3,
+  "vers": 14,
+  "texto": "Porque su mercadería es mejor que la mercadería de la plata, y sus frutos más que el oro fino."
+ },
+ {
+  "cap": 3,
+  "vers": 15,
+  "texto": "Más preciosa es que las piedras preciosas; y todo lo que puedes desear, no se puede comparar a ella."
+ },
+ {
+  "cap": 3,
+  "vers": 16,
+  "texto": "Largura de días está en su mano derecha; en su izquierda riquezas y honra."
+ },
+ {
+  "cap": 3,
+  "vers": 17,
+  "texto": "Sus caminos son caminos deleitosos, y todas sus veredas paz."
+ },
+ {
+  "cap": 3,
+  "vers": 18,
+  "texto": "Ella es árbol de vida a los que de ella asen: y bienaventurados son los que la mantienen."
+ },
+ {
+  "cap": 3,
+  "vers": 19,
+  "texto": "Jehová con sabiduría fundó la tierra; afirmó los cielos con inteligencia."
+ },
+ {
+  "cap": 3,
+  "vers": 20,
+  "texto": "Con su ciencia se partieron los abismos, y destilan el rocío los cielos."
+ },
+ {
+  "cap": 3,
+  "vers": 21,
+  "texto": "Hijo mío, no se aparten [estas cosas] de tus ojos; guarda la ley y el consejo;"
+ },
+ {
+  "cap": 3,
+  "vers": 22,
+  "texto": "Y serán vida a tu alma, y gracia a tu cuello."
+ },
+ {
+  "cap": 3,
+  "vers": 23,
+  "texto": "Entonces andarás por tu camino confiadamente, y tu pie no tropezará."
+ },
+ {
+  "cap": 3,
+  "vers": 24,
+  "texto": "Cuando te acostares, no tendrás temor; antes te acostarás, y tu sueño será suave."
+ },
+ {
+  "cap": 3,
+  "vers": 25,
+  "texto": "No tendrás temor de pavor repentino, ni de la ruina de los impíos cuando viniere:"
+ },
+ {
+  "cap": 3,
+  "vers": 26,
+  "texto": "Porque Jehová será tu confianza, y él preservará tu pie de ser preso."
+ },
+ {
+  "cap": 3,
+  "vers": 27,
+  "texto": "No detengas el bien de sus dueños, cuando tuvieres poder para hacerlo."
+ },
+ {
+  "cap": 3,
+  "vers": 28,
+  "texto": "No digas a tu prójimo: Ve, y vuelve, y mañana [te] daré; cuando tienes contigo [qué darle]."
+ },
+ {
+  "cap": 3,
+  "vers": 29,
+  "texto": "No intentes mal contra tu prójimo, estando él confiado de ti."
+ },
+ {
+  "cap": 3,
+  "vers": 30,
+  "texto": "No pleitees con alguno sin razón, si él no te ha hecho agravio."
+ },
+ {
+  "cap": 3,
+  "vers": 31,
+  "texto": "No envidies al hombre injusto, ni escojas alguno de sus caminos."
+ },
+ {
+  "cap": 3,
+  "vers": 32,
+  "texto": "Porque el perverso es abominado de Jehová: mas su secreto es con los rectos."
+ },
+ {
+  "cap": 3,
+  "vers": 33,
+  "texto": "La maldición de Jehová está en la casa del impío; mas él bendecirá la morada de los justos."
+ },
+ {
+  "cap": 3,
+  "vers": 34,
+  "texto": "Ciertamente él escarnecerá a los escarnecedores, y a los humildes dará gracia."
+ },
+ {
+  "cap": 3,
+  "vers": 35,
+  "texto": "Los sabios heredarán honra: mas los necios sostendrán ignominia."
+ },
+ {
+  "cap": 4,
+  "vers": 1,
+  "texto": "OÍD, hijos, la doctrina de un padre, y estad atentos para que conozcáis cordura."
+ },
+ {
+  "cap": 4,
+  "vers": 2,
+  "texto": "Porque os doy buena enseñanza; no desamparéis mi ley."
+ },
+ {
+  "cap": 4,
+  "vers": 3,
+  "texto": "Porque yo fui hijo de mi padre, delicado y único delante de mi madre."
+ },
+ {
+  "cap": 4,
+  "vers": 4,
+  "texto": "Y él me enseñaba, y me decía: Mantenga tu corazón mis razones, guarda mis mandamientos, y vivirás:"
+ },
+ {
+  "cap": 4,
+  "vers": 5,
+  "texto": "Adquiere sabiduría, adquiere inteligencia; no te olvides ni te apartes de las razones de mi boca;"
+ },
+ {
+  "cap": 4,
+  "vers": 6,
+  "texto": "No la dejes, y ella te guardará; ámala, y te conservará."
+ },
+ {
+  "cap": 4,
+  "vers": 7,
+  "texto": "Sabiduría ante todo: adquiere sabiduría: y ante toda tu posesión adquiere inteligencia."
+ },
+ {
+  "cap": 4,
+  "vers": 8,
+  "texto": "Engrandécela, y ella te engrandecerá: ella te honrará, cuando tú la hubieres abrazado."
+ },
+ {
+  "cap": 4,
+  "vers": 9,
+  "texto": "Adorno de gracia dará a tu cabeza: corona de hermosura te entregará."
+ },
+ {
+  "cap": 4,
+  "vers": 10,
+  "texto": "Oye, hijo mío, y recibe mis razones; y se te multiplicarán años de vida."
+ },
+ {
+  "cap": 4,
+  "vers": 11,
+  "texto": "Por el camino de la sabiduría te he encaminado, y por veredas derechas te he hecho andar."
+ },
+ {
+  "cap": 4,
+  "vers": 12,
+  "texto": "Cuando anduvieres no se estrecharán tus pasos; y si corrieres, no tropezarás."
+ },
+ {
+  "cap": 4,
+  "vers": 13,
+  "texto": "Ten el consejo, no lo dejes; guárdalo, porque eso es tu vida."
+ },
+ {
+  "cap": 4,
+  "vers": 14,
+  "texto": "No entres por la vereda de los impíos, ni vayas por el camino de los malos."
+ },
+ {
+  "cap": 4,
+  "vers": 15,
+  "texto": "Desampárala, no pases por ella; apártate de ella, pasa."
+ },
+ {
+  "cap": 4,
+  "vers": 16,
+  "texto": "Porque no duermen ellos, si no hicieren mal; y pierden su sueño, si no han hecho caer."
+ },
+ {
+  "cap": 4,
+  "vers": 17,
+  "texto": "Porque comen pan de maldad, y beben vino de robos."
+ },
+ {
+  "cap": 4,
+  "vers": 18,
+  "texto": "Mas la senda de los justos es como la luz de la aurora, que va en aumento hasta que el día es perfecto."
+ },
+ {
+  "cap": 4,
+  "vers": 19,
+  "texto": "El camino de los impíos es como la oscuridad: no saben en qué tropiezan."
+ },
+ {
+  "cap": 4,
+  "vers": 20,
+  "texto": "Hijo mío, está atento a mis palabras; inclina tu oído a mis razones."
+ },
+ {
+  "cap": 4,
+  "vers": 21,
+  "texto": "No se aparten de tus ojos; guárdalas en medio de tu corazón."
+ },
+ {
+  "cap": 4,
+  "vers": 22,
+  "texto": "Porque son vida a los que las hallan, y medicina a toda su carne."
+ },
+ {
+  "cap": 4,
+  "vers": 23,
+  "texto": "Sobre toda cosa guardada guarda tu corazón; porque de él mana la vida."
+ },
+ {
+  "cap": 4,
+  "vers": 24,
+  "texto": "Aparta de ti la perversidad de la boca, y aleja de ti la iniquidad de labios."
+ },
+ {
+  "cap": 4,
+  "vers": 25,
+  "texto": "Tus ojos miren lo recto, y tus párpados en derechura delante de ti."
+ },
+ {
+  "cap": 4,
+  "vers": 26,
+  "texto": "Examina la senda de tus pies, y todos tus caminos sean ordenados."
+ },
+ {
+  "cap": 4,
+  "vers": 27,
+  "texto": "No te apartes a diestra, ni a siniestra: aparta tu pie del mal."
+ },
+ {
+  "cap": 5,
+  "vers": 1,
+  "texto": "HIJO mío, está atento a mi sabiduría, y a mi inteligencia inclina tu oído;"
+ },
+ {
+  "cap": 5,
+  "vers": 2,
+  "texto": "Para que guardes consejo, y tus labios conserven la ciencia."
+ },
+ {
+  "cap": 5,
+  "vers": 3,
+  "texto": "Porque los labios de la extraña destilan miel, y su paladar es más blando que el aceite:"
+ },
+ {
+  "cap": 5,
+  "vers": 4,
+  "texto": "Mas su fin es amargo como el ajenjo, agudo como cuchillo de dos filos."
+ },
+ {
+  "cap": 5,
+  "vers": 5,
+  "texto": "Sus pies descienden a la muerte; sus pasos sustentan el sepulcro:"
+ },
+ {
+  "cap": 5,
+  "vers": 6,
+  "texto": "Sus caminos son instables; no [los] conocerás, si no considerares el camino de vida."
+ },
+ {
+  "cap": 5,
+  "vers": 7,
+  "texto": "Ahora pues, hijos, oídme, y no os apartéis de las razones de mi boca."
+ },
+ {
+  "cap": 5,
+  "vers": 8,
+  "texto": "Aleja de ella tu camino, y no te acerques a la puerta de su casa;"
+ },
+ {
+  "cap": 5,
+  "vers": 9,
+  "texto": "Porque no des a los extraños tu honor, y tus años a cruel;"
+ },
+ {
+  "cap": 5,
+  "vers": 10,
+  "texto": "Porque no se harten los extraños de tu fuerza, y tus trabajos [estén] en casa del extraño;"
+ },
+ {
+  "cap": 5,
+  "vers": 11,
+  "texto": "Y gimas en tus postrimerías, cuando se consumiere tu carne y tu cuerpo,"
+ },
+ {
+  "cap": 5,
+  "vers": 12,
+  "texto": "Y digas: ¡Cómo aborrecí el consejo, y mi corazón menospreció la reprensión;"
+ },
+ {
+  "cap": 5,
+  "vers": 13,
+  "texto": "Y no oí la voz de los que me adoctrinaban, y a los que me enseñaban no incliné mi oído!"
+ },
+ {
+  "cap": 5,
+  "vers": 14,
+  "texto": "Casi en todo mal he estado, en medio de la sociedad y de la congregación."
+ },
+ {
+  "cap": 5,
+  "vers": 15,
+  "texto": "Bebe el agua de tu cisterna, y los raudales de tu pozo."
+ },
+ {
+  "cap": 5,
+  "vers": 16,
+  "texto": "Derrámense por de fuera tus fuentes, en las plazas los ríos de aguas."
+ },
+ {
+  "cap": 5,
+  "vers": 17,
+  "texto": "Sean para ti solo, y no para los extraños contigo."
+ },
+ {
+  "cap": 5,
+  "vers": 18,
+  "texto": "Sea bendito tu manantial; y alégrate con la mujer de tu mocedad."
+ },
+ {
+  "cap": 5,
+  "vers": 19,
+  "texto": "[Como] cierva amada y graciosa corza, sus pechos te satisfagan en todo tiempo; y en su amor recréate siempre."
+ },
+ {
+  "cap": 5,
+  "vers": 20,
+  "texto": "¿Y por qué, hijo mío, andarás ciego con la ajena, y abrazarás el seno de la extraña?"
+ },
+ {
+  "cap": 5,
+  "vers": 21,
+  "texto": "Pues que los caminos del hombre están ante los ojos de Jehová, y él considera todas sus veredas."
+ },
+ {
+  "cap": 5,
+  "vers": 22,
+  "texto": "Prenderán al impío sus propias iniquidades, y detenido será con las cuerdas de su pecado."
+ },
+ {
+  "cap": 5,
+  "vers": 23,
+  "texto": "El morirá por falta de corrección; y errará por la grandeza de su locura."
+ },
+ {
+  "cap": 6,
+  "vers": 1,
+  "texto": "HIJO mío, si salieres fiador por tu amigo, si tocaste tu mano por el extraño,"
+ },
+ {
+  "cap": 6,
+  "vers": 2,
+  "texto": "Enlazado eres con las palabras de tu boca, y preso con las razones de tu boca."
+ },
+ {
+  "cap": 6,
+  "vers": 3,
+  "texto": "Haz esto ahora, hijo mío, y líbrate, ya que has caído en la mano de tu prójimo: ve, humíllate, y asegúrate de tu amigo."
+ },
+ {
+  "cap": 6,
+  "vers": 4,
+  "texto": "No des sueño a tus ojos, ni a tus párpados adormecimiento."
+ },
+ {
+  "cap": 6,
+  "vers": 5,
+  "texto": "Escápate como el corzo de la mano [del cazador], y como el ave de la mano del parancero."
+ },
+ {
+  "cap": 6,
+  "vers": 6,
+  "texto": "Ve a la hormiga, oh perezoso, mira sus caminos, y sé sabio;"
+ },
+ {
+  "cap": 6,
+  "vers": 7,
+  "texto": "La cual no teniendo capitán, ni gobernador, ni señor,"
+ },
+ {
+  "cap": 6,
+  "vers": 8,
+  "texto": "Prepara en el verano su comida y allega en el tiempo de la siega su mantenimiento."
+ },
+ {
+  "cap": 6,
+  "vers": 9,
+  "texto": "Perezoso, ¿hasta cuándo has de dormir? ¿cuándo te levantarás de tu sueño?"
+ },
+ {
+  "cap": 6,
+  "vers": 10,
+  "texto": "Un poco de sueño, un poco de dormitar, y cruzar por un poco las manos para reposo:"
+ },
+ {
+  "cap": 6,
+  "vers": 11,
+  "texto": "Así vendrá tu necesidad como caminante, y tu pobreza como hombre de escudo."
+ },
+ {
+  "cap": 6,
+  "vers": 12,
+  "texto": "El hombre malo, el hombre depravado, anda en perversidad de boca;"
+ },
+ {
+  "cap": 6,
+  "vers": 13,
+  "texto": "Guiña de sus ojos, habla con sus pies, indica con sus dedos;"
+ },
+ {
+  "cap": 6,
+  "vers": 14,
+  "texto": "Perversidades hay en su corazón, anda pensando mal en todo tiempo; enciende rencillas."
+ },
+ {
+  "cap": 6,
+  "vers": 15,
+  "texto": "Por tanto su calamidad vendrá de repente; súbitamente será quebrantado, y no [habrá] remedio."
+ },
+ {
+  "cap": 6,
+  "vers": 16,
+  "texto": "Seis cosas aborrece Jehová, y aun siete abomina su alma:"
+ },
+ {
+  "cap": 6,
+  "vers": 17,
+  "texto": "Los ojos altivos, la lengua mentirosa, las manos derramadoras de sangre inocente,"
+ },
+ {
+  "cap": 6,
+  "vers": 18,
+  "texto": "El corazón que maquina pensamientos inicuos, los pies presurosos para correr al mal,"
+ },
+ {
+  "cap": 6,
+  "vers": 19,
+  "texto": "El testigo falso que habla mentiras, y el que enciende rencillas entre los hermanos."
+ },
+ {
+  "cap": 6,
+  "vers": 20,
+  "texto": "Guarda, hijo mío, el mandamiento de tu padre, y no dejes la enseñanza de tu madre:"
+ },
+ {
+  "cap": 6,
+  "vers": 21,
+  "texto": "Atalos siempre en tu corazón, enlázalos a tu cuello."
+ },
+ {
+  "cap": 6,
+  "vers": 22,
+  "texto": "Te guiarán cuando anduvieres; cuando durmieres te guardarán; hablarán contigo cuando despertares."
+ },
+ {
+  "cap": 6,
+  "vers": 23,
+  "texto": "Porque el mandamiento es antorcha, y la enseñanza luz; y camino de vida las reprensiones de la enseñanza:"
+ },
+ {
+  "cap": 6,
+  "vers": 24,
+  "texto": "Para que te guarden de la mala mujer, de la blandura de la lengua de la extraña."
+ },
+ {
+  "cap": 6,
+  "vers": 25,
+  "texto": "No codicies su hermosura en tu corazón, ni ella te prenda con sus ojos:"
+ },
+ {
+  "cap": 6,
+  "vers": 26,
+  "texto": "Porque a causa de la mujer ramera [es reducido el hombre] a un bocado de pan; y la mujer caza la preciosa alma del varón."
+ },
+ {
+  "cap": 6,
+  "vers": 27,
+  "texto": "¿Tomará el hombre fuego en su seno, sin que sus vestidos se quemen?"
+ },
+ {
+  "cap": 6,
+  "vers": 28,
+  "texto": "¿Andará el hombre sobre las brasas, sin que sus pies se abrasen?"
+ },
+ {
+  "cap": 6,
+  "vers": 29,
+  "texto": "Así el que entrare a la mujer de su prójimo; no será sin culpa cualquiera que la tocare."
+ },
+ {
+  "cap": 6,
+  "vers": 30,
+  "texto": "No tienen en poco al ladrón, cuando hurtare para saciar su alma teniendo hambre:"
+ },
+ {
+  "cap": 6,
+  "vers": 31,
+  "texto": "Empero tomado, paga las setenas, da toda la sustancia de su casa."
+ },
+ {
+  "cap": 6,
+  "vers": 32,
+  "texto": "Mas el que comete adulterio con la mujer, es falto de entendimiento: corrompe su alma el que tal hace."
+ },
+ {
+  "cap": 6,
+  "vers": 33,
+  "texto": "Plaga y vergüenza hallará; y su afrenta nunca será raída."
+ },
+ {
+  "cap": 6,
+  "vers": 34,
+  "texto": "Porque los celos son el furor del hombre, y no perdonará en el día de la venganza."
+ },
+ {
+  "cap": 6,
+  "vers": 35,
+  "texto": "No tendrá respeto a ninguna redención; ni querrá [perdonar], aunque multipliques los dones."
+ },
+ {
+  "cap": 7,
+  "vers": 1,
+  "texto": "HIJO mío, guarda mis razones, y encierra contigo mis mandamientos."
+ },
+ {
+  "cap": 7,
+  "vers": 2,
+  "texto": "Guarda mis mandamientos, y vivirás; y mi ley como las niñas de tus ojos."
+ },
+ {
+  "cap": 7,
+  "vers": 3,
+  "texto": "Lígalos a tus dedos; escríbelos en la tabla de tu corazón."
+ },
+ {
+  "cap": 7,
+  "vers": 4,
+  "texto": "Di a la sabiduría: Tú eres mi hermana; y a la inteligencia llama parienta:"
+ },
+ {
+  "cap": 7,
+  "vers": 5,
+  "texto": "Para que te guarden de la mujer ajena, y de la extraña que ablanda sus palabras."
+ },
+ {
+  "cap": 7,
+  "vers": 6,
+  "texto": "Porque mirando yo por la ventana de mi casa, por mi celosía,"
+ },
+ {
+  "cap": 7,
+  "vers": 7,
+  "texto": "Vi entre los simples, consideré entre los jóvenes, un mancebo falto de entendimiento,"
+ },
+ {
+  "cap": 7,
+  "vers": 8,
+  "texto": "El cual pasaba por la calle, junto a la esquina de aquella, e iba camino de su casa,"
+ },
+ {
+  "cap": 7,
+  "vers": 9,
+  "texto": "A la tarde del día, ya que oscurecía, en la oscuridad y tiniebla de la noche."
+ },
+ {
+  "cap": 7,
+  "vers": 10,
+  "texto": "Y he aquí, una mujer que le sale al encuentro con atavío de ramera, astuta de corazón,"
+ },
+ {
+  "cap": 7,
+  "vers": 11,
+  "texto": "Alborotadora y rencillosa, sus pies no pueden estar en casa;"
+ },
+ {
+  "cap": 7,
+  "vers": 12,
+  "texto": "Unas veces de fuera, o bien por las plazas, acechando por todas las esquinas."
+ },
+ {
+  "cap": 7,
+  "vers": 13,
+  "texto": "Y traba de él, y bésalo; desvergonzó su rostro, y díjole:"
+ },
+ {
+  "cap": 7,
+  "vers": 14,
+  "texto": "Sacrificios de paz había prometido, hoy he pagado mis votos;"
+ },
+ {
+  "cap": 7,
+  "vers": 15,
+  "texto": "Por tanto he salido a encontrarte, buscando diligentemente tu rostro, y te he hallado."
+ },
+ {
+  "cap": 7,
+  "vers": 16,
+  "texto": "Con paramentos he ataviado mi cama, recamados con cordoncillo de Egipto."
+ },
+ {
+  "cap": 7,
+  "vers": 17,
+  "texto": "He sahumado mi cámara con mirra, áloes, y cinamomo."
+ },
+ {
+  "cap": 7,
+  "vers": 18,
+  "texto": "Ven, embriaguémonos de amores hasta la mañana; alegrémonos en amores."
+ },
+ {
+  "cap": 7,
+  "vers": 19,
+  "texto": "Porque el marido no está en casa, hase ido a un largo viaje:"
+ },
+ {
+  "cap": 7,
+  "vers": 20,
+  "texto": "El saco de dinero llevó en su mano; el día señalado volverá a su casa."
+ },
+ {
+  "cap": 7,
+  "vers": 21,
+  "texto": "Rindiolo con la mucha suavidad de sus palabras, obligole con la blandura de sus labios."
+ },
+ {
+  "cap": 7,
+  "vers": 22,
+  "texto": "Vase en pos de ella luego, como va el buey al degolladero, y como el loco a las prisiones para ser castigado;"
+ },
+ {
+  "cap": 7,
+  "vers": 23,
+  "texto": "Como el ave que se apresura al lazo, y no sabe que es contra su vida, hasta que la saeta traspasó su hígado."
+ },
+ {
+  "cap": 7,
+  "vers": 24,
+  "texto": "Ahora pues, hijos, oídme, y estad atentos a las razones de mi boca."
+ },
+ {
+  "cap": 7,
+  "vers": 25,
+  "texto": "No se aparte a sus caminos tu corazón; no yerres en sus veredas."
+ },
+ {
+  "cap": 7,
+  "vers": 26,
+  "texto": "Porque a muchos ha hecho caer heridos; y aun los más fuertes han sido muertos por ella."
+ },
+ {
+  "cap": 7,
+  "vers": 27,
+  "texto": "Caminos del sepulcro son su casa, que descienden a las cámaras de la muerte."
+ },
+ {
+  "cap": 8,
+  "vers": 1,
+  "texto": "¿NO clama la sabiduría, y da su voz la inteligencia?"
+ },
+ {
+  "cap": 8,
+  "vers": 2,
+  "texto": "En los altos cabezos, junto al camino, a las encrucijadas de las veredas se para;"
+ },
+ {
+  "cap": 8,
+  "vers": 3,
+  "texto": "En el lugar de las puertas, a la entrada de la ciudad, a la entrada de las puertas da voces:"
+ },
+ {
+  "cap": 8,
+  "vers": 4,
+  "texto": "Oh hombres, a vosotros clamo; y mi voz es a los hijos de los hombres."
+ },
+ {
+  "cap": 8,
+  "vers": 5,
+  "texto": "Entended, simples, discreción; y vosotros, locos, entrad en cordura."
+ },
+ {
+  "cap": 8,
+  "vers": 6,
+  "texto": "Oíd, porque hablaré cosas excelentes; y abriré mis labios para cosas rectas."
+ },
+ {
+  "cap": 8,
+  "vers": 7,
+  "texto": "Porque mi boca hablará verdad, y la impiedad abominan mis labios."
+ },
+ {
+  "cap": 8,
+  "vers": 8,
+  "texto": "En justicia son todas las razones de mi boca; no hay en ellas cosa perversa ni torcida."
+ },
+ {
+  "cap": 8,
+  "vers": 9,
+  "texto": "Todas ellas son rectas al que entiende, y razonables a los que han hallado sabiduría."
+ },
+ {
+  "cap": 8,
+  "vers": 10,
+  "texto": "Recibid mi enseñanza, y no plata; y ciencia antes que el oro escogido."
+ },
+ {
+  "cap": 8,
+  "vers": 11,
+  "texto": "Porque mejor es la sabiduría que las piedras preciosas; y todas las cosas que se pueden desear, no son de comparar con ella."
+ },
+ {
+  "cap": 8,
+  "vers": 12,
+  "texto": "Yo, la sabiduría, habito con la discreción, y hallo la ciencia de los consejos."
+ },
+ {
+  "cap": 8,
+  "vers": 13,
+  "texto": "El temor de Jehová es aborrecer el mal; la soberbia y la arrogancia, y el mal camino y la boca perversa, aborrezco."
+ },
+ {
+  "cap": 8,
+  "vers": 14,
+  "texto": "Conmigo está el consejo y el ser; yo soy la inteligencia; mía es la fortaleza."
+ },
+ {
+  "cap": 8,
+  "vers": 15,
+  "texto": "Por mí reinan los reyes, y los príncipes determinan justicia."
+ },
+ {
+  "cap": 8,
+  "vers": 16,
+  "texto": "Por mí dominan los príncipes, y todos los gobernadores juzgan la tierra."
+ },
+ {
+  "cap": 8,
+  "vers": 17,
+  "texto": "Yo amo a los que me aman; y me hallan los que madrugando me buscan."
+ },
+ {
+  "cap": 8,
+  "vers": 18,
+  "texto": "Las riquezas y la honra están conmigo; sólidas riquezas, y justicia."
+ },
+ {
+  "cap": 8,
+  "vers": 19,
+  "texto": "Mejor es mi fruto que el oro, y que el oro refinado; y mi rédito [mejor] que la plata escogida."
+ },
+ {
+  "cap": 8,
+  "vers": 20,
+  "texto": "Por vereda de justicia guiaré, por en medio de sendas de juicio;"
+ },
+ {
+  "cap": 8,
+  "vers": 21,
+  "texto": "Para hacer heredar a mis amigos el ser, y que yo hincha sus tesoros."
+ },
+ {
+  "cap": 8,
+  "vers": 22,
+  "texto": "Jehová me poseía en el principio de su camino, ya de antiguo, antes de sus obras."
+ },
+ {
+  "cap": 8,
+  "vers": 23,
+  "texto": "Eternalmente tuve el principado, desde el principio, antes de la tierra."
+ },
+ {
+  "cap": 8,
+  "vers": 24,
+  "texto": "Antes de los abismos fui engendrada; antes que fuesen las fuentes de las muchas aguas."
+ },
+ {
+  "cap": 8,
+  "vers": 25,
+  "texto": "Antes que los montes fuesen fundados, antes de los collados, era yo engendrada:"
+ },
+ {
+  "cap": 8,
+  "vers": 26,
+  "texto": "No había aún hecho la tierra, ni las campiñas, ni el principio del polvo del mundo."
+ },
+ {
+  "cap": 8,
+  "vers": 27,
+  "texto": "Cuando formaba los cielos, allí estaba yo; cuando señalaba por compás la sobrefaz del abismo;"
+ },
+ {
+  "cap": 8,
+  "vers": 28,
+  "texto": "Cuando afirmaba los cielos arriba, cuando afirmaba las fuentes del abismo;"
+ },
+ {
+  "cap": 8,
+  "vers": 29,
+  "texto": "Cuando ponía a la mar su estatuto, y a las aguas, que no pasasen su mandamiento; cuando establecía los fundamentos de la tierra;"
+ },
+ {
+  "cap": 8,
+  "vers": 30,
+  "texto": "Con él estaba yo ordenándolo todo; y fui [su] delicia todos los días, teniendo solaz delante de él en todo tiempo."
+ },
+ {
+  "cap": 8,
+  "vers": 31,
+  "texto": "Huélgome en la parte habitable de su tierra; y mis delicias son con los hijos de los hombres."
+ },
+ {
+  "cap": 8,
+  "vers": 32,
+  "texto": "Ahora pues, hijos, oídme; y bienaventurados los que guardaren mis caminos."
+ },
+ {
+  "cap": 8,
+  "vers": 33,
+  "texto": "Atended el consejo, y sed sabios, y no lo menospreciéis."
+ },
+ {
+  "cap": 8,
+  "vers": 34,
+  "texto": "Bienaventurado el hombre que me oye, velando a mis puertas cada día, guardando los umbrales de mis entradas."
+ },
+ {
+  "cap": 8,
+  "vers": 35,
+  "texto": "Porque el que me hallare, hallará la vida, y alcanzará el favor de Jehová."
+ },
+ {
+  "cap": 8,
+  "vers": 36,
+  "texto": "Mas el que peca contra mí, defrauda su alma: todos los que me aborrecen, aman la muerte."
+ },
+ {
+  "cap": 9,
+  "vers": 1,
+  "texto": "LA sabiduría edificó su casa, labró sus siete columnas;"
+ },
+ {
+  "cap": 9,
+  "vers": 2,
+  "texto": "Mató sus víctimas, templó su vino, y puso su mesa."
+ },
+ {
+  "cap": 9,
+  "vers": 3,
+  "texto": "Envió sus criadas; sobre lo más alto de la ciudad clamó:"
+ },
+ {
+  "cap": 9,
+  "vers": 4,
+  "texto": "Cualquiera simple, venga acá. A los faltos de cordura dijo:"
+ },
+ {
+  "cap": 9,
+  "vers": 5,
+  "texto": "Venid, comed mi pan, y bebed del vino que yo he templado."
+ },
+ {
+  "cap": 9,
+  "vers": 6,
+  "texto": "Dejad las simplezas, y vivid; y andad por el camino de la inteligencia."
+ },
+ {
+  "cap": 9,
+  "vers": 7,
+  "texto": "El que corrige al escarnecedor, afrenta se acarrea: el que reprende al impío, se [atrae] mancha."
+ },
+ {
+  "cap": 9,
+  "vers": 8,
+  "texto": "No reprendas al escarnecedor, porque no te aborrezca; corrige al sabio, y te amará."
+ },
+ {
+  "cap": 9,
+  "vers": 9,
+  "texto": "Da al sabio, y será más sabio: enseña al justo, y acrecerá su saber."
+ },
+ {
+  "cap": 9,
+  "vers": 10,
+  "texto": "El temor de Jehová es el principio de la sabiduría; y la ciencia de los santos es inteligencia."
+ },
+ {
+  "cap": 9,
+  "vers": 11,
+  "texto": "Porque por mí se aumentarán tus días, y años de vida se te añadirán."
+ },
+ {
+  "cap": 9,
+  "vers": 12,
+  "texto": "Si fueres sabio, para ti lo serás: mas si fueres escarnecedor, pagarás tú solo."
+ },
+ {
+  "cap": 9,
+  "vers": 13,
+  "texto": "La mujer loca es alborotadora; [es] simple e ignorante."
+ },
+ {
+  "cap": 9,
+  "vers": 14,
+  "texto": "Siéntase en una silla a la puerta de su casa, en lo alto de la ciudad,"
+ },
+ {
+  "cap": 9,
+  "vers": 15,
+  "texto": "Para llamar a los que pasan por el camino, que van por sus caminos derechos."
+ },
+ {
+  "cap": 9,
+  "vers": 16,
+  "texto": "Cualquiera simple, [dice], venga acá. A los faltos de cordura dijo:"
+ },
+ {
+  "cap": 9,
+  "vers": 17,
+  "texto": "Las aguas hurtadas son dulces, y el pan [comido] en oculto es suave."
+ },
+ {
+  "cap": 9,
+  "vers": 18,
+  "texto": "Y no saben que allí están los muertos; que sus convidados están en los profundos de la sepultura."
+ },
+ {
+  "cap": 10,
+  "vers": 1,
+  "texto": "Las sentencias de Salomón. EL hijo sabio alegra al padre; y el hijo necio es tristeza de su madre."
+ },
+ {
+  "cap": 10,
+  "vers": 2,
+  "texto": "Los tesoros de maldad no serán de provecho: mas la justicia libra de muerte."
+ },
+ {
+  "cap": 10,
+  "vers": 3,
+  "texto": "Jehová no dejará hambrear el alma del justo: mas la iniquidad lanzará a los impíos."
+ },
+ {
+  "cap": 10,
+  "vers": 4,
+  "texto": "La mano negligente hace pobre: mas la mano de los diligentes enriquece."
+ },
+ {
+  "cap": 10,
+  "vers": 5,
+  "texto": "El que recoge en el estío es hombre entendido: el que duerme en el tiempo de la siega es hombre afrentoso."
+ },
+ {
+  "cap": 10,
+  "vers": 6,
+  "texto": "Bendiciones sobre la cabeza del justo: mas violencia cubrirá la boca de los impíos."
+ },
+ {
+  "cap": 10,
+  "vers": 7,
+  "texto": "La memoria del justo será bendita: mas el nombre de los impíos se pudrirá."
+ },
+ {
+  "cap": 10,
+  "vers": 8,
+  "texto": "El sabio de corazón recibirá los mandamientos: mas el loco de labios caerá."
+ },
+ {
+  "cap": 10,
+  "vers": 9,
+  "texto": "El que camina en integridad, anda confiado: mas el que pervierte sus caminos, será quebrantado."
+ },
+ {
+  "cap": 10,
+  "vers": 10,
+  "texto": "El que guiña del ojo acarrea tristeza; y el loco de labios será castigado."
+ },
+ {
+  "cap": 10,
+  "vers": 11,
+  "texto": "Vena de vida es la boca del justo: mas violencia cubrirá la boca de los impíos."
+ },
+ {
+  "cap": 10,
+  "vers": 12,
+  "texto": "El odio despierta rencillas: mas la caridad cubrirá todas las faltas."
+ },
+ {
+  "cap": 10,
+  "vers": 13,
+  "texto": "En los labios del prudente se halla sabiduría: y vara a las espaldas del falto de cordura."
+ },
+ {
+  "cap": 10,
+  "vers": 14,
+  "texto": "Los sabios guardan la sabiduría: mas la boca del loco es calamidad cercana."
+ },
+ {
+  "cap": 10,
+  "vers": 15,
+  "texto": "Las riquezas del rico son su ciudad fuerte; y el desmayo de los pobres es su pobreza."
+ },
+ {
+  "cap": 10,
+  "vers": 16,
+  "texto": "La obra del justo [es] para vida; mas el fruto del impío [es] para pecado."
+ },
+ {
+  "cap": 10,
+  "vers": 17,
+  "texto": "Camino a la vida es guardar la corrección: mas el que deja la reprensión, yerra."
+ },
+ {
+  "cap": 10,
+  "vers": 18,
+  "texto": "El que encubre el odio es de labios mentirosos; y el que echa mala fama es necio."
+ },
+ {
+  "cap": 10,
+  "vers": 19,
+  "texto": "En las muchas palabras no falta pecado: mas el que refrena sus labios es prudente."
+ },
+ {
+  "cap": 10,
+  "vers": 20,
+  "texto": "Plata escogida es la lengua del justo: mas el entendimiento de los impíos es como nada."
+ },
+ {
+  "cap": 10,
+  "vers": 21,
+  "texto": "Los labios del justo apacientan a muchos: mas los necios por falta de entendimiento mueren."
+ },
+ {
+  "cap": 10,
+  "vers": 22,
+  "texto": "La bendición de Jehová es la que enriquece, y no añade tristeza con ella."
+ },
+ {
+  "cap": 10,
+  "vers": 23,
+  "texto": "Hacer abominación es como risa al insensato: mas el hombre entendido sabe."
+ },
+ {
+  "cap": 10,
+  "vers": 24,
+  "texto": "Lo que el impío teme, eso le vendrá: mas a los justos les será dado lo que desean."
+ },
+ {
+  "cap": 10,
+  "vers": 25,
+  "texto": "Como pasa el torbellino, así el malo no permanece: mas el justo, fundado para siempre."
+ },
+ {
+  "cap": 10,
+  "vers": 26,
+  "texto": "Como el vinagre a los dientes, y como el humo a los ojos, así es el perezoso a los que lo envían."
+ },
+ {
+  "cap": 10,
+  "vers": 27,
+  "texto": "El temor de Jehová aumentará los días: mas los años de los impíos serán acortados."
+ },
+ {
+  "cap": 10,
+  "vers": 28,
+  "texto": "La esperanza de los justos [es] alegría; mas la esperanza de los impíos perecerá."
+ },
+ {
+  "cap": 10,
+  "vers": 29,
+  "texto": "Fortaleza es al perfecto el camino de Jehová: mas espanto es a los que obran maldad."
+ },
+ {
+  "cap": 10,
+  "vers": 30,
+  "texto": "El justo eternalmente no será removido: mas los impíos no habitarán la tierra."
+ },
+ {
+  "cap": 10,
+  "vers": 31,
+  "texto": "La boca del justo producirá sabiduría: mas la lengua perversa será cortada."
+ },
+ {
+  "cap": 10,
+  "vers": 32,
+  "texto": "Los labios del justo conocerán lo que agrada: mas la boca de los impíos [habla] perversidades."
+ },
+ {
+  "cap": 11,
+  "vers": 1,
+  "texto": "EL peso falso abominación es a Jehová: mas la pesa cabal le agrada."
+ },
+ {
+  "cap": 11,
+  "vers": 2,
+  "texto": "Cuando viene la soberbia, viene también la deshonra: mas con los humildes es la sabiduría."
+ },
+ {
+  "cap": 11,
+  "vers": 3,
+  "texto": "La integridad de los rectos los encaminará: mas destruirá a los pecadores la perversidad de ellos."
+ },
+ {
+  "cap": 11,
+  "vers": 4,
+  "texto": "No aprovecharán las riquezas en el día de la ira: mas la justicia librará de muerte."
+ },
+ {
+  "cap": 11,
+  "vers": 5,
+  "texto": "La justicia del perfecto enderezará su camino: mas el impío por su impiedad caerá."
+ },
+ {
+  "cap": 11,
+  "vers": 6,
+  "texto": "La justicia de los rectos los librará: mas los pecadores en su pecado serán presos."
+ },
+ {
+  "cap": 11,
+  "vers": 7,
+  "texto": "Cuando muere el hombre impío, perece [su] esperanza; y la espectativa de los malos perecerá."
+ },
+ {
+  "cap": 11,
+  "vers": 8,
+  "texto": "El justo es librado de la tribulación: mas el impío viene en lugar suyo."
+ },
+ {
+  "cap": 11,
+  "vers": 9,
+  "texto": "El hipócrita con la boca daña a su prójimo: mas los justos son librados con la sabiduría."
+ },
+ {
+  "cap": 11,
+  "vers": 10,
+  "texto": "En el bien de los justos la ciudad se alegra: mas cuando los impíos perecen, hay fiestas."
+ },
+ {
+  "cap": 11,
+  "vers": 11,
+  "texto": "Por la bendición de los rectos la ciudad será engrandecida: mas por la boca de los impíos ella será trastornada."
+ },
+ {
+  "cap": 11,
+  "vers": 12,
+  "texto": "El que carece de entendimiento, menosprecia a su prójimo: mas el hombre prudente calla."
+ },
+ {
+  "cap": 11,
+  "vers": 13,
+  "texto": "El que anda en chismes, descubre el secreto: mas el de espíritu fiel encubre la cosa."
+ },
+ {
+  "cap": 11,
+  "vers": 14,
+  "texto": "Cuando faltaren las industrias, caerá el pueblo: mas en la multitud de consejeros hay salud."
+ },
+ {
+  "cap": 11,
+  "vers": 15,
+  "texto": "Con ansiedad será afligido el que fiare al extraño: mas el que aborreciere las fianzas [vivirá] confiado."
+ },
+ {
+  "cap": 11,
+  "vers": 16,
+  "texto": "La mujer graciosa tendrá honra: y los fuertes tendrán riquezas."
+ },
+ {
+  "cap": 11,
+  "vers": 17,
+  "texto": "A su alma hace bien el hombre misericordioso: mas el cruel atormenta su carne."
+ },
+ {
+  "cap": 11,
+  "vers": 18,
+  "texto": "El impío hace obra falsa: mas el que sembrare justicia, tendrá galardón firme."
+ },
+ {
+  "cap": 11,
+  "vers": 19,
+  "texto": "Como la justicia [es] para vida, así el que sigue el mal [es] para su muerte."
+ },
+ {
+  "cap": 11,
+  "vers": 20,
+  "texto": "Abominación son a Jehová los perversos de corazón: mas los perfectos de camino le son agradables."
+ },
+ {
+  "cap": 11,
+  "vers": 21,
+  "texto": "[Aunque llegue] la mano a la mano, el malo no quedará sin castigo: mas la simiente de los justos escapará."
+ },
+ {
+  "cap": 11,
+  "vers": 22,
+  "texto": "Zarcillo de oro en la nariz del puerco, [es] la mujer hermosa y apartada de razón."
+ },
+ {
+  "cap": 11,
+  "vers": 23,
+  "texto": "El deseo de los justos es solamente bien: [mas] la esperanza de los impíos es enojo."
+ },
+ {
+  "cap": 11,
+  "vers": 24,
+  "texto": "Hay quienes reparten, y les es añadido más: y hay quienes son escasos más de lo que es justo, mas vienen a pobreza."
+ },
+ {
+  "cap": 11,
+  "vers": 25,
+  "texto": "El alma liberal será engordada: y el que saciare, él también será saciado."
+ },
+ {
+  "cap": 11,
+  "vers": 26,
+  "texto": "Al que retiene el grano, el pueblo lo maldecirá: mas bendición será sobre la cabeza del que vende."
+ },
+ {
+  "cap": 11,
+  "vers": 27,
+  "texto": "El que madruga al bien, buscará favor: mas el que busca el mal, vendrale."
+ },
+ {
+  "cap": 11,
+  "vers": 28,
+  "texto": "El que confía en sus riquezas, caerá: mas los justos reverdecerán como ramos."
+ },
+ {
+  "cap": 11,
+  "vers": 29,
+  "texto": "El que turba su casa heredará viento; y el necio será siervo del sabio de corazón."
+ },
+ {
+  "cap": 11,
+  "vers": 30,
+  "texto": "El fruto del justo es árbol de vida: y el que prende almas, es sabio."
+ },
+ {
+  "cap": 11,
+  "vers": 31,
+  "texto": "Ciertamente el justo será pagado en la tierra: ¡cuánto más el impío y el pecador!"
+ },
+ {
+  "cap": 12,
+  "vers": 1,
+  "texto": "EL que ama la corrección ama la sabiduría: mas el que aborrece la reprensión, es ignorante."
+ },
+ {
+  "cap": 12,
+  "vers": 2,
+  "texto": "El bueno alcanzará favor de Jehová: mas él condenará al hombre de malos pensamientos."
+ },
+ {
+  "cap": 12,
+  "vers": 3,
+  "texto": "El hombre no se afirmará por medio de la impiedad: mas la raíz de los justos no será movida."
+ },
+ {
+  "cap": 12,
+  "vers": 4,
+  "texto": "La mujer virtuosa corona es de su marido: mas la mala, como carcoma en sus huesos."
+ },
+ {
+  "cap": 12,
+  "vers": 5,
+  "texto": "Los pensamientos de los justos son rectitud; [mas] los consejos de los impíos, engaño."
+ },
+ {
+  "cap": 12,
+  "vers": 6,
+  "texto": "Las palabras de los impíos son para acechar la sangre: mas la boca de los rectos los librará."
+ },
+ {
+  "cap": 12,
+  "vers": 7,
+  "texto": "[Dios] trastornará a los impíos, y no serán más: mas la casa de los justos permanecerá."
+ },
+ {
+  "cap": 12,
+  "vers": 8,
+  "texto": "Según su sabiduría es alabado el hombre: mas el perverso de corazón será en menosprecio."
+ },
+ {
+  "cap": 12,
+  "vers": 9,
+  "texto": "Mejor es el que es menospreciado y tiene servidores, que el que se precia, y carece de pan."
+ },
+ {
+  "cap": 12,
+  "vers": 10,
+  "texto": "El justo atiende a la vida de su bestia: mas las entrañas de los impíos son crueles."
+ },
+ {
+  "cap": 12,
+  "vers": 11,
+  "texto": "El que labra su tierra, se hartará de pan: mas el que sigue los vagabundos es falto de entendimiento."
+ },
+ {
+  "cap": 12,
+  "vers": 12,
+  "texto": "Desea el impío la red de los malos: mas la raíz de los justos dará [fruto]."
+ },
+ {
+  "cap": 12,
+  "vers": 13,
+  "texto": "El impío es enredado en la prevaricación de sus labios: mas el justo saldrá de la tribulación."
+ },
+ {
+  "cap": 12,
+  "vers": 14,
+  "texto": "El hombre será harto de bien del fruto de su boca: y la paga de las manos del hombre le será dada."
+ },
+ {
+  "cap": 12,
+  "vers": 15,
+  "texto": "El camino del necio es derecho en su opinión: mas el que obedece al consejo es sabio."
+ },
+ {
+  "cap": 12,
+  "vers": 16,
+  "texto": "El necio luego al punto da a conocer su ira: mas el que disimula la injuria es cuerdo."
+ },
+ {
+  "cap": 12,
+  "vers": 17,
+  "texto": "El que habla verdad, declara justicia; mas el testigo mentiroso, engaño."
+ },
+ {
+  "cap": 12,
+  "vers": 18,
+  "texto": "Hay quienes hablan como [dando] estocadas de espada: mas la lengua de los sabios es medicina."
+ },
+ {
+  "cap": 12,
+  "vers": 19,
+  "texto": "El labio de verdad permanecerá para siempre: mas la lengua de mentira por un momento."
+ },
+ {
+  "cap": 12,
+  "vers": 20,
+  "texto": "Engaño hay en el corazón de los que piensan mal: mas alegría en el de los que piensan bien."
+ },
+ {
+  "cap": 12,
+  "vers": 21,
+  "texto": "Ninguna adversidad acontecerá al justo: mas los impíos serán llenos de mal."
+ },
+ {
+  "cap": 12,
+  "vers": 22,
+  "texto": "Los labios mentirosos son abominación a Jehová: mas los obradores de verdad su contentamiento."
+ },
+ {
+  "cap": 12,
+  "vers": 23,
+  "texto": "El hombre cuerdo encubre la ciencia: mas el corazón de los necios publica la necedad."
+ },
+ {
+  "cap": 12,
+  "vers": 24,
+  "texto": "La mano de los diligentes se enseñoreará: mas la negligencia será tributaria."
+ },
+ {
+  "cap": 12,
+  "vers": 25,
+  "texto": "El cuidado congojoso en el corazón del hombre, lo abate; mas la buena palabra lo alegra."
+ },
+ {
+  "cap": 12,
+  "vers": 26,
+  "texto": "El justo hace ventaja a su prójimo: mas el camino de los impíos les hace errar."
+ },
+ {
+  "cap": 12,
+  "vers": 27,
+  "texto": "El indolente no chamuscará su caza: mas el haber precioso del hombre [es] la diligencia."
+ },
+ {
+  "cap": 12,
+  "vers": 28,
+  "texto": "En el camino de la justicia está la vida; y la senda de su vereda no es muerte."
+ },
+ {
+  "cap": 13,
+  "vers": 1,
+  "texto": "EL hijo sabio [toma] el consejo del padre: mas el burlador no escucha las reprensiones."
+ },
+ {
+  "cap": 13,
+  "vers": 2,
+  "texto": "Del fruto de su boca el hombre comerá bien: mas el alma de los prevaricadores [hallará] mal."
+ },
+ {
+  "cap": 13,
+  "vers": 3,
+  "texto": "El que guarda su boca guarda su alma: mas el que mucho abre sus labios tendrá calamidad."
+ },
+ {
+  "cap": 13,
+  "vers": 4,
+  "texto": "Desea, y nada [alcanza] el alma del perezoso: mas el alma de los diligentes será engordada."
+ },
+ {
+  "cap": 13,
+  "vers": 5,
+  "texto": "El justo aborrece la palabra de mentira: mas el impío se hace odioso e infame."
+ },
+ {
+  "cap": 13,
+  "vers": 6,
+  "texto": "La justicia guarda al de perfecto camino: mas la impiedad trastornará al pecador."
+ },
+ {
+  "cap": 13,
+  "vers": 7,
+  "texto": "Hay quienes se hacen ricos, y no tienen nada: y hay quienes se hacen pobres, y tienen muchas riquezas."
+ },
+ {
+  "cap": 13,
+  "vers": 8,
+  "texto": "La redención de la vida del hombre son sus riquezas: pero el pobre no oye censuras."
+ },
+ {
+  "cap": 13,
+  "vers": 9,
+  "texto": "La luz de los justos se alegrará: mas apagarase la lámpara de los impíos."
+ },
+ {
+  "cap": 13,
+  "vers": 10,
+  "texto": "Ciertamente la soberbia parirá contienda: mas con los avisados es la sabiduría."
+ },
+ {
+  "cap": 13,
+  "vers": 11,
+  "texto": "Disminuiránse las riquezas de vanidad: empero multiplicará el que allega con su mano."
+ },
+ {
+  "cap": 13,
+  "vers": 12,
+  "texto": "La esperanza que se prolonga, es tormento del corazón: mas árbol de vida es el deseo cumplido."
+ },
+ {
+  "cap": 13,
+  "vers": 13,
+  "texto": "El que menosprecia la palabra, perecerá por ello: mas el que teme el mandamiento, será recompensado."
+ },
+ {
+  "cap": 13,
+  "vers": 14,
+  "texto": "La ley del sabio es manantial de vida, para apartarse de los lazos de la muerte."
+ },
+ {
+  "cap": 13,
+  "vers": 15,
+  "texto": "El buen entendimiento conciliará gracia: mas el camino de los prevaricadores es duro."
+ },
+ {
+  "cap": 13,
+  "vers": 16,
+  "texto": "Todo hombre cuerdo obra con sabiduría: mas el necio manifestará necedad."
+ },
+ {
+  "cap": 13,
+  "vers": 17,
+  "texto": "El mal mensajero caerá en mal: mas el mensajero fiel es medicina."
+ },
+ {
+  "cap": 13,
+  "vers": 18,
+  "texto": "Pobreza y vergüenza tendrá el que menosprecia el consejo: mas el que guarda la corrección, será honrado."
+ },
+ {
+  "cap": 13,
+  "vers": 19,
+  "texto": "El deseo cumplido deleita el alma: pero apartarse del mal es abominación a los necios."
+ },
+ {
+  "cap": 13,
+  "vers": 20,
+  "texto": "El que anda con los sabios, sabio será; mas el que se allega a los necios, será quebrantado."
+ },
+ {
+  "cap": 13,
+  "vers": 21,
+  "texto": "Mal perseguirá a los pecadores: mas a los justos les será bien retribuído."
+ },
+ {
+  "cap": 13,
+  "vers": 22,
+  "texto": "El bueno dejará herederos a los hijos de los hijos; y el haber del pecador, para el justo está guardado."
+ },
+ {
+  "cap": 13,
+  "vers": 23,
+  "texto": "En el barbecho de los pobres [hay] mucho pan: mas piérdese por falta de juicio."
+ },
+ {
+  "cap": 13,
+  "vers": 24,
+  "texto": "El que detiene el castigo, a su hijo aborrece: mas el que lo ama, madruga a castigarlo."
+ },
+ {
+  "cap": 13,
+  "vers": 25,
+  "texto": "El justo come hasta saciar su alma: mas el vientre de los impíos tendrá necesidad."
+ },
+ {
+  "cap": 14,
+  "vers": 1,
+  "texto": "LA mujer sabia edifica su casa: mas la necia con sus manos la derriba."
+ },
+ {
+  "cap": 14,
+  "vers": 2,
+  "texto": "El que camina en su rectitud teme a Jehová: mas el pervertido en sus caminos lo menosprecia."
+ },
+ {
+  "cap": 14,
+  "vers": 3,
+  "texto": "En la boca del necio está la vara de la soberbia: mas los labios de los sabios los guardarán."
+ },
+ {
+  "cap": 14,
+  "vers": 4,
+  "texto": "Sin bueyes el granero está limpio: mas por la fuerza del buey hay abundancia de pan."
+ },
+ {
+  "cap": 14,
+  "vers": 5,
+  "texto": "El testigo verdadero no mentirá: mas el testigo falso hablará mentiras."
+ },
+ {
+  "cap": 14,
+  "vers": 6,
+  "texto": "Busca el escarnecedor la sabiduría, y no [la halla]: mas la sabiduría al hombre entendido es fácil."
+ },
+ {
+  "cap": 14,
+  "vers": 7,
+  "texto": "Vete de delante del hombre necio, porque [en él] no advertirás labios de ciencia."
+ },
+ {
+  "cap": 14,
+  "vers": 8,
+  "texto": "La ciencia del cuerdo es entender su camino: mas la indiscreción de los necios es engaño."
+ },
+ {
+  "cap": 14,
+  "vers": 9,
+  "texto": "Los necios se mofan del pecado: mas entre los rectos hay favor."
+ },
+ {
+  "cap": 14,
+  "vers": 10,
+  "texto": "El corazón conoce la amargura de su alma; y extraño no se entrometerá en su alegría."
+ },
+ {
+  "cap": 14,
+  "vers": 11,
+  "texto": "La casa de los impíos será asolada: mas florecerá la tienda de los rectos."
+ },
+ {
+  "cap": 14,
+  "vers": 12,
+  "texto": "Hay camino que al hombre parece derecho; empero su fin son caminos de muerte."
+ },
+ {
+  "cap": 14,
+  "vers": 13,
+  "texto": "Aun en la risa tendrá dolor el corazón; y el término de la alegría es congoja."
+ },
+ {
+  "cap": 14,
+  "vers": 14,
+  "texto": "De sus caminos será harto el apartado de razón: y el hombre de bien [estará contento] del [suyo]."
+ },
+ {
+  "cap": 14,
+  "vers": 15,
+  "texto": "El simple cree a toda palabra: mas el avisado entiende sus pasos."
+ },
+ {
+  "cap": 14,
+  "vers": 16,
+  "texto": "El sabio teme, y se aparta del mal: mas el necio se arrebata, y confía."
+ },
+ {
+  "cap": 14,
+  "vers": 17,
+  "texto": "El que presto se enoja, hará locura: y el hombre malicioso será aborrecido."
+ },
+ {
+  "cap": 14,
+  "vers": 18,
+  "texto": "Los simples heredarán necedad: mas los cuerdos se coronarán de sabiduría."
+ },
+ {
+  "cap": 14,
+  "vers": 19,
+  "texto": "Los malos se inclinarán delante de los buenos, y los impíos a las puertas del justo."
+ },
+ {
+  "cap": 14,
+  "vers": 20,
+  "texto": "El pobre es odioso aun a su amigo: pero muchos son los que aman al rico."
+ },
+ {
+  "cap": 14,
+  "vers": 21,
+  "texto": "Peca el que menosprecia a su prójimo: mas el que tiene misericordia de los pobres, es bienaventurado."
+ },
+ {
+  "cap": 14,
+  "vers": 22,
+  "texto": "¿No yerran los que piensan mal? Misericordia empero y verdad [alcanzarán] los que piensan bien."
+ },
+ {
+  "cap": 14,
+  "vers": 23,
+  "texto": "En toda labor hay fruto: mas la palabra de los labios solamente empobrece."
+ },
+ {
+  "cap": 14,
+  "vers": 24,
+  "texto": "Las riquezas de los sabios son su corona: [mas] es infatuación la insensatez de los necios."
+ },
+ {
+  "cap": 14,
+  "vers": 25,
+  "texto": "El testigo verdadero libra las almas: mas el engañoso hablará mentiras."
+ },
+ {
+  "cap": 14,
+  "vers": 26,
+  "texto": "En el temor de Jehová está la fuerte confianza; y esperanza tendrán sus hijos."
+ },
+ {
+  "cap": 14,
+  "vers": 27,
+  "texto": "El temor de Jehová es manantial de vida, para apartarse de los lazos de la muerte."
+ },
+ {
+  "cap": 14,
+  "vers": 28,
+  "texto": "En la multitud de pueblo está la gloria del rey: y en la falta de pueblo la flaqueza del príncipe."
+ },
+ {
+  "cap": 14,
+  "vers": 29,
+  "texto": "El que tarde se aira, es grande de entendimiento: mas el corto de espíritu engrandece el desatino."
+ },
+ {
+  "cap": 14,
+  "vers": 30,
+  "texto": "El corazón apacible es vida de las carnes: mas la envidia, pudrimiento de huesos."
+ },
+ {
+  "cap": 14,
+  "vers": 31,
+  "texto": "El que oprime al pobre, afrenta a su Hacedor: mas el que tiene misericordia del pobre, lo honra."
+ },
+ {
+  "cap": 14,
+  "vers": 32,
+  "texto": "Por su maldad será lanzado el impío: mas el justo en su muerte tiene esperanza."
+ },
+ {
+  "cap": 14,
+  "vers": 33,
+  "texto": "En el corazón del cuerdo reposa la sabiduría; y es conocida en medio de los necios."
+ },
+ {
+  "cap": 14,
+  "vers": 34,
+  "texto": "La justicia engrandece la nación: mas el pecado es afrenta de las naciones."
+ },
+ {
+  "cap": 14,
+  "vers": 35,
+  "texto": "La benevolencia del rey es para con el ministro entendido: mas su enojo [contra] el que [lo] avergüenza."
+ },
+ {
+  "cap": 15,
+  "vers": 1,
+  "texto": "LA blanda respuesta quita la ira: mas la palabra áspera hace subir el furor."
+ },
+ {
+  "cap": 15,
+  "vers": 2,
+  "texto": "La lengua de los sabios adornará la sabiduría: mas la boca de los necios hablará sandeces."
+ },
+ {
+  "cap": 15,
+  "vers": 3,
+  "texto": "Los ojos de Jehová están en todo lugar, mirando a los malos y a los buenos."
+ },
+ {
+  "cap": 15,
+  "vers": 4,
+  "texto": "La sana lengua es árbol de vida: mas la perversidad en ella es quebrantamiento de espíritu."
+ },
+ {
+  "cap": 15,
+  "vers": 5,
+  "texto": "El necio menosprecia el consejo de su padre: mas el que guarda la corrección, vendrá a ser cuerdo."
+ },
+ {
+  "cap": 15,
+  "vers": 6,
+  "texto": "En la casa del justo hay gran provisión; empero turbación en las ganancias del impío."
+ },
+ {
+  "cap": 15,
+  "vers": 7,
+  "texto": "Los labios de los sabios esparcen sabiduría: mas no así el corazón de los necios."
+ },
+ {
+  "cap": 15,
+  "vers": 8,
+  "texto": "El sacrificio de los impíos es abominación a Jehová: mas la oración de los rectos es su gozo."
+ },
+ {
+  "cap": 15,
+  "vers": 9,
+  "texto": "Abominación es a Jehová el camino del impío: mas él ama al que sigue justicia."
+ },
+ {
+  "cap": 15,
+  "vers": 10,
+  "texto": "La reconvención es molesta al que deja el camino: y el que aborreciere la corrección, morirá."
+ },
+ {
+  "cap": 15,
+  "vers": 11,
+  "texto": "El infierno y la perdición están delante de Jehová: ¡cuánto más los corazones de los hombres!"
+ },
+ {
+  "cap": 15,
+  "vers": 12,
+  "texto": "El escarnecedor no ama al que le reprende; ni se allega a los sabios."
+ },
+ {
+  "cap": 15,
+  "vers": 13,
+  "texto": "El corazón alegre hermosea el rostro: mas por el dolor de corazón el espíritu se abate."
+ },
+ {
+  "cap": 15,
+  "vers": 14,
+  "texto": "El corazón entendido busca la sabiduría: mas la boca de los necios pace necedad."
+ },
+ {
+  "cap": 15,
+  "vers": 15,
+  "texto": "Todos los días del afligido son trabajosos: mas el de corazón contento [tiene] un convite continuo."
+ },
+ {
+  "cap": 15,
+  "vers": 16,
+  "texto": "Mejor es lo poco con el temor de Jehová, que el gran tesoro donde hay turbación."
+ },
+ {
+  "cap": 15,
+  "vers": 17,
+  "texto": "Mejor es la comida de legumbres donde hay amor, que de buey engordado donde hay odio."
+ },
+ {
+  "cap": 15,
+  "vers": 18,
+  "texto": "El hombre iracundo mueve contiendas: mas el que tarde se enoja, apaciguará la rencilla."
+ },
+ {
+  "cap": 15,
+  "vers": 19,
+  "texto": "El camino del perezoso es como seto de espinos: mas la vereda de los rectos [como] una calzada."
+ },
+ {
+  "cap": 15,
+  "vers": 20,
+  "texto": "El hijo sabio alegra al padre: mas el hombre necio menosprecia a su madre."
+ },
+ {
+  "cap": 15,
+  "vers": 21,
+  "texto": "La necedad es alegría al falto de entendimiento: mas el hombre entendido enderezará su proceder."
+ },
+ {
+  "cap": 15,
+  "vers": 22,
+  "texto": "Los pensamientos son frustrados donde no hay consejo; mas en la multitud de consejeros se afirman."
+ },
+ {
+  "cap": 15,
+  "vers": 23,
+  "texto": "Alégrase el hombre con la respuesta de su boca: y la palabra a su tiempo, ¡cuán buena es!"
+ },
+ {
+  "cap": 15,
+  "vers": 24,
+  "texto": "El camino de la vida [es] hacia arriba al entendido, para apartarse del infierno abajo."
+ },
+ {
+  "cap": 15,
+  "vers": 25,
+  "texto": "Jehová asolará la casa de los soberbios: mas él afirmará el término de la viuda."
+ },
+ {
+  "cap": 15,
+  "vers": 26,
+  "texto": "Abominación son a Jehová los pensamientos del malo: mas las expresiones de los limpios [son] limpias."
+ },
+ {
+  "cap": 15,
+  "vers": 27,
+  "texto": "Alborota su casa el codicioso: mas el que aborrece las dádivas vivirá."
+ },
+ {
+  "cap": 15,
+  "vers": 28,
+  "texto": "El corazón del justo piensa para responder: mas la boca de los impíos derrama malas cosas."
+ },
+ {
+  "cap": 15,
+  "vers": 29,
+  "texto": "Lejos está Jehová de los impíos: mas él oye la oración de los justos."
+ },
+ {
+  "cap": 15,
+  "vers": 30,
+  "texto": "La luz de los ojos alegra el corazón; y la buena fama engorda los huesos."
+ },
+ {
+  "cap": 15,
+  "vers": 31,
+  "texto": "La oreja que escucha la corrección de vida, entre los sabios morará."
+ },
+ {
+  "cap": 15,
+  "vers": 32,
+  "texto": "El que tiene en poco la disciplina, menosprecia su alma: mas el que escucha la corrección, tiene entendimiento."
+ },
+ {
+  "cap": 15,
+  "vers": 33,
+  "texto": "El temor de Jehová es enseñanza de sabiduría: y delante de la honra [está] la humildad."
+ },
+ {
+  "cap": 16,
+  "vers": 1,
+  "texto": "DEL hombre son las disposiciones del corazón: mas de Jehová la respuesta de la lengua."
+ },
+ {
+  "cap": 16,
+  "vers": 2,
+  "texto": "Todos los caminos del hombre son limpios en su opinión: mas Jehová pesa los espíritus."
+ },
+ {
+  "cap": 16,
+  "vers": 3,
+  "texto": "Encomienda a Jehová tus obras, y tus pensamientos serán afirmados."
+ },
+ {
+  "cap": 16,
+  "vers": 4,
+  "texto": "Todas las cosas ha hecho Jehová por sí mismo, y aun al impío para el día malo."
+ },
+ {
+  "cap": 16,
+  "vers": 5,
+  "texto": "Abominación es a Jehová todo altivo de corazón: [aunque esté] mano sobre mano, no será reputado inocente."
+ },
+ {
+  "cap": 16,
+  "vers": 6,
+  "texto": "Con misericordia y verdad se corrige el pecado: y con el temor de Jehová se apartan del mal los hombres."
+ },
+ {
+  "cap": 16,
+  "vers": 7,
+  "texto": "Cuando los caminos del hombre son agradables a Jehová, aun a sus enemigos pacificará con él."
+ },
+ {
+  "cap": 16,
+  "vers": 8,
+  "texto": "Mejor es lo poco con justicia, que la muchedumbre de frutos sin derecho."
+ },
+ {
+  "cap": 16,
+  "vers": 9,
+  "texto": "El corazón del hombre piensa su camino: mas Jehová endereza sus pasos."
+ },
+ {
+  "cap": 16,
+  "vers": 10,
+  "texto": "Adivinación está en los labios del rey: en juicio no prevaricará su boca."
+ },
+ {
+  "cap": 16,
+  "vers": 11,
+  "texto": "Peso y balanzas justas son de Jehová: obra suya son todas las pesas de la bolsa."
+ },
+ {
+  "cap": 16,
+  "vers": 12,
+  "texto": "Abominación es a los reyes hacer impiedad: porque con justicia será afirmado el trono."
+ },
+ {
+  "cap": 16,
+  "vers": 13,
+  "texto": "Los labios justos son el contentamiento de los reyes; y aman al que habla lo recto."
+ },
+ {
+  "cap": 16,
+  "vers": 14,
+  "texto": "La ira del rey es mensajero de muerte: mas el hombre sabio la evitará."
+ },
+ {
+  "cap": 16,
+  "vers": 15,
+  "texto": "En la alegría del rostro del rey está la vida; y su benevolencia es como nube de lluvia tardía."
+ },
+ {
+  "cap": 16,
+  "vers": 16,
+  "texto": "Mejor es adquirir sabiduría que oro preciado; y adquirir inteligencia vale más que la plata."
+ },
+ {
+  "cap": 16,
+  "vers": 17,
+  "texto": "El camino de los rectos es apartarse del mal: su alma guarda el que guarda su camino."
+ },
+ {
+  "cap": 16,
+  "vers": 18,
+  "texto": "Antes del quebrantamiento [es] la soberbia; y antes de la caída la altivez de espíritu."
+ },
+ {
+  "cap": 16,
+  "vers": 19,
+  "texto": "Mejor es humillar el espíritu con los humildes, que partir despojos con los soberbios."
+ },
+ {
+  "cap": 16,
+  "vers": 20,
+  "texto": "El entendido en la palabra, hallará el bien: y el que confía en Jehová, él es bienaventurado."
+ },
+ {
+  "cap": 16,
+  "vers": 21,
+  "texto": "El sabio de corazón es llamado entendido: y la dulzura de labios aumentará la doctrina."
+ },
+ {
+  "cap": 16,
+  "vers": 22,
+  "texto": "Manantial de vida es el entendimiento al que lo posee: mas la erudición de los necios es necedad."
+ },
+ {
+  "cap": 16,
+  "vers": 23,
+  "texto": "El corazón del sabio hace prudente su boca; y con sus labios aumenta la doctrina."
+ },
+ {
+  "cap": 16,
+  "vers": 24,
+  "texto": "Panal de miel son los dichos suaves: suavidad al alma y medicina a los huesos."
+ },
+ {
+  "cap": 16,
+  "vers": 25,
+  "texto": "Hay camino que parece derecho al hombre, mas su salida son caminos de muerte."
+ },
+ {
+  "cap": 16,
+  "vers": 26,
+  "texto": "El alma del que trabaja, trabaja para sí; porque su boca le constriñe."
+ },
+ {
+  "cap": 16,
+  "vers": 27,
+  "texto": "El hombre perverso cava el mal; y en sus labios hay como llama de fuego."
+ },
+ {
+  "cap": 16,
+  "vers": 28,
+  "texto": "El hombre perverso levanta contienda; y el chismoso aparta los mejores amigos."
+ },
+ {
+  "cap": 16,
+  "vers": 29,
+  "texto": "El hombre malo lisonjea a su prójimo, y le hace andar por el camino no bueno:"
+ },
+ {
+  "cap": 16,
+  "vers": 30,
+  "texto": "Cierra sus ojos para pensar perversidades; mueve sus labios, efectúa el mal."
+ },
+ {
+  "cap": 16,
+  "vers": 31,
+  "texto": "Corona de honra es la vejez, que se hallará en el camino de justicia."
+ },
+ {
+  "cap": 16,
+  "vers": 32,
+  "texto": "Mejor es el que tarde se aira que el fuerte; y el que se enseñorea de su espíritu, que el que toma una ciudad."
+ },
+ {
+  "cap": 16,
+  "vers": 33,
+  "texto": "La suerte se echa en el seno: mas de Jehová es el juicio de ella."
+ },
+ {
+  "cap": 17,
+  "vers": 1,
+  "texto": "MEJOR es un bocado seco, y en paz, que la casa de contienda llena de víctimas."
+ },
+ {
+  "cap": 17,
+  "vers": 2,
+  "texto": "El siervo prudente se enseñoreará del hijo que deshonra, y entre los hermanos partirá la herencia."
+ },
+ {
+  "cap": 17,
+  "vers": 3,
+  "texto": "El crisol para la plata, y la hornaza para el oro: mas Jehová prueba los corazones."
+ },
+ {
+  "cap": 17,
+  "vers": 4,
+  "texto": "El malo está atento al labio inicuo; [y] el mentiroso escucha a la lengua detractora."
+ },
+ {
+  "cap": 17,
+  "vers": 5,
+  "texto": "El que escarnece al pobre, afrenta a su Hacedor: y el que se alegra en la calamidad, no quedará sin castigo."
+ },
+ {
+  "cap": 17,
+  "vers": 6,
+  "texto": "Corona de los viejos son los hijos de los hijos; y la honra de los hijos, sus padres."
+ },
+ {
+  "cap": 17,
+  "vers": 7,
+  "texto": "No conviene al necio la altilocuencia: ¡cuánto menos al príncipe el labio mentiroso!"
+ },
+ {
+  "cap": 17,
+  "vers": 8,
+  "texto": "Piedra preciosa es el cohecho en ojos de sus dueños: a donde quiera que se vuelve, da prosperidad."
+ },
+ {
+  "cap": 17,
+  "vers": 9,
+  "texto": "El que cubre la prevaricación, busca amistad: mas el que reitera la palabra, aparta al amigo."
+ },
+ {
+  "cap": 17,
+  "vers": 10,
+  "texto": "Aprovecha la reprensión en el entendido, más que si cien veces hiriese en el necio."
+ },
+ {
+  "cap": 17,
+  "vers": 11,
+  "texto": "El rebelde no busca sino mal; y mensajero cruel será contra él enviado."
+ },
+ {
+  "cap": 17,
+  "vers": 12,
+  "texto": "Mejor es se encuentre un hombre con una osa a la cual han robado sus cachorros, que con un fatuo en su necedad."
+ },
+ {
+  "cap": 17,
+  "vers": 13,
+  "texto": "El que da mal por bien, no se apartará el mal de su casa."
+ },
+ {
+  "cap": 17,
+  "vers": 14,
+  "texto": "El que comienza la pendencia es [como] quien suelta las aguas: deja pues la porfía, antes que se enmarañe."
+ },
+ {
+  "cap": 17,
+  "vers": 15,
+  "texto": "El que justifica al impío, y el que condena al justo, ambos a dos son abominación a Jehová."
+ },
+ {
+  "cap": 17,
+  "vers": 16,
+  "texto": "¿De qué sirve el precio en la mano del necio para comprar sabiduría, no teniendo entendimiento?"
+ },
+ {
+  "cap": 17,
+  "vers": 17,
+  "texto": "En todo tiempo ama el amigo; y el hermano para la angustia es nacido."
+ },
+ {
+  "cap": 17,
+  "vers": 18,
+  "texto": "El hombre falto de entendimiento toca la mano, fiando a otro delante de su amigo."
+ },
+ {
+  "cap": 17,
+  "vers": 19,
+  "texto": "La prevaricación ama el que ama pleito; y el que alza su portada, quebrantamiento busca."
+ },
+ {
+  "cap": 17,
+  "vers": 20,
+  "texto": "El perverso de corazón nunca hallará bien: y el que revuelve con su lengua, caerá en mal."
+ },
+ {
+  "cap": 17,
+  "vers": 21,
+  "texto": "El que engendra al necio, para su tristeza [lo engendra]: y el padre del fatuo no se alegrará."
+ },
+ {
+  "cap": 17,
+  "vers": 22,
+  "texto": "El corazón alegre produce buena disposición: mas el espíritu triste seca los huesos."
+ },
+ {
+  "cap": 17,
+  "vers": 23,
+  "texto": "El impío toma dádiva del seno, para pervertir las sendas del derecho."
+ },
+ {
+  "cap": 17,
+  "vers": 24,
+  "texto": "En el rostro del entendido [aparece] la sabiduría: mas los ojos del necio [vagan] hasta el cabo de la tierra."
+ },
+ {
+  "cap": 17,
+  "vers": 25,
+  "texto": "El hijo necio es enojo a su padre, y amargura a la que lo engendró."
+ },
+ {
+  "cap": 17,
+  "vers": 26,
+  "texto": "Ciertamente no es bueno condenar al justo, ni herir a los príncipes que hacen lo recto."
+ },
+ {
+  "cap": 17,
+  "vers": 27,
+  "texto": "Detiene sus dichos el que tiene sabiduría: de prudente espíritu es el hombre entendido."
+ },
+ {
+  "cap": 17,
+  "vers": 28,
+  "texto": "Aun el necio cuando calla, es contado por sabio: el que cierra sus labios es entendido."
+ },
+ {
+  "cap": 18,
+  "vers": 1,
+  "texto": "SEGÚN [su] antojo busca el que se desvía, y se entremete en todo negocio."
+ },
+ {
+  "cap": 18,
+  "vers": 2,
+  "texto": "No toma placer el necio en la inteligencia, sino en lo que su corazón se descubre."
+ },
+ {
+  "cap": 18,
+  "vers": 3,
+  "texto": "Cuando viene el impío, viene también el menosprecio, y con el deshonrador la afrenta."
+ },
+ {
+  "cap": 18,
+  "vers": 4,
+  "texto": "Aguas profundas son las palabras de la boca del hombre; y arroyo revertiente, la fuente de la sabiduría."
+ },
+ {
+  "cap": 18,
+  "vers": 5,
+  "texto": "Tener respeto a la persona del impío, para hacer caer al justo de [su] derecho, no es bueno."
+ },
+ {
+  "cap": 18,
+  "vers": 6,
+  "texto": "Los labios del necio vienen con pleito; y su boca a cuestiones llama."
+ },
+ {
+  "cap": 18,
+  "vers": 7,
+  "texto": "La boca del necio es quebrantamiento para sí, y sus labios son lazos para su alma."
+ },
+ {
+  "cap": 18,
+  "vers": 8,
+  "texto": "Las palabras del chismoso parecen blandas, y descienden hasta lo íntimo del vientre."
+ },
+ {
+  "cap": 18,
+  "vers": 9,
+  "texto": "También el que es negligente en su obra es hermano del hombre disipador."
+ },
+ {
+  "cap": 18,
+  "vers": 10,
+  "texto": "Torre fuerte es el nombre de Jehová: a él correrá el justo, y será levantado."
+ },
+ {
+  "cap": 18,
+  "vers": 11,
+  "texto": "Las riquezas del rico son la ciudad de su fortaleza, y como un muro alto en su imaginación."
+ },
+ {
+  "cap": 18,
+  "vers": 12,
+  "texto": "Antes del quebrantamiento se eleva el corazón del hombre, y antes de la honra es el abatimiento."
+ },
+ {
+  "cap": 18,
+  "vers": 13,
+  "texto": "El que responde palabra antes de oír, le es fatuidad y oprobio."
+ },
+ {
+  "cap": 18,
+  "vers": 14,
+  "texto": "El ánimo del hombre soportará su enfermedad: mas ¿quién soportará al ánimo angustiado?"
+ },
+ {
+  "cap": 18,
+  "vers": 15,
+  "texto": "El corazón del entendido adquiere sabiduría; y el oído de los sabios busca la ciencia."
+ },
+ {
+  "cap": 18,
+  "vers": 16,
+  "texto": "El presente del hombre le ensancha [el camino], y le lleva delante de los grandes."
+ },
+ {
+  "cap": 18,
+  "vers": 17,
+  "texto": "El primero en su propia causa [parece] justo; y su adversario viene, y le sondea."
+ },
+ {
+  "cap": 18,
+  "vers": 18,
+  "texto": "La suerte pone fin a los pleitos, y desparte los fuertes."
+ },
+ {
+  "cap": 18,
+  "vers": 19,
+  "texto": "El hermano ofendido [es más tenaz] que una ciudad fuerte: y las contiendas [de los hermanos] son como cerrojos de alcázar."
+ },
+ {
+  "cap": 18,
+  "vers": 20,
+  "texto": "Del fruto de la boca del hombre se hartará su vientre; hartarase del producto de sus labios."
+ },
+ {
+  "cap": 18,
+  "vers": 21,
+  "texto": "La muerte y la vida están en poder de la lengua; y el que la ama comerá de sus frutos."
+ },
+ {
+  "cap": 18,
+  "vers": 22,
+  "texto": "El que halló esposa halló el bien, y alcanzó la benevolencia de Jehová."
+ },
+ {
+  "cap": 18,
+  "vers": 23,
+  "texto": "El pobre habla con ruegos; mas el rico responde durezas."
+ },
+ {
+  "cap": 18,
+  "vers": 24,
+  "texto": "El hombre [que tiene] amigos, ha de mostrarse amigo: y amigo hay más conjunto que el hermano."
+ },
+ {
+  "cap": 19,
+  "vers": 1,
+  "texto": "MEJOR es el pobre que camina en su sencillez, que el de perversos labios y fatuo."
+ },
+ {
+  "cap": 19,
+  "vers": 2,
+  "texto": "El alma sin ciencia no es buena; y el presuroso de pies peca."
+ },
+ {
+  "cap": 19,
+  "vers": 3,
+  "texto": "La insensatez del hombre tuerce su camino; y contra Jehová se aira su corazón."
+ },
+ {
+  "cap": 19,
+  "vers": 4,
+  "texto": "Las riquezas allegan muchos amigos: mas el pobre, de su amigo es apartado."
+ },
+ {
+  "cap": 19,
+  "vers": 5,
+  "texto": "El testigo falso no quedará sin castigo; y el que habla mentiras no escapará."
+ },
+ {
+  "cap": 19,
+  "vers": 6,
+  "texto": "Muchos rogarán al príncipe: mas cada uno es amigo del hombre que da."
+ },
+ {
+  "cap": 19,
+  "vers": 7,
+  "texto": "Todos los hermanos del pobre le aborrecen: ¡cuánto más sus amigos se alejarán de él! buscará la palabra y no la hallará."
+ },
+ {
+  "cap": 19,
+  "vers": 8,
+  "texto": "El que posee entendimiento, ama su alma: el que guarda la inteligencia, hallará el bien."
+ },
+ {
+  "cap": 19,
+  "vers": 9,
+  "texto": "El testigo falso no quedará sin castigo; y el que habla mentiras, perecerá."
+ },
+ {
+  "cap": 19,
+  "vers": 10,
+  "texto": "No conviene al necio el deleite: ¡cuánto menos al siervo ser señor de los príncipes!"
+ },
+ {
+  "cap": 19,
+  "vers": 11,
+  "texto": "La cordura del hombre detiene su furor; y su honra es disimular la ofensa."
+ },
+ {
+  "cap": 19,
+  "vers": 12,
+  "texto": "Como el bramido del cachorro de león es la ira del rey; y su favor como el rocío sobre la hierba."
+ },
+ {
+  "cap": 19,
+  "vers": 13,
+  "texto": "Dolor es para su padre el hijo necio; y gotera continua las contiendas de la mujer."
+ },
+ {
+  "cap": 19,
+  "vers": 14,
+  "texto": "La casa y las riquezas herencia son de los padres: mas de Jehová la mujer prudente."
+ },
+ {
+  "cap": 19,
+  "vers": 15,
+  "texto": "La pereza hace caer en sueño; y el alma negligente hambreará."
+ },
+ {
+  "cap": 19,
+  "vers": 16,
+  "texto": "El que guarda el mandamiento, guarda su alma: mas el que menospreciare sus caminos, morirá."
+ },
+ {
+  "cap": 19,
+  "vers": 17,
+  "texto": "A Jehová empresta el que da al pobre, y él le dará su paga."
+ },
+ {
+  "cap": 19,
+  "vers": 18,
+  "texto": "Castiga a tu hijo en tanto que hay esperanza; mas no se excite tu alma para destruirlo."
+ },
+ {
+  "cap": 19,
+  "vers": 19,
+  "texto": "El de grande ira llevará la pena: y si usa de violencias, añadirá [nuevos males]."
+ },
+ {
+  "cap": 19,
+  "vers": 20,
+  "texto": "Escucha el consejo, y recibe la corrección, para que seas sabio en tu vejez."
+ },
+ {
+  "cap": 19,
+  "vers": 21,
+  "texto": "Muchos pensamientos hay en el corazón del hombre; mas el consejo de Jehová permanecerá."
+ },
+ {
+  "cap": 19,
+  "vers": 22,
+  "texto": "Contentamiento es a los hombres hacer misericordia: pero mejor es el pobre que el mentiroso."
+ },
+ {
+  "cap": 19,
+  "vers": 23,
+  "texto": "El temor de Jehová [es] para vida; y [con él] vivirá el [hombre], lleno de reposo; no será visitado de mal."
+ },
+ {
+  "cap": 19,
+  "vers": 24,
+  "texto": "El perezoso esconde su mano en el seno: aun a su boca no la llevará."
+ },
+ {
+  "cap": 19,
+  "vers": 25,
+  "texto": "Hiere al escarnecedor, y el simple se hará avisado; y corrigiendo al entendido, entenderá ciencia."
+ },
+ {
+  "cap": 19,
+  "vers": 26,
+  "texto": "El que roba a su padre y ahuyenta a su madre, hijo es avergonzador y deshonrador."
+ },
+ {
+  "cap": 19,
+  "vers": 27,
+  "texto": "Cesa, hijo mío, de oír la enseñanza [que induce] a divagar de las razones de sabiduría."
+ },
+ {
+  "cap": 19,
+  "vers": 28,
+  "texto": "El testigo perverso se burlará del juicio; y la boca de los impíos encubrirá la iniquidad."
+ },
+ {
+  "cap": 19,
+  "vers": 29,
+  "texto": "Aparejados están juicios para los escarnecedores, y azotes para los cuerpos de los insensatos."
+ },
+ {
+  "cap": 20,
+  "vers": 1,
+  "texto": "EL vino es escarnecedor, la cerveza alborotadora; y cualquiera que por ello errare, no será sabio."
+ },
+ {
+  "cap": 20,
+  "vers": 2,
+  "texto": "Como bramido de cachorro de león es el terror del rey: el que lo hace enfurecerse, peca [contra] su alma."
+ },
+ {
+  "cap": 20,
+  "vers": 3,
+  "texto": "Honra es del hombre dejarse de contienda: mas todo insensato se envolverá [en ella]."
+ },
+ {
+  "cap": 20,
+  "vers": 4,
+  "texto": "El perezoso no ara a causa del invierno; pedirá pues en la siega, y no [hallará]."
+ },
+ {
+  "cap": 20,
+  "vers": 5,
+  "texto": "[Como] aguas profundas es el consejo en el corazón del hombre: mas el hombre entendido lo alcanzará."
+ },
+ {
+  "cap": 20,
+  "vers": 6,
+  "texto": "Muchos hombres publican cada uno su liberalidad: mas hombre de verdad, ¿quién lo hallará?"
+ },
+ {
+  "cap": 20,
+  "vers": 7,
+  "texto": "El justo que camina en su integridad, bienaventurados serán sus hijos después de él."
+ },
+ {
+  "cap": 20,
+  "vers": 8,
+  "texto": "El rey que se sienta en el trono de juicio, con su mirar disipa todo mal."
+ },
+ {
+  "cap": 20,
+  "vers": 9,
+  "texto": "¿Quién podrá decir: Yo he limpiado mi corazón, limpio estoy de mi pecado?"
+ },
+ {
+  "cap": 20,
+  "vers": 10,
+  "texto": "Doble pesa y doble medida, abominación son a Jehová ambas cosas."
+ },
+ {
+  "cap": 20,
+  "vers": 11,
+  "texto": "Aun el muchacho es conocido por sus hechos, si su obra fuere limpia y recta."
+ },
+ {
+  "cap": 20,
+  "vers": 12,
+  "texto": "El oído que oye, y el ojo que ve, ambas cosas ha igualmente hecho Jehová."
+ },
+ {
+  "cap": 20,
+  "vers": 13,
+  "texto": "No ames el sueño, porque no te empobrezcas; abre tus ojos, [y] te hartarás de pan."
+ },
+ {
+  "cap": 20,
+  "vers": 14,
+  "texto": "El que compra dice: malo es, malo es: mas en apartándose, se alaba."
+ },
+ {
+  "cap": 20,
+  "vers": 15,
+  "texto": "Hay oro y multitud de piedras preciosas: mas los labios sabios son vaso precioso."
+ },
+ {
+  "cap": 20,
+  "vers": 16,
+  "texto": "Quítale su ropa al que salió por fiador del extraño; y tómale prenda [al que fía] la extraña."
+ },
+ {
+  "cap": 20,
+  "vers": 17,
+  "texto": "Sabroso es al hombre el pan de mentira; mas después su boca será llena de cascajo."
+ },
+ {
+  "cap": 20,
+  "vers": 18,
+  "texto": "Los pensamientos con el consejo se ordenan: y con industria se hace la guerra."
+ },
+ {
+  "cap": 20,
+  "vers": 19,
+  "texto": "El que descubre el secreto, en chismes anda: no te entrometas, pues, con el que lisonjea con sus labios."
+ },
+ {
+  "cap": 20,
+  "vers": 20,
+  "texto": "El que maldice a su padre o a su madre, su lámpara será apagada en oscuridad tenebrosa."
+ },
+ {
+  "cap": 20,
+  "vers": 21,
+  "texto": "La herencia adquirida de priesa al principio, aun su postrimería no será bendita."
+ },
+ {
+  "cap": 20,
+  "vers": 22,
+  "texto": "No digas, yo me vengaré; espera a Jehová, y él te salvará."
+ },
+ {
+  "cap": 20,
+  "vers": 23,
+  "texto": "Abominación son a Jehová las pesas dobles; y el peso falso no es bueno."
+ },
+ {
+  "cap": 20,
+  "vers": 24,
+  "texto": "De Jehová son los pasos del hombre: ¿cómo pues entenderá el hombre su camino?"
+ },
+ {
+  "cap": 20,
+  "vers": 25,
+  "texto": "Lazo es al hombre el devorar lo santo, y andar pesquisando después de los votos."
+ },
+ {
+  "cap": 20,
+  "vers": 26,
+  "texto": "El rey sabio esparce los impíos, y sobre ellos hace tornar la rueda."
+ },
+ {
+  "cap": 20,
+  "vers": 27,
+  "texto": "Candela de Jehová es el alma del hombre, que escudriña lo secreto del vientre."
+ },
+ {
+  "cap": 20,
+  "vers": 28,
+  "texto": "Misericordia y verdad guardan al rey; y con clemencia sustenta su trono."
+ },
+ {
+  "cap": 20,
+  "vers": 29,
+  "texto": "La gloria de los jóvenes es su fortaleza, y la hermosura de los viejos la vejez."
+ },
+ {
+  "cap": 20,
+  "vers": 30,
+  "texto": "Las señales de las heridas son medicina para lo malo: y las llagas [llegan] a lo más secreto del vientre."
+ },
+ {
+  "cap": 21,
+  "vers": 1,
+  "texto": "COMO los repartimientos de las aguas, así está el corazón del rey en la mano de Jehová: a todo lo que quiere lo inclina."
+ },
+ {
+  "cap": 21,
+  "vers": 2,
+  "texto": "Todo camino del hombre es recto en su opinión: mas Jehová pesa los corazones."
+ },
+ {
+  "cap": 21,
+  "vers": 3,
+  "texto": "Hacer justicia y juicio es a Jehová más agradable que sacrificio."
+ },
+ {
+  "cap": 21,
+  "vers": 4,
+  "texto": "Altivez de ojos, y orgullo de corazón, y el brillo de los impíos, son pecado."
+ },
+ {
+  "cap": 21,
+  "vers": 5,
+  "texto": "Los pensamientos del solícito ciertamente [van] a abundancia; mas todo presuroso, indefectiblemente a pobreza."
+ },
+ {
+  "cap": 21,
+  "vers": 6,
+  "texto": "Allegar tesoros con lengua de mentira, es vanidad desatentada de aquellos que buscan la muerte."
+ },
+ {
+  "cap": 21,
+  "vers": 7,
+  "texto": "La rapiña de los impíos los destruirá; por cuanto no quisieron hacer juicio."
+ },
+ {
+  "cap": 21,
+  "vers": 8,
+  "texto": "El camino del hombre perverso es torcido y extraño: mas la obra del limpio es recta."
+ },
+ {
+  "cap": 21,
+  "vers": 9,
+  "texto": "Mejor es vivir en un rincón de zaquizamí, que con la mujer rencillosa en espaciosa casa."
+ },
+ {
+  "cap": 21,
+  "vers": 10,
+  "texto": "El alma del impío desea mal: su prójimo no le parece bien."
+ },
+ {
+  "cap": 21,
+  "vers": 11,
+  "texto": "Cuando el escarnecedor es castigado, el simple se hace sabio; y cuando se amonestare al sabio, aprenderá ciencia."
+ },
+ {
+  "cap": 21,
+  "vers": 12,
+  "texto": "Considera el justo la casa del impío: [cómo] los impíos son trastornados por el mal."
+ },
+ {
+  "cap": 21,
+  "vers": 13,
+  "texto": "El que cierra su oído al clamor del pobre, también él clamará, y no será oído."
+ },
+ {
+  "cap": 21,
+  "vers": 14,
+  "texto": "El presente en secreto amansa el furor, y el don en el seno, la fuerte ira."
+ },
+ {
+  "cap": 21,
+  "vers": 15,
+  "texto": "Alegría es al justo hacer juicio; mas quebrantamiento a los que hacen iniquidad."
+ },
+ {
+  "cap": 21,
+  "vers": 16,
+  "texto": "El hombre que se extravía del camino de la sabiduría, vendrá a parar en la compañía de los muertos."
+ },
+ {
+  "cap": 21,
+  "vers": 17,
+  "texto": "Hombre necesitado será el que ama el deleite: y el que ama el vino y ungüentos no enriquecerá."
+ },
+ {
+  "cap": 21,
+  "vers": 18,
+  "texto": "El rescate del justo es el impío, y por los rectos el prevaricador."
+ },
+ {
+  "cap": 21,
+  "vers": 19,
+  "texto": "Mejor es morar en tierra del desierto, que con la mujer rencillosa e iracunda."
+ },
+ {
+  "cap": 21,
+  "vers": 20,
+  "texto": "Tesoro codiciable y pingüe hay en la casa del sabio; mas el hombre insensato lo disipará."
+ },
+ {
+  "cap": 21,
+  "vers": 21,
+  "texto": "El que sigue la justicia y la misericordia, hallará la vida, la justicia, y la honra."
+ },
+ {
+  "cap": 21,
+  "vers": 22,
+  "texto": "La ciudad de los fuertes tomó el sabio, y derribó la fuerza en que ella confiaba."
+ },
+ {
+  "cap": 21,
+  "vers": 23,
+  "texto": "El que guarda su boca y su lengua, su alma guarda de angustias."
+ },
+ {
+  "cap": 21,
+  "vers": 24,
+  "texto": "Soberbio y presuntuoso escarnecedor es el nombre del que obra con orgullosa saña."
+ },
+ {
+  "cap": 21,
+  "vers": 25,
+  "texto": "El deseo del perezoso le mata, porque sus manos no quieren trabajar."
+ },
+ {
+  "cap": 21,
+  "vers": 26,
+  "texto": "Hay quien todo el día codicia: mas el justo da, y no desperdicia."
+ },
+ {
+  "cap": 21,
+  "vers": 27,
+  "texto": "El sacrificio de los impíos es abominación: ¡cuánto más ofreciéndolo con maldad!"
+ },
+ {
+  "cap": 21,
+  "vers": 28,
+  "texto": "El testigo mentiroso perecerá: mas el hombre que oye, permanecerá en su dicho."
+ },
+ {
+  "cap": 21,
+  "vers": 29,
+  "texto": "El hombre impío afirma su rostro: mas el recto ordena sus caminos."
+ },
+ {
+  "cap": 21,
+  "vers": 30,
+  "texto": "No hay sabiduría, ni inteligencia, ni consejo, contra Jehová."
+ },
+ {
+  "cap": 21,
+  "vers": 31,
+  "texto": "El caballo se apareja para el día de la batalla: mas de Jehová es el salvar."
+ },
+ {
+  "cap": 22,
+  "vers": 1,
+  "texto": "DE más estima es la buena fama que las muchas riquezas; y la buena gracia más que la plata y el oro."
+ },
+ {
+  "cap": 22,
+  "vers": 2,
+  "texto": "El rico y el pobre se encontraron: a todos ellos hizo Jehová."
+ },
+ {
+  "cap": 22,
+  "vers": 3,
+  "texto": "El avisado ve el mal, y escóndese: mas los simples pasan, y reciben el daño."
+ },
+ {
+  "cap": 22,
+  "vers": 4,
+  "texto": "Riquezas, y honra, y vida, [son] la remuneración de la humildad [y] del temor de Jehová."
+ },
+ {
+  "cap": 22,
+  "vers": 5,
+  "texto": "Espinas [y] lazos hay en el camino del perverso: el que guarda su alma se alejará de ellos."
+ },
+ {
+  "cap": 22,
+  "vers": 6,
+  "texto": "Instruye al niño en su carrera: aun cuando fuere viejo no se apartará de ella."
+ },
+ {
+  "cap": 22,
+  "vers": 7,
+  "texto": "El rico se enseñoreará de los pobres; y el que toma prestado, siervo es del que empresta."
+ },
+ {
+  "cap": 22,
+  "vers": 8,
+  "texto": "El que sembrare iniquidad, iniquidad segará: y consumirase la vara de su ira."
+ },
+ {
+  "cap": 22,
+  "vers": 9,
+  "texto": "El ojo misericordioso será bendito, porque dio de su pan al indigente."
+ },
+ {
+  "cap": 22,
+  "vers": 10,
+  "texto": "Echa fuera al escarnecedor, y saldrá la contienda, y cesará el pleito y la afrenta."
+ },
+ {
+  "cap": 22,
+  "vers": 11,
+  "texto": "El que ama la limpieza de corazón, [por] la gracia de sus labios su amigo será el rey."
+ },
+ {
+  "cap": 22,
+  "vers": 12,
+  "texto": "Los ojos de Jehová miran por la ciencia; mas él trastorna las cosas de los prevaricadores."
+ },
+ {
+  "cap": 22,
+  "vers": 13,
+  "texto": "Dice el perezoso: El león está fuera; en mitad de las calles seré muerto."
+ },
+ {
+  "cap": 22,
+  "vers": 14,
+  "texto": "Sima profunda es la boca de las extrañas: aquel contra el cual estuviere Jehová airado, caerá en ella."
+ },
+ {
+  "cap": 22,
+  "vers": 15,
+  "texto": "La necedad está ligada en el corazón del muchacho; [mas] la vara de la corrección la hará alejar de él."
+ },
+ {
+  "cap": 22,
+  "vers": 16,
+  "texto": "El que oprime al pobre para aumentarse él, y que da al rico, ciertamente [será] pobre."
+ },
+ {
+  "cap": 22,
+  "vers": 17,
+  "texto": "Inclina tu oído, y oye las palabras de los sabios, y pon tu corazón a mi sabiduría:"
+ },
+ {
+  "cap": 22,
+  "vers": 18,
+  "texto": "Porque es cosa deleitable, si las guardares en tus entrañas; y que juntamente sean ordenadas en tus labios."
+ },
+ {
+  "cap": 22,
+  "vers": 19,
+  "texto": "Para que tu confianza sea en Jehová, te [las] he hecho saber hoy a ti también."
+ },
+ {
+  "cap": 22,
+  "vers": 20,
+  "texto": "¿No te he escrito tres veces en consejos y ciencia,"
+ },
+ {
+  "cap": 22,
+  "vers": 21,
+  "texto": "Para hacerte saber la certidumbre de las razones verdaderas, para que puedas responder razones de verdad a los que a ti enviaren?"
+ },
+ {
+  "cap": 22,
+  "vers": 22,
+  "texto": "No robes al pobre, porque es pobre, ni quebrantes en la puerta al afligido:"
+ },
+ {
+  "cap": 22,
+  "vers": 23,
+  "texto": "Porque Jehová juzgará la causa de ellos, y despojará el alma de aquellos que los despojaren."
+ },
+ {
+  "cap": 22,
+  "vers": 24,
+  "texto": "No te entrometas con el iracundo, ni te acompañes con el hombre de enojos;"
+ },
+ {
+  "cap": 22,
+  "vers": 25,
+  "texto": "Porque no aprendas sus maneras, y tomes lazo para tu alma."
+ },
+ {
+  "cap": 22,
+  "vers": 26,
+  "texto": "No estés entre los que tocan la mano, entre los que fían por deudas."
+ },
+ {
+  "cap": 22,
+  "vers": 27,
+  "texto": "Si no tuvieres para pagar, ¿por qué han de quitar tu cama de debajo de ti?"
+ },
+ {
+  "cap": 22,
+  "vers": 28,
+  "texto": "No traspases el término antiguo que pusieron tus padres."
+ },
+ {
+  "cap": 22,
+  "vers": 29,
+  "texto": "¿Has visto hombre solícito en su obra? delante de los reyes estará; no estará delante de los de baja suerte."
+ },
+ {
+  "cap": 23,
+  "vers": 1,
+  "texto": "CUANDO te sentares a comer con algún señor, considera bien lo que estuviere delante de ti;"
+ },
+ {
+  "cap": 23,
+  "vers": 2,
+  "texto": "Y pon cuchillo a tu garganta, si tienes gran apetito."
+ },
+ {
+  "cap": 23,
+  "vers": 3,
+  "texto": "No codicies sus manjares delicados, porque es pan engañoso."
+ },
+ {
+  "cap": 23,
+  "vers": 4,
+  "texto": "No trabajes por ser rico; pon coto a tu prudencia."
+ },
+ {
+  "cap": 23,
+  "vers": 5,
+  "texto": "¿Has de poner tus ojos en las riquezas, siendo ningunas? porque hacerse han alas, como alas de águila, y volarán al cielo."
+ },
+ {
+  "cap": 23,
+  "vers": 6,
+  "texto": "No comas pan de [hombre de] mal ojo, ni codicies sus manjares:"
+ },
+ {
+  "cap": 23,
+  "vers": 7,
+  "texto": "Porque cual es su pensamiento en su alma, tal es él. Come y bebe, te dirá; mas su corazón no está contigo."
+ },
+ {
+  "cap": 23,
+  "vers": 8,
+  "texto": "Vomitarás la parte que tú comiste, y perderás tus suaves palabras."
+ },
+ {
+  "cap": 23,
+  "vers": 9,
+  "texto": "No hables a oídos del necio; porque menospreciará la prudencia de tus razones."
+ },
+ {
+  "cap": 23,
+  "vers": 10,
+  "texto": "No traspases el término antiguo, ni entres en la heredad de los huérfanos:"
+ },
+ {
+  "cap": 23,
+  "vers": 11,
+  "texto": "Porque el defensor de ellos es el Fuerte, el cual juzgará la causa de ellos contra ti."
+ },
+ {
+  "cap": 23,
+  "vers": 12,
+  "texto": "Aplica tu corazón a la enseñanza, y tus oídos a las palabras de sabiduría."
+ },
+ {
+  "cap": 23,
+  "vers": 13,
+  "texto": "No rehuses la corrección del muchacho: [porque] si lo hirieres con vara, no morirá."
+ },
+ {
+  "cap": 23,
+  "vers": 14,
+  "texto": "Tú lo herirás con vara, y librarás su alma del infierno."
+ },
+ {
+  "cap": 23,
+  "vers": 15,
+  "texto": "Hijo mío, si tu corazón fuere sabio, también a mí se me alegrará el corazón;"
+ },
+ {
+  "cap": 23,
+  "vers": 16,
+  "texto": "Mis entrañas también se alegrarán, cuando tus labios hablaren cosas rectas."
+ },
+ {
+  "cap": 23,
+  "vers": 17,
+  "texto": "No tenga tu corazón envidia de los pecadores, antes [persevera] en el temor de Jehová todo tiempo:"
+ },
+ {
+  "cap": 23,
+  "vers": 18,
+  "texto": "Porque ciertamente hay fin, y tu esperanza no será cortada."
+ },
+ {
+  "cap": 23,
+  "vers": 19,
+  "texto": "Oye tú, hijo mío, y sé sabio, y endereza tu corazón al camino."
+ },
+ {
+  "cap": 23,
+  "vers": 20,
+  "texto": "No estés con los bebedores de vino, ni con los comedores de carne:"
+ },
+ {
+  "cap": 23,
+  "vers": 21,
+  "texto": "Porque el bebedor y el comilón empobrecerán: y el sueño hará vestir vestidos rotos."
+ },
+ {
+  "cap": 23,
+  "vers": 22,
+  "texto": "Oye a tu padre, a aquel que te engendró; y cuando tu madre envejeciere, no la menosprecies."
+ },
+ {
+  "cap": 23,
+  "vers": 23,
+  "texto": "Compra la verdad, y no la vendas; la sabiduría, la enseñanza, y la inteligencia."
+ },
+ {
+  "cap": 23,
+  "vers": 24,
+  "texto": "Mucho se alegrará el padre del justo: y el que engendró sabio se gozará con él."
+ },
+ {
+  "cap": 23,
+  "vers": 25,
+  "texto": "Alégrense tu padre y tu madre, y gócese la que te engendró."
+ },
+ {
+  "cap": 23,
+  "vers": 26,
+  "texto": "Dame, hijo mío, tu corazón, y miren tus ojos por mis caminos."
+ },
+ {
+  "cap": 23,
+  "vers": 27,
+  "texto": "Porque sima profunda es la ramera, y pozo angosto la extraña."
+ },
+ {
+  "cap": 23,
+  "vers": 28,
+  "texto": "También ella, como robador, acecha, y multiplica entre los hombres los prevaricadores."
+ },
+ {
+  "cap": 23,
+  "vers": 29,
+  "texto": "¿Para quién será el ay? ¿para quién el ay? ¿para quién las rencillas? ¿para quién las quejas? ¿para quién las heridas en balde? ¿para quién lo amoratado de los ojos?"
+ },
+ {
+  "cap": 23,
+  "vers": 30,
+  "texto": "Para los que se detienen mucho en el vino, para los que van buscando la mistura."
+ },
+ {
+  "cap": 23,
+  "vers": 31,
+  "texto": "No mires al vino cuando rojea, cuando resplandece su color en el vaso: éntrase suavemente;"
+ },
+ {
+  "cap": 23,
+  "vers": 32,
+  "texto": "[Mas] al fin como serpiente morderá, y como basilisco dará dolor:"
+ },
+ {
+  "cap": 23,
+  "vers": 33,
+  "texto": "Tus ojos mirarán las extrañas, y tu corazón hablará perversidades."
+ },
+ {
+  "cap": 23,
+  "vers": 34,
+  "texto": "Y serás como el que yace en medio de la mar, o como el que está en la punta de un mastelero."
+ },
+ {
+  "cap": 23,
+  "vers": 35,
+  "texto": "[Y dirás]: Hiriéronme, mas no me dolió; azotáronme, mas no lo sentí; cuando despertare, aun lo tornaré a buscar."
+ },
+ {
+  "cap": 24,
+  "vers": 1,
+  "texto": "NO tengas envidia de los hombres malos, ni desees estar con ellos:"
+ },
+ {
+  "cap": 24,
+  "vers": 2,
+  "texto": "Porque su corazón piensa en robar, e iniquidad hablan sus labios."
+ },
+ {
+  "cap": 24,
+  "vers": 3,
+  "texto": "Con sabiduría se edificará la casa, y con prudencia se afirmará:"
+ },
+ {
+  "cap": 24,
+  "vers": 4,
+  "texto": "Y con ciencia se henchirán las cámaras de todo bien preciado y agradable."
+ },
+ {
+  "cap": 24,
+  "vers": 5,
+  "texto": "El hombre sabio es fuerte; y de pujante vigor el hombre docto."
+ },
+ {
+  "cap": 24,
+  "vers": 6,
+  "texto": "Porque con ingenio harás la guerra: y la salud está en la multitud de consejeros."
+ },
+ {
+  "cap": 24,
+  "vers": 7,
+  "texto": "Alta está para el insensato la sabiduría: en la puerta no abrirá él su boca."
+ },
+ {
+  "cap": 24,
+  "vers": 8,
+  "texto": "Al que piensa mal hacer le llamarán hombre de malos pensamientos."
+ },
+ {
+  "cap": 24,
+  "vers": 9,
+  "texto": "El pensamiento del necio es pecado: y abominación a los hombres el escarnecedor."
+ },
+ {
+  "cap": 24,
+  "vers": 10,
+  "texto": "Si fueres flojo en el día de trabajo, tu fuerza será reducida."
+ },
+ {
+  "cap": 24,
+  "vers": 11,
+  "texto": "Si dejares de librar los que son tomados para la muerte, y los que son llevados al degolladero;"
+ },
+ {
+  "cap": 24,
+  "vers": 12,
+  "texto": "Si dijeres: Ciertamente no lo supimos; ¿no lo entenderá el que pesa los corazones? El que mira por tu alma, él lo conocerá, y dará al hombre según sus obras."
+ },
+ {
+  "cap": 24,
+  "vers": 13,
+  "texto": "Come, hijo mío, de la miel, porque es buena, y del panal dulce a tu paladar:"
+ },
+ {
+  "cap": 24,
+  "vers": 14,
+  "texto": "Tal será el conocimiento de la sabiduría a tu alma: si la hallares tendrá recompensa, y al fin tu esperanza no será cortada."
+ },
+ {
+  "cap": 24,
+  "vers": 15,
+  "texto": "Oh impío, no aceches la tienda del justo, no saquees su cámara;"
+ },
+ {
+  "cap": 24,
+  "vers": 16,
+  "texto": "Porque siete veces cae el justo, y se torna a levantar; mas los impíos caerán en el mal."
+ },
+ {
+  "cap": 24,
+  "vers": 17,
+  "texto": "Cuando cayere tu enemigo, no te huelgues; y cuando tropezare, no se alegre tu corazón:"
+ },
+ {
+  "cap": 24,
+  "vers": 18,
+  "texto": "Porque Jehová no lo mire, y le desagrade, y aparte de sobre él su enojo."
+ },
+ {
+  "cap": 24,
+  "vers": 19,
+  "texto": "No te entrometas con los malignos, ni tengas envidia de los impíos;"
+ },
+ {
+  "cap": 24,
+  "vers": 20,
+  "texto": "Porque para el malo no habrá [buen] fin, y la candela de los impíos será apagada."
+ },
+ {
+  "cap": 24,
+  "vers": 21,
+  "texto": "Teme a Jehová, hijo mío, y al rey; no te entrometas con los veleidosos:"
+ },
+ {
+  "cap": 24,
+  "vers": 22,
+  "texto": "Porque su quebrantamiento se levantará de repente; y el quebrantamiento de ambos, ¿quién lo comprende?"
+ },
+ {
+  "cap": 24,
+  "vers": 23,
+  "texto": "También estas cosas [pertenecen] a los sabios. Tener respeto a personas en el juicio no es bueno."
+ },
+ {
+  "cap": 24,
+  "vers": 24,
+  "texto": "El que dijere al malo, Justo eres, los pueblos lo maldecirán, y le detestarán las naciones:"
+ },
+ {
+  "cap": 24,
+  "vers": 25,
+  "texto": "Mas los que [lo] reprenden, serán agradables, y sobre ellos vendrá bendición de bien."
+ },
+ {
+  "cap": 24,
+  "vers": 26,
+  "texto": "Besados serán los labios del que responde palabras rectas."
+ },
+ {
+  "cap": 24,
+  "vers": 27,
+  "texto": "Apresta tu obra de afuera, y disponla en tu heredad; y después edificarás tu casa."
+ },
+ {
+  "cap": 24,
+  "vers": 28,
+  "texto": "No seas sin causa testigo contra tu prójimo; y no lisonjees con tus labios."
+ },
+ {
+  "cap": 24,
+  "vers": 29,
+  "texto": "No digas: Como me hizo, así le haré; daré el pago al hombre según su obra."
+ },
+ {
+  "cap": 24,
+  "vers": 30,
+  "texto": "Pasé junto a la heredad del hombre perezoso, y junto a la viña del hombre falto de entendimiento;"
+ },
+ {
+  "cap": 24,
+  "vers": 31,
+  "texto": "Y he aquí que por toda ella habían ya crecido espinas, ortigas habían ya cubierto su haz, y su cerca de piedra estaba ya destruída."
+ },
+ {
+  "cap": 24,
+  "vers": 32,
+  "texto": "Y yo miré, y púse[lo] en mi corazón: vi[lo], y tomé consejo."
+ },
+ {
+  "cap": 24,
+  "vers": 33,
+  "texto": "Un poco de sueño, cabeceando otro poco, poniendo mano sobre mano otro poco para dormir;"
+ },
+ {
+  "cap": 24,
+  "vers": 34,
+  "texto": "Así vendrá como caminante tu necesidad, y tu pobreza como hombre de escudo."
+ },
+ {
+  "cap": 25,
+  "vers": 1,
+  "texto": "TAMBIÉN estos son proverbios de Salomón, los cuales copiaron los varones de Ezequías, rey de Judá."
+ },
+ {
+  "cap": 25,
+  "vers": 2,
+  "texto": "Gloria de Dios es encubrir la palabra; mas honra del rey es escudriñar la palabra."
+ },
+ {
+  "cap": 25,
+  "vers": 3,
+  "texto": "Para la altura de los cielos, y para la profundidad de la tierra, y para el corazón de los reyes, no hay investigación."
+ },
+ {
+  "cap": 25,
+  "vers": 4,
+  "texto": "Quita las escorias de la plata, y saldrá vaso al fundidor."
+ },
+ {
+  "cap": 25,
+  "vers": 5,
+  "texto": "Aparta al impío de la presencia del rey, y su trono se afirmará en justicia."
+ },
+ {
+  "cap": 25,
+  "vers": 6,
+  "texto": "No te alabes delante del rey, ni estés en el lugar de los grandes:"
+ },
+ {
+  "cap": 25,
+  "vers": 7,
+  "texto": "Porque mejor es que se te diga, Sube acá, que no que seas humillado delante del príncipe que miraron tus ojos."
+ },
+ {
+  "cap": 25,
+  "vers": 8,
+  "texto": "No salgas a pleito presto, no sea que no sepas qué hacer al fin, después que tu prójimo te haya dejado confuso."
+ },
+ {
+  "cap": 25,
+  "vers": 9,
+  "texto": "Trata tu causa con tu compañero y no descubras el secreto a otro."
+ },
+ {
+  "cap": 25,
+  "vers": 10,
+  "texto": "No sea que te deshonre el que lo oyere, y tu infamia no pueda repararse."
+ },
+ {
+  "cap": 25,
+  "vers": 11,
+  "texto": "Manzana de oro con figuras de plata es la palabra dicha como conviene."
+ },
+ {
+  "cap": 25,
+  "vers": 12,
+  "texto": "[Como] zarcillo de oro y joyel de oro fino, es el que reprende al sabio que tiene oído dócil."
+ },
+ {
+  "cap": 25,
+  "vers": 13,
+  "texto": "Como frío de nieve en tiempo de la siega, [así es] el mensajero fiel a los que lo envían: pues al alma de su señor da refrigerio."
+ },
+ {
+  "cap": 25,
+  "vers": 14,
+  "texto": "[Como] nubes y vientos sin lluvia, [así es] el hombre que se jacta de vana liberalidad."
+ },
+ {
+  "cap": 25,
+  "vers": 15,
+  "texto": "Con larga paciencia se aplaca el príncipe; y la lengua blanda quebranta los huesos."
+ },
+ {
+  "cap": 25,
+  "vers": 16,
+  "texto": "¿Hallaste la miel? come lo que te basta; no sea que te hartes de ella, y la vomites."
+ },
+ {
+  "cap": 25,
+  "vers": 17,
+  "texto": "Detén tu pie de la casa de tu vecino, porque harto de ti no te aborrezca."
+ },
+ {
+  "cap": 25,
+  "vers": 18,
+  "texto": "Martillo y cuchillo y saeta aguda, es el hombre que habla contra su prójimo falso testimonio."
+ },
+ {
+  "cap": 25,
+  "vers": 19,
+  "texto": "Diente quebrado y pie resbalador, es la confianza en el prevaricador en tiempo de angustia."
+ },
+ {
+  "cap": 25,
+  "vers": 20,
+  "texto": "El que canta canciones al corazón afligido, [es como] el que quita la ropa en tiempo de frío, o el que sobre el jabón [echa] vinagre."
+ },
+ {
+  "cap": 25,
+  "vers": 21,
+  "texto": "Si el que te aborrece tuviere hambre, dale de comer pan; y si tuviere sed, dale de beber agua:"
+ },
+ {
+  "cap": 25,
+  "vers": 22,
+  "texto": "Porque ascuas allegas sobre su cabeza, y Jehová te lo pagará."
+ },
+ {
+  "cap": 25,
+  "vers": 23,
+  "texto": "El viento del norte ahuyenta la lluvia, y el rostro airado la lengua detractora."
+ },
+ {
+  "cap": 25,
+  "vers": 24,
+  "texto": "Mejor es estar en un rincón de casa, que con la mujer rencillosa en espaciosa casa."
+ },
+ {
+  "cap": 25,
+  "vers": 25,
+  "texto": "[Como] el agua fría al alma sedienta, así son las buenas nuevas de lejanas tierras."
+ },
+ {
+  "cap": 25,
+  "vers": 26,
+  "texto": "[Como] fuente turbia y manantial corrompido, [es] el justo que cae delante del impío."
+ },
+ {
+  "cap": 25,
+  "vers": 27,
+  "texto": "Comer mucha miel no es bueno: ni el buscar la propia gloria es gloria."
+ },
+ {
+  "cap": 25,
+  "vers": 28,
+  "texto": "[Como] ciudad derribada y sin muro, es el hombre cuyo espíritu no tiene rienda."
+ },
+ {
+  "cap": 26,
+  "vers": 1,
+  "texto": "COMO la nieve en el verano, y la lluvia en la siega, así conviene al necio la honra."
+ },
+ {
+  "cap": 26,
+  "vers": 2,
+  "texto": "Como el gorrión en su vagar, y como la golondrina en su vuelo, así la maldición sin causa nunca vendrá."
+ },
+ {
+  "cap": 26,
+  "vers": 3,
+  "texto": "El látigo para el caballo, y el cabestro para el asno, y la vara para la espalda del necio."
+ },
+ {
+  "cap": 26,
+  "vers": 4,
+  "texto": "Nunca respondas al necio en conformidad a su necedad, para que no seas tú también como él."
+ },
+ {
+  "cap": 26,
+  "vers": 5,
+  "texto": "Responde al necio según su necedad, porque no se estime sabio en su opinión."
+ },
+ {
+  "cap": 26,
+  "vers": 6,
+  "texto": "Como el que se corta los pies y bebe su daño, así es el que envía algo por mano de un necio."
+ },
+ {
+  "cap": 26,
+  "vers": 7,
+  "texto": "Alzar las piernas del cojo, así es el proverbio en la boca del necio."
+ },
+ {
+  "cap": 26,
+  "vers": 8,
+  "texto": "Como quien liga la piedra en la honda, así [hace] el que al necio da honra."
+ },
+ {
+  "cap": 26,
+  "vers": 9,
+  "texto": "Espinas hincadas en mano del embriagado, tal es el proverbio en la boca de los necios."
+ },
+ {
+  "cap": 26,
+  "vers": 10,
+  "texto": "El grande cría todas las cosas; y da la paga al insensato, y la da a los transgresores."
+ },
+ {
+  "cap": 26,
+  "vers": 11,
+  "texto": "Como perro que vuelve a su vómito, así el necio que repite su necedad."
+ },
+ {
+  "cap": 26,
+  "vers": 12,
+  "texto": "¿Has visto hombre sabio en su opinión? más esperanza hay del necio que de él."
+ },
+ {
+  "cap": 26,
+  "vers": 13,
+  "texto": "Dice el perezoso: El león está en el camino; el león está en las calles."
+ },
+ {
+  "cap": 26,
+  "vers": 14,
+  "texto": "Las puertas se revuelven en sus quicios: así el perezoso en su cama."
+ },
+ {
+  "cap": 26,
+  "vers": 15,
+  "texto": "Esconde el perezoso su mano en el seno; cánsase de tornarla a su boca."
+ },
+ {
+  "cap": 26,
+  "vers": 16,
+  "texto": "A su ver es el perezoso más sabio que siete que [le] den consejo."
+ },
+ {
+  "cap": 26,
+  "vers": 17,
+  "texto": "El que pasando se deja llevar de la ira en pleito ajeno, es [como] el que toma al perro por las orejas."
+ },
+ {
+  "cap": 26,
+  "vers": 18,
+  "texto": "Como el que enloquece, y echa llamas y saetas y muerte,"
+ },
+ {
+  "cap": 26,
+  "vers": 19,
+  "texto": "Tal es el hombre que daña a su amigo, y dice: Ciertamente me chanceaba."
+ },
+ {
+  "cap": 26,
+  "vers": 20,
+  "texto": "Sin leña se apaga el fuego: y donde no hay chismoso, cesa la contienda."
+ },
+ {
+  "cap": 26,
+  "vers": 21,
+  "texto": "El carbón para brasas, y la leña para el fuego: y el hombre rencilloso para encender contienda."
+ },
+ {
+  "cap": 26,
+  "vers": 22,
+  "texto": "Las palabras del chismoso parecen blandas; mas ellas entran hasta lo secreto del vientre."
+ },
+ {
+  "cap": 26,
+  "vers": 23,
+  "texto": "[Como] escoria de plata echada sobre el tiesto, son los labios enardecidos y el corazón malo."
+ },
+ {
+  "cap": 26,
+  "vers": 24,
+  "texto": "Otro parece en los labios el que aborrece; mas en su interior pone engaño."
+ },
+ {
+  "cap": 26,
+  "vers": 25,
+  "texto": "Cuando hablare amigablemente, no le creas; porque siete abominaciones hay en su corazón."
+ },
+ {
+  "cap": 26,
+  "vers": 26,
+  "texto": "Encúbrese el odio con disimulo; mas su malicia será descubierta en la congregación."
+ },
+ {
+  "cap": 26,
+  "vers": 27,
+  "texto": "El que cavare sima, caerá en ella: y el que revuelva la piedra, a él volverá."
+ },
+ {
+  "cap": 26,
+  "vers": 28,
+  "texto": "La falsa lengua atormenta al que aborrece: y la boca lisonjera hace resbaladero."
+ },
+ {
+  "cap": 27,
+  "vers": 1,
+  "texto": "NO te jactes del día de mañana; porque no sabes qué dará de sí el día."
+ },
+ {
+  "cap": 27,
+  "vers": 2,
+  "texto": "Alábete el extraño, y no tu boca; el ajeno, y no tus labios."
+ },
+ {
+  "cap": 27,
+  "vers": 3,
+  "texto": "Pesada es la piedra, y la arena pesa; mas la ira del necio es más pesada que ambas cosas."
+ },
+ {
+  "cap": 27,
+  "vers": 4,
+  "texto": "Cruel es la ira, e impetuoso el furor; mas ¿quién parará delante de la envidia?"
+ },
+ {
+  "cap": 27,
+  "vers": 5,
+  "texto": "Mejor es reprensión manifiesta que amor oculto."
+ },
+ {
+  "cap": 27,
+  "vers": 6,
+  "texto": "Fieles son las heridas del que ama; pero importunos los besos del que aborrece."
+ },
+ {
+  "cap": 27,
+  "vers": 7,
+  "texto": "El alma harta huella el panal de miel; mas al alma hambrienta todo lo amargo es dulce."
+ },
+ {
+  "cap": 27,
+  "vers": 8,
+  "texto": "Cual ave que se va de su nido, tal es el hombre que se va de su lugar."
+ },
+ {
+  "cap": 27,
+  "vers": 9,
+  "texto": "El ungüento y el perfume alegran el corazón: y el amigo al hombre con el cordial consejo."
+ },
+ {
+  "cap": 27,
+  "vers": 10,
+  "texto": "No dejes a tu amigo, ni al amigo de tu padre; ni entres en casa de tu hermano el día de tu aflicción: mejor es el vecino cerca que el hermano lejano."
+ },
+ {
+  "cap": 27,
+  "vers": 11,
+  "texto": "Sé sabio, hijo mío, y alegra mi corazón, y tendré qué responder al que me deshonrare."
+ },
+ {
+  "cap": 27,
+  "vers": 12,
+  "texto": "El avisado ve el mal, [y] escóndese; [mas] los simples pasan, [y] llevan el daño."
+ },
+ {
+  "cap": 27,
+  "vers": 13,
+  "texto": "Quítale su ropa al que fio al extraño; y [al que fio] a la extraña, tómale prenda."
+ },
+ {
+  "cap": 27,
+  "vers": 14,
+  "texto": "El que bendice a su amigo en alta voz, madrugando de mañana, por maldición se le contará."
+ },
+ {
+  "cap": 27,
+  "vers": 15,
+  "texto": "Gotera continua en tiempo de lluvia, y la mujer rencillosa, son semejantes:"
+ },
+ {
+  "cap": 27,
+  "vers": 16,
+  "texto": "El que pretende contenerla, arresta el viento: o el aceite en su mano derecha."
+ },
+ {
+  "cap": 27,
+  "vers": 17,
+  "texto": "Hierro con hierro se aguza; y el hombre aguza el rostro de su amigo."
+ },
+ {
+  "cap": 27,
+  "vers": 18,
+  "texto": "El que guarda la higuera, comerá su fruto; y el que guarda a su señor, será honrado."
+ },
+ {
+  "cap": 27,
+  "vers": 19,
+  "texto": "Como un agua se parece a otra, así el corazón del hombre al otro."
+ },
+ {
+  "cap": 27,
+  "vers": 20,
+  "texto": "El sepulcro y la perdición nunca se hartan: así los ojos del hombre nunca están satisfechos."
+ },
+ {
+  "cap": 27,
+  "vers": 21,
+  "texto": "El crisol [prueba] la plata, y la hornaza el oro: y al hombre la boca del que lo alaba."
+ },
+ {
+  "cap": 27,
+  "vers": 22,
+  "texto": "Aunque majes al necio en un mortero entre granos de trigo a pisón majados, no se quitará de él su necedad."
+ },
+ {
+  "cap": 27,
+  "vers": 23,
+  "texto": "Considera atentamente el aspecto de tus ovejas; pon tu corazón a tus rebaños:"
+ },
+ {
+  "cap": 27,
+  "vers": 24,
+  "texto": "Porque las riquezas no son para siempre; ¿y [será] la corona para perpetuas generaciones?"
+ },
+ {
+  "cap": 27,
+  "vers": 25,
+  "texto": "Saldrá la grama, aparecerá la hierba, y segaránse las hierbas de los montes."
+ },
+ {
+  "cap": 27,
+  "vers": 26,
+  "texto": "Los corderos para tus vestidos, y los cabritos para el precio del campo:"
+ },
+ {
+  "cap": 27,
+  "vers": 27,
+  "texto": "Y abundancia de leche de las cabras para tu mantenimiento, y para mantenimiento de tu casa, y para sustento de tus criadas."
+ },
+ {
+  "cap": 28,
+  "vers": 1,
+  "texto": "HUYE el impío sin que nadie lo persiga: mas el justo está confiado como un leoncillo."
+ },
+ {
+  "cap": 28,
+  "vers": 2,
+  "texto": "Por la rebelión de la tierra sus príncipes son muchos: mas por el hombre entendido y sabio permanecerá sin mutación."
+ },
+ {
+  "cap": 28,
+  "vers": 3,
+  "texto": "El hombre pobre y robador de los pobres, es lluvia de avenida y sin pan."
+ },
+ {
+  "cap": 28,
+  "vers": 4,
+  "texto": "Los que dejan la ley, alaban a los impíos: mas los que la guardan, contenderán con ellos."
+ },
+ {
+  "cap": 28,
+  "vers": 5,
+  "texto": "Los hombres malos no entienden el juicio: mas los que buscan a Jehová, entienden todas las cosas."
+ },
+ {
+  "cap": 28,
+  "vers": 6,
+  "texto": "Mejor es el pobre que camina en su integridad, que el de perversos caminos, y rico."
+ },
+ {
+  "cap": 28,
+  "vers": 7,
+  "texto": "El que guarda la ley es hijo prudente: mas el que es compañero de glotones, avergüenza a su padre."
+ },
+ {
+  "cap": 28,
+  "vers": 8,
+  "texto": "El que aumenta sus riquezas con usura y crecido interés, para que se dé a los pobres lo allega."
+ },
+ {
+  "cap": 28,
+  "vers": 9,
+  "texto": "El que aparta su oído para no oír la ley, su oración también es abominable."
+ },
+ {
+  "cap": 28,
+  "vers": 10,
+  "texto": "El que hace errar a los rectos por el mal camino, él caerá en su misma sima: mas los perfectos heredarán el bien."
+ },
+ {
+  "cap": 28,
+  "vers": 11,
+  "texto": "El hombre rico es sabio en su opinión: mas el pobre entendido lo examinará."
+ },
+ {
+  "cap": 28,
+  "vers": 12,
+  "texto": "Cuando los justos se alegran, grande es la gloria; mas cuando los impíos son levantados, es buscado el hombre."
+ },
+ {
+  "cap": 28,
+  "vers": 13,
+  "texto": "El que encubre sus pecados, no prosperará: mas el que los confiesa y se aparta, alcanzará misericordia."
+ },
+ {
+  "cap": 28,
+  "vers": 14,
+  "texto": "Bienaventurado el hombre que siempre está temeroso: mas el que endurece su corazón, caerá en mal."
+ },
+ {
+  "cap": 28,
+  "vers": 15,
+  "texto": "León rugiente y oso hambriento, [es] el príncipe impío sobre el pueblo pobre."
+ },
+ {
+  "cap": 28,
+  "vers": 16,
+  "texto": "El príncipe falto de entendimiento multiplicará los agravios: [mas] el que aborrece la avaricia, prolongará sus días."
+ },
+ {
+  "cap": 28,
+  "vers": 17,
+  "texto": "El hombre que hace violencia con sangre de persona, huirá hasta el sepulcro, y nadie le detendrá."
+ },
+ {
+  "cap": 28,
+  "vers": 18,
+  "texto": "El que en integridad camina, será salvo; mas el de perversos caminos caerá en alguno."
+ },
+ {
+  "cap": 28,
+  "vers": 19,
+  "texto": "El que labra su tierra, se hartará de pan: mas el que sigue los ociosos, se hartará de pobreza."
+ },
+ {
+  "cap": 28,
+  "vers": 20,
+  "texto": "El hombre de verdad tendrá muchas bendiciones: mas el que se apresura a enriquecer, no será sin culpa."
+ },
+ {
+  "cap": 28,
+  "vers": 21,
+  "texto": "Tener acepción de personas, no es bueno: hasta por un bocado de pan prevaricará el hombre."
+ },
+ {
+  "cap": 28,
+  "vers": 22,
+  "texto": "Apresúrase a ser rico el hombre de mal ojo; y no conoce que le ha de venir pobreza."
+ },
+ {
+  "cap": 28,
+  "vers": 23,
+  "texto": "El que reprende al hombre, hallará después mayor gracia que el que lisonjea con la lengua."
+ },
+ {
+  "cap": 28,
+  "vers": 24,
+  "texto": "El que roba a su padre o a su madre, y dice que no es maldad, compañero es del hombre destruidor."
+ },
+ {
+  "cap": 28,
+  "vers": 25,
+  "texto": "El altivo de ánimo suscita contiendas: mas el que en Jehová confía, medrará."
+ },
+ {
+  "cap": 28,
+  "vers": 26,
+  "texto": "El que confía en su corazón es necio; mas el que camina en sabiduría, será salvo."
+ },
+ {
+  "cap": 28,
+  "vers": 27,
+  "texto": "El que da al pobre, no tendrá pobreza: mas el que aparta sus ojos, tendrá muchas maldiciones."
+ },
+ {
+  "cap": 28,
+  "vers": 28,
+  "texto": "Cuando los impíos son levantados, esconderase el hombre: mas cuando perecen, los justos se multiplican."
+ },
+ {
+  "cap": 29,
+  "vers": 1,
+  "texto": "EL hombre que reprendido endurece la cerviz, de repente será quebrantado; ni habrá [para él] medicina."
+ },
+ {
+  "cap": 29,
+  "vers": 2,
+  "texto": "Cuando los justos dominan, el pueblo se alegra: mas cuando domina el impío, el pueblo gime."
+ },
+ {
+  "cap": 29,
+  "vers": 3,
+  "texto": "El hombre que ama la sabiduría, alegra a su padre: mas el que mantiene rameras, perderá la hacienda."
+ },
+ {
+  "cap": 29,
+  "vers": 4,
+  "texto": "El rey con el juicio afirma la tierra: mas el hombre de presentes la destruirá."
+ },
+ {
+  "cap": 29,
+  "vers": 5,
+  "texto": "El hombre que lisonjea a su prójimo, red tiende delante de sus pasos."
+ },
+ {
+  "cap": 29,
+  "vers": 6,
+  "texto": "En la prevaricación del hombre malo hay lazo: mas el justo cantará y se alegrará."
+ },
+ {
+  "cap": 29,
+  "vers": 7,
+  "texto": "Conoce el justo la causa de los pobres: [mas] el impío no entiende sabiduría."
+ },
+ {
+  "cap": 29,
+  "vers": 8,
+  "texto": "Los hombres escarnecedores enlazan la ciudad: mas los sabios apartan la ira."
+ },
+ {
+  "cap": 29,
+  "vers": 9,
+  "texto": "Si el hombre sabio contendiere con el necio, que se enoje o que se ría, no tendrá reposo."
+ },
+ {
+  "cap": 29,
+  "vers": 10,
+  "texto": "Los hombres sanguinarios aborrecen al perfecto: mas los rectos buscan su contentamiento."
+ },
+ {
+  "cap": 29,
+  "vers": 11,
+  "texto": "El necio da suelta a todo su espíritu; mas el sabio al fin le sosiega."
+ },
+ {
+  "cap": 29,
+  "vers": 12,
+  "texto": "Del señor que escucha la palabra mentirosa, todos sus ministros son impíos."
+ },
+ {
+  "cap": 29,
+  "vers": 13,
+  "texto": "El pobre y el usurero se encontraron: Jehová alumbra los ojos de ambos."
+ },
+ {
+  "cap": 29,
+  "vers": 14,
+  "texto": "El rey que juzga con verdad a los pobres, su trono será firme para siempre."
+ },
+ {
+  "cap": 29,
+  "vers": 15,
+  "texto": "La vara y la corrección dan sabiduría: mas el muchacho consentido avergonzará a su madre."
+ },
+ {
+  "cap": 29,
+  "vers": 16,
+  "texto": "Cuando los impíos son muchos, mucha es la prevaricación; mas los justos verán la ruina de ellos."
+ },
+ {
+  "cap": 29,
+  "vers": 17,
+  "texto": "Corrige a tu hijo, y te dará descanso, y dará deleite a tu alma."
+ },
+ {
+  "cap": 29,
+  "vers": 18,
+  "texto": "Sin profecía el pueblo será disipado: mas el que guarda la ley, bienaventurado él."
+ },
+ {
+  "cap": 29,
+  "vers": 19,
+  "texto": "El siervo no se corregirá con palabras: porque entiende, mas no corresponde."
+ },
+ {
+  "cap": 29,
+  "vers": 20,
+  "texto": "¿Has visto hombre ligero en sus palabras? más esperanza hay del necio que de él."
+ },
+ {
+  "cap": 29,
+  "vers": 21,
+  "texto": "El que regala a su siervo desde su niñez, a la postre será su hijo."
+ },
+ {
+  "cap": 29,
+  "vers": 22,
+  "texto": "El hombre iracundo levanta contiendas; y el furioso muchas veces peca."
+ },
+ {
+  "cap": 29,
+  "vers": 23,
+  "texto": "La soberbia del hombre le abate; pero al humilde de espíritu sustenta la honra."
+ },
+ {
+  "cap": 29,
+  "vers": 24,
+  "texto": "El aparcero del ladrón aborrece su vida; oirá maldiciones, y no [lo] denunciará."
+ },
+ {
+  "cap": 29,
+  "vers": 25,
+  "texto": "El temor del hombre pondrá lazo: mas el que confía en Jehová será levantado."
+ },
+ {
+  "cap": 29,
+  "vers": 26,
+  "texto": "Muchos buscan el favor del príncipe: mas de Jehová [viene] el juicio de cada uno."
+ },
+ {
+  "cap": 29,
+  "vers": 27,
+  "texto": "Abominación es a los justos el hombre inicuo; y abominación es al impío el de rectos caminos."
+ },
+ {
+  "cap": 30,
+  "vers": 1,
+  "texto": "PALABRAS de Agur, hijo de Jachê: La profecía que dijo el varón a Ithiel, a Ithiel y a Ucal."
+ },
+ {
+  "cap": 30,
+  "vers": 2,
+  "texto": "Ciertamente más rudo soy yo que ninguno, ni tengo entendimiento de hombre."
+ },
+ {
+  "cap": 30,
+  "vers": 3,
+  "texto": "Yo ni aprendí sabiduría, ni conozco la ciencia del Santo."
+ },
+ {
+  "cap": 30,
+  "vers": 4,
+  "texto": "¿Quién subió al cielo, y descendió? ¿quién encerró los vientos en sus puños? ¿quién ató las aguas en un paño? ¿quién afirmó todos los términos de la tierra? ¿cuál es su nombre, y el nombre de su hijo, si sabes?"
+ },
+ {
+  "cap": 30,
+  "vers": 5,
+  "texto": "Toda palabra de Dios [es] limpia; es escudo a los que en él esperan."
+ },
+ {
+  "cap": 30,
+  "vers": 6,
+  "texto": "No añadas a sus palabras, porque no te reprenda, y seas hallado mentiroso."
+ },
+ {
+  "cap": 30,
+  "vers": 7,
+  "texto": "Dos cosas te he demandado; no me [las] niegues antes que muera."
+ },
+ {
+  "cap": 30,
+  "vers": 8,
+  "texto": "Vanidad y palabra mentirosa aparta de mí. No me des pobreza ni riquezas; manténme del pan que he menester;"
+ },
+ {
+  "cap": 30,
+  "vers": 9,
+  "texto": "No sea que me harte, y [te] niegue, y diga, ¿Quién es Jehová? o no sea que siendo pobre, hurte, y blasfeme el nombre de mi Dios."
+ },
+ {
+  "cap": 30,
+  "vers": 10,
+  "texto": "No acuses al siervo ante su señor, porque no te maldiga, y peques."
+ },
+ {
+  "cap": 30,
+  "vers": 11,
+  "texto": "Hay generación que maldice a su padre, y a su madre no bendice."
+ },
+ {
+  "cap": 30,
+  "vers": 12,
+  "texto": "Hay generación limpia en su opinión, si bien no se ha limpiado su inmundicia."
+ },
+ {
+  "cap": 30,
+  "vers": 13,
+  "texto": "Hay generación cuyos ojos son altivos, y cuyos párpados son alzados."
+ },
+ {
+  "cap": 30,
+  "vers": 14,
+  "texto": "Hay generación cuyos dientes son espadas, y sus muelas cuchillos, para devorar a los pobres de la tierra, y de entre los hombres a los menesterosos."
+ },
+ {
+  "cap": 30,
+  "vers": 15,
+  "texto": "La sanguijuela tiene dos hijas [que se llaman], Trae, trae. Tres cosas hay que nunca se hartan; [aun] la cuarta nunca dice, Basta:"
+ },
+ {
+  "cap": 30,
+  "vers": 16,
+  "texto": "El sepulcro, y la matriz estéril, la tierra no harta de aguas, y el fuego que jamás dice, Basta."
+ },
+ {
+  "cap": 30,
+  "vers": 17,
+  "texto": "El ojo que escarnece a su padre, y menosprecia la enseñanza de la madre, los cuervos lo saquen de la arroyada, y tráguenlo los hijos del águila."
+ },
+ {
+  "cap": 30,
+  "vers": 18,
+  "texto": "Tres cosas me son ocultas; aun tampoco sé la cuarta:"
+ },
+ {
+  "cap": 30,
+  "vers": 19,
+  "texto": "El rastro del águila en el aire; el rastro de la culebra sobre la peña; el rastro de la nave en medio de la mar; y el rastro del hombre en la moza."
+ },
+ {
+  "cap": 30,
+  "vers": 20,
+  "texto": "Tal es el rastro de la mujer adúltera: come, y limpia su boca, y dice: No he hecho maldad."
+ },
+ {
+  "cap": 30,
+  "vers": 21,
+  "texto": "Por tres cosas se alborota la tierra, y la cuarta no puede sufrir:"
+ },
+ {
+  "cap": 30,
+  "vers": 22,
+  "texto": "Por el siervo cuando reinare; y por el necio cuando se hartare de pan;"
+ },
+ {
+  "cap": 30,
+  "vers": 23,
+  "texto": "Por la aborrecida cuando se casare; y por la sierva cuando heredare a su señora."
+ },
+ {
+  "cap": 30,
+  "vers": 24,
+  "texto": "Cuatro cosas son de las más pequeñas de la tierra, y las mismas son más sabias que los sabios:"
+ },
+ {
+  "cap": 30,
+  "vers": 25,
+  "texto": "Las hormigas, pueblo no fuerte, y en el verano preparan su comida;"
+ },
+ {
+  "cap": 30,
+  "vers": 26,
+  "texto": "Los conejos, pueblo nada esforzado, y ponen su casa en la piedra;"
+ },
+ {
+  "cap": 30,
+  "vers": 27,
+  "texto": "Las langostas, no tienen rey, y salen todas acuadrilladas;"
+ },
+ {
+  "cap": 30,
+  "vers": 28,
+  "texto": "La araña, ase con las manos, y está en palacios de rey."
+ },
+ {
+  "cap": 30,
+  "vers": 29,
+  "texto": "Tres cosas hay de hermoso andar, y la cuarta pasea muy bien:"
+ },
+ {
+  "cap": 30,
+  "vers": 30,
+  "texto": "El león, fuerte entre todos los animales, que no torna atrás por nadie;"
+ },
+ {
+  "cap": 30,
+  "vers": 31,
+  "texto": "El [lebrel] ceñido de lomos; asimismo el macho cabrío; y un rey contra el cual ninguno se levanta."
+ },
+ {
+  "cap": 30,
+  "vers": 32,
+  "texto": "Si caiste, [fue] porque te enalteciste; y si mal pensaste, [pon] el dedo sobre la boca."
+ },
+ {
+  "cap": 30,
+  "vers": 33,
+  "texto": "Ciertamente el que exprime la leche, sacará manteca; y el que recio se suena las narices, sacará sangre: y el que provoca la ira, causará contienda."
+ },
+ {
+  "cap": 31,
+  "vers": 1,
+  "texto": "PALABRAS del rey Lemuel; la profecía con que le enseñó su madre."
+ },
+ {
+  "cap": 31,
+  "vers": 2,
+  "texto": "¿Qué, hijo mío? ¿y qué, hijo de mi vientre? ¿y qué, hijo de mis deseos?"
+ },
+ {
+  "cap": 31,
+  "vers": 3,
+  "texto": "No des a las mujeres tu fuerza, ni tus caminos a lo que es para destruir los reyes."
+ },
+ {
+  "cap": 31,
+  "vers": 4,
+  "texto": "No es de los reyes, oh Lemuel, no es de los reyes beber vino, ni de los príncipes la cerveza."
+ },
+ {
+  "cap": 31,
+  "vers": 5,
+  "texto": "No sea que bebiendo olviden la ley, y perviertan el derecho de todos los hijos afligidos."
+ },
+ {
+  "cap": 31,
+  "vers": 6,
+  "texto": "Dad la cerveza al desfallecido, y el vino a los de amargo ánimo:"
+ },
+ {
+  "cap": 31,
+  "vers": 7,
+  "texto": "Beban, y olvídense de su necesidad, y de su miseria no más se acuerden."
+ },
+ {
+  "cap": 31,
+  "vers": 8,
+  "texto": "Abre tu boca por el mudo, en el juicio de todos los hijos de muerte."
+ },
+ {
+  "cap": 31,
+  "vers": 9,
+  "texto": "Abre tu boca, juzga justicia, y el derecho del pobre y del menesteroso."
+ },
+ {
+  "cap": 31,
+  "vers": 10,
+  "texto": "Mujer fuerte, ¿quién la hallará? porque su estima sobrepuja largamente a [la de] piedras preciosas."
+ },
+ {
+  "cap": 31,
+  "vers": 11,
+  "texto": "El corazón de su marido está en ella confiado, y no tendrá necesidad de despojo."
+ },
+ {
+  "cap": 31,
+  "vers": 12,
+  "texto": "Darale ella bien y no mal, todos los días de su vida."
+ },
+ {
+  "cap": 31,
+  "vers": 13,
+  "texto": "Buscó lana y lino, y con voluntad labró de sus manos."
+ },
+ {
+  "cap": 31,
+  "vers": 14,
+  "texto": "Fue como navío de mercader: trae su pan de lejos."
+ },
+ {
+  "cap": 31,
+  "vers": 15,
+  "texto": "Levantose aun de noche, y dio comida a su familia, y ración a sus criadas."
+ },
+ {
+  "cap": 31,
+  "vers": 16,
+  "texto": "Consideró la heredad, y comprola; y plantó viña del fruto de sus manos."
+ },
+ {
+  "cap": 31,
+  "vers": 17,
+  "texto": "Ciñó sus lomos de fortaleza, y esforzó sus brazos."
+ },
+ {
+  "cap": 31,
+  "vers": 18,
+  "texto": "Gustó que era buena su granjería: su candela no se apagó de noche."
+ },
+ {
+  "cap": 31,
+  "vers": 19,
+  "texto": "Aplicó sus manos al huso, y sus manos tomaron la rueca."
+ },
+ {
+  "cap": 31,
+  "vers": 20,
+  "texto": "Alargó su mano al pobre, y extendió sus manos al menesteroso."
+ },
+ {
+  "cap": 31,
+  "vers": 21,
+  "texto": "No tendrá temor de la nieve por su familia, porque toda su familia está vestida de ropas dobles."
+ },
+ {
+  "cap": 31,
+  "vers": 22,
+  "texto": "Ella se hizo tapices; de lino fino y púrpura es su vestido."
+ },
+ {
+  "cap": 31,
+  "vers": 23,
+  "texto": "Conocido es su marido en las puertas, cuando se sienta con los ancianos de la tierra."
+ },
+ {
+  "cap": 31,
+  "vers": 24,
+  "texto": "Hizo telas, y vendió; y dio cintas al mercader."
+ },
+ {
+  "cap": 31,
+  "vers": 25,
+  "texto": "Fortaleza y honor son su vestidura; y en el día postrero reirá."
+ },
+ {
+  "cap": 31,
+  "vers": 26,
+  "texto": "Abrió su boca con sabiduría: y la ley de clemencia está en su lengua."
+ },
+ {
+  "cap": 31,
+  "vers": 27,
+  "texto": "Considera los caminos de su casa, y no come el pan de balde."
+ },
+ {
+  "cap": 31,
+  "vers": 28,
+  "texto": "Levantáronse sus hijos, y llamáronla bienaventurada; y su marido también la alabó."
+ },
+ {
+  "cap": 31,
+  "vers": 29,
+  "texto": "Muchas mujeres hicieron el bien; mas tú las sobrepujaste a todas."
+ },
+ {
+  "cap": 31,
+  "vers": 30,
+  "texto": "Engañosa es la gracia, y vana la hermosura: la mujer que teme a Jehová, ésa será alabada."
+ },
+ {
+  "cap": 31,
+  "vers": 31,
+  "texto": "Dadle el fruto de sus manos, y alábenla en las puertas sus hechos."
+ }
+]

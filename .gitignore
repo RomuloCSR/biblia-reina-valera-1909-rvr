@@ -1,0 +1,4 @@
+# Zips, prints e relatórios ficam fora do git
+_docs/
+*.zip
+__pycache__/
