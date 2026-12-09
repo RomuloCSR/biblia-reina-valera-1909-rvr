@@ -32,7 +32,7 @@ CURTO = "Reina-Valera 1909"  # siempre con "1909" (la de 1960 tiene dueño)
 LINHA = "Ortografía actualizada 12/2026 · Dominio público"  # "12/2026" siempre arriba, en todas las páginas
 V = " · v.12/26"  # versión del texto en el <title> (donde cabe en 50 caracteres)
 N_AT = 39
-VERSAO_CSS = "20261209b"  # cambia en cada envío: el navegador busca el CSS/JS nuevo
+VERSAO_CSS = "20261209c"  # cambia en cada envío: el navegador busca el CSS/JS nuevo
 
 GITHUB = "https://github.com/RomuloCSR"
 REPO = f"https://github.com/RomuloCSR/{PASTA}"
@@ -41,6 +41,12 @@ TEXTO_PROJ = "https://github.com/RomuloCSR/reina-valera-1909-ortografia-actualiz
 QUIZ = "https://www.biblialivre.app.br/preguntas-biblicas/"
 PAYPAL = "rocosari@gmail.com"
 PAYPAL_LINHA = f"Donativos voluntarios al ministerio por PayPal: {PAYPAL}"
+# Botones de descarga de las 3 apps 1.0 (misma forma de Preguntas Bíblicas). Solo en Inicio y Acerca de.
+BAIXAR = [
+    ("Android", "archivo .apk", "https://github.com/RomuloCSR/biblia-reina-valera-1909-rvr-celular-android-apk/releases/latest/download/BibliaReinaValera1909.apk"),
+    ("Windows", "archivo .zip", "https://github.com/RomuloCSR/biblia-reina-valera-1909-rvr-windows-app/releases/latest/download/BibliaReinaValera1909-Windows.zip"),
+    ("Linux", "archivo .tar.gz", "https://github.com/RomuloCSR/biblia-reina-valera-1909-rvr-linux-app/releases/latest/download/BibliaReinaValera1909-Linux.tar.gz"),
+]
 
 E = html.escape
 
@@ -150,6 +156,22 @@ def topo(prefixo, onde):
         f'<a class="botao icone" href="{prefixo}acerca-de.html" title="Acerca de esta Biblia" '
         'aria-label="Acerca de esta Biblia"><span class="info-i">i</span></a>\n'
         "</header>\n"
+    )
+
+
+def baixar(idt):
+    """Sección 'Descargue la Biblia Reina-Valera 1909 gratis' (3 botones). Solo en Inicio y Acerca de."""
+    botoes = "".join(
+        f'<li><a class="botao" href="{u}" rel="noopener">{n}<small>{E(sub)}</small></a></li>\n'
+        for n, sub, u in BAIXAR
+    )
+    return (
+        f'<section class="bloco-baixar" aria-labelledby="{idt}">\n'
+        f'<h2 id="{idt}">Descargue la Biblia Reina-Valera 1909 gratis</h2>\n'
+        "<p>Las apps tienen el mismo texto, funcionan sin internet y no tienen anuncios.</p>\n"
+        f'<ul class="baixar-apps">\n{botoes}</ul>\n'
+        '<p class="nota-pequena">Android: descargue el archivo .apk y tóquelo para instalar.</p>\n'
+        "</section>\n"
     )
 
 
@@ -291,6 +313,7 @@ def pagina_inicio(livros):
         + f'<h1 class="so-leitor">{E(NOME)}, ortografía actualizada</h1>\n'
         + f'<section id="at" aria-labelledby="t-at">\n<h2 id="t-at">Antiguo Testamento</h2>\n<ul class="grade livros">\n{grade(1)}</ul>\n</section>\n'
         + f'<section id="nt" aria-labelledby="t-nt">\n<h2 id="t-nt">Nuevo Testamento</h2>\n<ul class="grade livros">\n{grade(2)}</ul>\n</section>\n'
+        + baixar("t-baixar")
         + "</main>\n"
         + rodape(pre)
     )
@@ -322,6 +345,7 @@ def pagina_sobre():
         'Avisar un error en GitHub <span aria-hidden="true">→</span></a>\n</div>\n'
         + "<h2>Donativos</h2>\n"
         + f"<p>{E(PAYPAL_LINHA)}</p>\n"
+        + baixar("t-baixar")
         + "</main>\n"
         + rodape(pre)
     )

@@ -82,7 +82,11 @@
     if (marc.length) ref += ":" + nums.join(",");
     var canon = document.querySelector('link[rel="canonical"]');
     var url = canon ? canon.href : location.href;
-    var texto = ref + "\n\n" + linhas.join("\n\n") + "\n\n" + url +
+    var texto = ref + "\n\n" + linhas.join("\n\n") + "\n\n" + url + "\n\n" +
+      "Descargue la app:\n" +
+      "Android (celular): https://github.com/RomuloCSR/biblia-reina-valera-1909-rvr-celular-android-apk\n" +
+      "Windows (computadora): https://github.com/RomuloCSR/biblia-reina-valera-1909-rvr-windows-app\n" +
+      "Linux (computadora): https://github.com/RomuloCSR/biblia-reina-valera-1909-rvr-linux-app" +
       "\n\n—\n" + SITIO + "\nOrtografía actualizada 12/2026 · Dominio público\n" +
       "Proyecto abierto: https://github.com/RomuloCSR/biblia-reina-valera-1909-rvr\n" +
       "Donativos voluntarios al ministerio por PayPal: rocosari@gmail.com";

@@ -2,7 +2,8 @@
 // (Misma base del teste_navegador.js de Preguntas Bíblicas.)
 // Levanta un servidor solo local (127.0.0.1) con la carpeta site/, abre un Edge PROPIO (perfil temporal)
 // y prueba: Inicio, libro, Juan 3, anterior/siguiente, flechas, marcar + Copiar, Enviar (celular),
-// colores, modo oscuro, A+/A−, Acerca de, Política de privacidad, 404, sin JavaScript.
+// colores, modo oscuro, A+/A−, Acerca de, Política de privacidad, 404, sin JavaScript,
+// y la sección de descarga de las 3 apps (solo en Inicio y Acerca de).
 // Al final cierra SOLO el Edge que abrió (por su propio proceso); no toca ningún otro programa.
 // Prints: _docs/prints/ (celular 412x915 y PC 1360x768).
 // Uso (Windows):  node scripts\teste_navegador.js      Salida: _docs/teste-navegador.txt
@@ -25,6 +26,20 @@ const EDGE = path.join(process.env["ProgramFiles(x86)"] || "C:\\Program Files (x
 const UA_CEL = "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Mobile Safari/537.36";
 const TIPOS = { ".html": "text/html; charset=utf-8", ".css": "text/css; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".png": "image/png", ".xml": "application/xml", ".txt": "text/plain; charset=utf-8" };
 const CEL = { w: 412, h: 915 };
+// Sección de descarga de las 3 apps (solo Inicio y Acerca de)
+const BOTOES_APPS = "Array.from(document.querySelectorAll('.baixar-apps a')).map(a => a.textContent + ' ' + a.href).join(' | ')";
+const BOTOES_ESPERADO = [
+  "Androidarchivo .apk https://github.com/RomuloCSR/biblia-reina-valera-1909-rvr-celular-android-apk/releases/latest/download/BibliaReinaValera1909.apk",
+  "Windowsarchivo .zip https://github.com/RomuloCSR/biblia-reina-valera-1909-rvr-windows-app/releases/latest/download/BibliaReinaValera1909-Windows.zip",
+  "Linuxarchivo .tar.gz https://github.com/RomuloCSR/biblia-reina-valera-1909-rvr-linux-app/releases/latest/download/BibliaReinaValera1909-Linux.tar.gz"].join(" | ");
+const TITULO_BAIXAR = "Descargue la Biblia Reina-Valera 1909 gratis";
+const REPOS_APPS = ["Android (celular): https://github.com/RomuloCSR/biblia-reina-valera-1909-rvr-celular-android-apk",
+  "Windows (computadora): https://github.com/RomuloCSR/biblia-reina-valera-1909-rvr-windows-app",
+  "Linux (computadora): https://github.com/RomuloCSR/biblia-reina-valera-1909-rvr-linux-app"];
+const SECAO_OK = `(${BOTOES_APPS}) === ${JSON.stringify(BOTOES_ESPERADO)} && document.getElementById('t-baixar').textContent === ${JSON.stringify(TITULO_BAIXAR)}`
+  + " && /Las apps tienen el mismo texto, funcionan sin internet y no tienen anuncios\\./.test(document.querySelector('.bloco-baixar').textContent)"
+  + " && /Android: descargue el archivo \\.apk y tóquelo para instalar\\./.test(document.querySelector('.bloco-baixar').textContent)";
+const SEM_APPS = "!document.querySelector('.baixar-apps') && !/\\.apk|releases|Descargue/i.test(document.documentElement.outerHTML)";
 
 const log = [];
 let falhas = 0;
@@ -138,7 +153,7 @@ async function main() {
     conferir(await js("document.querySelectorAll('#at .grade a').length") === 39 && await js("document.querySelectorAll('#nt .grade a').length") === 27, "Inicio: 39 libros AT + 27 NT");
     conferir(await js("document.querySelector('.rodape').textContent.indexOf('Donativos voluntarios al ministerio por PayPal: rocosari@gmail.com') >= 0")
       && await js("!/PIX|ARC-1911|Windows|Android|Linux/.test(document.querySelector('.rodape').textContent)"), "pie: GitHub, Proyecto abierto, PayPal, Política; sin PIX ni apps");
-    conferir(await js("!document.querySelector('.baixar-apps')"), "sin sección de apps (etapa 2)");
+    conferir(await js(SECAO_OK), "Inicio: sección de descarga con 3 botones: " + await js(BOTOES_APPS));
     await captura("inicio-pc");
     await clicar('#nt a[href="juan/libro-de-juan.html"]');
     await espera(300);
@@ -146,6 +161,7 @@ async function main() {
     await clicar('.grade.caps a[href="juan3.html"]');
     await espera(300);
     conferir(await js(texto("h1")) === "Juan 3" && await js("document.querySelectorAll('.texto p[id]').length") === 36, "Juan 3: 36 versículos");
+    conferir(await js(SEM_APPS), "Juan 3: sin sección de descarga (solo en Inicio y Acerca de)");
     // Juan 3:16 en la pantalla = línea "JOH 3:16" del VPL
     const vpl = fs.readFileSync(path.join(RAIZ, "fontes", "rv1909-actualizada", "rv1909-ortografia-actualizada_vpl.txt"), "utf8")
       .split("\n").find((l) => l.startsWith("JOH 3:16 ")).slice("JOH 3:16 ".length);
@@ -172,8 +188,10 @@ async function main() {
     await clicar('[data-acao="copiar"]');
     const cop = await js("window.__copiado") || "";
     conferir(cop.startsWith("Juan 3:16,17\n\n[16] Porque de tal manera") && cop.includes(SITE_URL + "juan/juan3.html")
-      && cop.includes("Proyecto abierto: " + REPO + "\n") && cop.includes("PayPal: rocosari@gmail.com") && !/PIX|1960/.test(cop),
-      "Copiar con 2 versículos marcados (referencia, enlace, proyecto, PayPal)");
+      && cop.includes("Proyecto abierto: " + REPO + "\n") && cop.includes("PayPal: rocosari@gmail.com") && !/PIX|1960|releases|\.apk/.test(cop)
+      && cop.includes(SITE_URL + "juan/juan3.html\n\nDescargue la app:\n" + REPOS_APPS.join("\n") + "\n")
+      && cop.indexOf(REPOS_APPS[2]) < cop.indexOf("PayPal") && cop.includes("12/2026"),
+      "Copiar con 2 versículos marcados (referencia, enlace, 3 páginas de las apps, proyecto, 12/2026, PayPal)");
     conferir(await js(texto("#aviso")) === "Versículos copiados", "aviso: " + await js(texto("#aviso")));
     dizer("  texto copiado:\n    " + cop.split("\n").join("\n    "));
     await clicar("#v16"); await clicar("#v17");
@@ -205,8 +223,9 @@ async function main() {
     conferir(corpo.includes("Donativos voluntarios al ministerio por PayPal: rocosari@gmail.com") && !/PIX/.test(corpo), "Acerca de: PayPal, sin PIX");
     conferir(await js(texto("main h1 + p")) === "Versión 12/2026: la ortografía fue actualizada en diciembre de 2026." && corpo.includes("Versión del texto: 12/2026"),
       "Acerca de: Versión 12/2026 y Versión del texto");
+    conferir(await js(SECAO_OK), "Acerca de: sección de descarga con 3 botones");
     await abrir(ORIGEM + "politica-de-privacidad.html");
-    conferir(/No muestra anuncios/.test(await js("document.body.textContent")), "Política de privacidad: sin anuncios");
+    conferir(/No muestra anuncios/.test(await js("document.body.textContent")) && await js(SEM_APPS), "Política de privacidad: sin anuncios y sin sección de descarga");
     // 404
     await abrir(ORIGEM + "no-existe/pagina.html");
     conferir(await js(texto("h1")) === "Página no encontrada" && await js("document.styleSheets.length>0 && document.styleSheets[0].cssRules.length>50")
@@ -223,6 +242,11 @@ async function main() {
     const lin = await js("(function(e){return e.offsetHeight/parseFloat(getComputedStyle(e).fontSize)})(document.querySelector('.edicao'))");
     conferir(lin < 3.2, "celular: línea «12/2026» arriba en 1-2 líneas (alto/letra = " + lin.toFixed(2) + ")");
     await captura("inicio-celular");
+    await js("document.getElementById('t-baixar').scrollIntoView({block: 'start'})");
+    await espera(200);
+    conferir(await js("(function(r){return r.top>=0 && r.bottom<=innerHeight})(document.querySelector('.baixar-apps').getBoundingClientRect())"),
+      "celular: los 3 botones de descarga caben en la pantalla");
+    await captura("descarga-celular");
     await abrir(ORIGEM + "juan/juan3.html");
     conferir(await js(semRolagem), "Juan 3 sin desplazamiento lateral");
     await captura("juan-3-celular");

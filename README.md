@@ -11,6 +11,16 @@ los 66 libros, 1189 capítulos y 31 102 versículos. Sin anuncios y sin registro
   Proyecto del texto: [reina-valera-1909-ortografia-actualizada](https://github.com/RomuloCSR/reina-valera-1909-ortografia-actualizada).
 - El sitio copia el texto tal cual: un programa revisa que cada versículo sea idéntico a la fuente.
 
+## Apps
+
+El mismo texto, sin internet y sin anuncios (la sección de descarga está en el Inicio y en Acerca de):
+
+| Sistema | Repositorio | Descarga directa |
+|---|---|---|
+| Android (celular) | [biblia-reina-valera-1909-rvr-celular-android-apk](https://github.com/RomuloCSR/biblia-reina-valera-1909-rvr-celular-android-apk) | [BibliaReinaValera1909.apk](https://github.com/RomuloCSR/biblia-reina-valera-1909-rvr-celular-android-apk/releases/latest/download/BibliaReinaValera1909.apk) |
+| Windows (computadora) | [biblia-reina-valera-1909-rvr-windows-app](https://github.com/RomuloCSR/biblia-reina-valera-1909-rvr-windows-app) | [BibliaReinaValera1909-Windows.zip](https://github.com/RomuloCSR/biblia-reina-valera-1909-rvr-windows-app/releases/latest/download/BibliaReinaValera1909-Windows.zip) |
+| Linux (computadora) | [biblia-reina-valera-1909-rvr-linux-app](https://github.com/RomuloCSR/biblia-reina-valera-1909-rvr-linux-app) | [BibliaReinaValera1909-Linux.tar.gz](https://github.com/RomuloCSR/biblia-reina-valera-1909-rvr-linux-app/releases/latest/download/BibliaReinaValera1909-Linux.tar.gz) |
+
 ## Qué tiene el sitio
 
 - Inicio con los 66 libros (Antiguo y Nuevo Testamento), una página por libro y una por capítulo.
@@ -18,6 +28,8 @@ los 66 libros, 1189 capítulos y 31 102 versículos. Sin anuncios y sin registro
 - Toque un versículo para marcarlo; **Copiar** y **Enviar** llevan el capítulo o solo los versículos marcados.
 - Cuatro colores, modo claro y oscuro, letra más grande o más pequeña (se guardan en el navegador).
 - Acerca de, Política de privacidad, página 404 y `sitemap.xml`.
+- Sección «Descargue la Biblia Reina-Valera 1909 gratis» con 3 botones (Android, Windows, Linux), solo en Inicio y Acerca de;
+  Copiar y Enviar incluyen las páginas de las 3 apps.
 
 ## Carpetas
 
